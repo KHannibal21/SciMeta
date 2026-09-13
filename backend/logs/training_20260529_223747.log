@@ -1,0 +1,45 @@
+2026-05-29 22:37:47 - __main__ - INFO - ✅ Логирование настроено / Логтау бапталды: logs\training_20260529_223747.log
+2026-05-29 22:37:47 - __main__ - INFO - ================================================================================
+2026-05-29 22:37:47 - __main__ - INFO - 🚀 Начало обучения модели / Модельді оқытуды бастау
+2026-05-29 22:37:47 - __main__ - INFO - ================================================================================
+2026-05-29 22:37:47 - __main__ - INFO - 📂 Загрузка датасета / Датасетті жүктеу: data/scientific_papers_20260529_221139.csv
+2026-05-29 22:37:47 - __main__ - INFO -    Начальное количество образцов / Бастапқы үлгілер саны: 344
+2026-05-29 22:37:47 - __main__ - INFO -    После удаления NaN / NaN-ды жойғаннан кейін: 344
+2026-05-29 22:37:47 - __main__ - INFO -    После фильтрации длины / Ұзындық сүзгісінен кейін (50-10000): 344
+2026-05-29 22:37:47 - __main__ - INFO -    После дедупликации / Дедупликациядан кейін: 344
+2026-05-29 22:37:47 - __main__ - INFO -    После фильтрации labels / Labels сүзгісінен кейін: 344
+2026-05-29 22:37:47 - __main__ - INFO - 📊 Распределение labels / Labels таралуы:
+2026-05-29 22:37:47 - __main__ - INFO -    Artificial Intelligence: 200
+2026-05-29 22:37:47 - __main__ - INFO -    Machine Learning: 144
+2026-05-29 22:37:47 - __main__ - INFO - ✅ Финальный датасет / Соңғы датасет: 344 образцов / үлгі, 2 классов / класс
+2026-05-29 22:37:47 - __main__ - INFO - 🚂 Train: 275, 🎯 Val: 69
+2026-05-29 22:37:47 - __main__ - INFO - 🤖 Загрузка модели / Модельді жүктеу: allenai/scibert_scivocab_uncased
+2026-05-29 22:37:48 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-29 22:37:48 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-29 22:37:48 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/config.json "HTTP/1.1 200 OK"
+2026-05-29 22:37:48 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-05-29 22:37:48 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-05-29 22:37:49 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-05-29 22:37:49 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-05-29 22:37:49 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-05-29 22:37:49 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/vocab.txt "HTTP/1.1 200 OK"
+2026-05-29 22:37:49 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-29 22:37:50 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/config.json "HTTP/1.1 200 OK"
+2026-05-29 22:37:50 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-05-29 22:37:50 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased "HTTP/1.1 200 OK"
+2026-05-29 22:37:50 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/commits/main "HTTP/1.1 200 OK"
+2026-05-29 22:37:51 - __main__ - INFO - 🔤 Токенизация датасетов / Датасеттерді токенизациялау...
+2026-05-29 22:37:51 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/discussions?p=0 "HTTP/1.1 200 OK"
+2026-05-29 22:37:51 - __main__ - ERROR - ❌ Ошибка во время обучения
+❌ Оқыту кезінде қате: TrainingArguments.__init__() got an unexpected keyword argument 'evaluation_strategy'
+Traceback (most recent call last):
+  File "C:\EXPO-Projects\SciMeta\backend\scripts\train_bert_classifier.py", line 831, in train_model
+    training_args = TrainingArguments(
+        output_dir=config.output_dir,
+    ...<20 lines>...
+        report_to="none",
+    )
+TypeError: TrainingArguments.__init__() got an unexpected keyword argument 'evaluation_strategy'
+2026-05-29 22:37:51 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/commits/refs%2Fpr%2F7 "HTTP/1.1 200 OK"
+2026-05-29 22:37:51 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/refs%2Fpr%2F7/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-05-29 22:37:52 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/refs%2Fpr%2F7/model.safetensors "HTTP/1.1 302 Found"

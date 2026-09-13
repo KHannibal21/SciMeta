@@ -1,0 +1,302 @@
+2026-05-31 20:30:32 - __main__ - INFO - ✅ Логирование настроено: logs\collection_20260531_203032.log
+2026-05-31 20:30:32 - __main__ - INFO - 📂 Чекпоинт загружен: 24940 IDs, 24940 hashes, 24940 titles
+2026-05-31 20:30:32 - __main__ - INFO - ================================================================================
+2026-05-31 20:30:32 - __main__ - INFO - 🚀 Начало сбора датасета
+2026-05-31 20:30:32 - __main__ - INFO - ================================================================================
+2026-05-31 20:30:32 - __main__ - INFO -    Категории: ['cs.AI', 'cs.LG', 'quant-ph', 'math.PR', 'econ.TH', 'stat.TH', 'q-bio.NC']
+2026-05-31 20:30:32 - __main__ - INFO -    Макс. на категорию: 1000
+2026-05-31 20:30:32 - __main__ - INFO -    Resume: False
+2026-05-31 20:30:32 - __main__ - INFO - ================================================================================
+2026-05-31 20:30:32 - __main__ - INFO - ℹ️  Категория cs.AI уже собрана (1524 статей)
+2026-05-31 20:30:32 - __main__ - INFO - 📚 Сбор из ArXiv: cs.LG → Machine Learning (макс. 1000)
+2026-05-31 20:30:32 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-31 20:30:34 - arxiv - INFO - Got first page: 100 of 269873 total results
+2026-05-31 20:30:34 - arxiv - INFO - Sleeping: 1.988609 seconds
+2026-05-31 20:30:36 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-05-31 20:30:37 - arxiv - INFO - Sleeping: 1.988673 seconds
+2026-05-31 20:30:39 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-05-31 20:30:40 - arxiv - INFO - Sleeping: 1.989461 seconds
+2026-05-31 20:30:42 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-05-31 20:30:42 - arxiv - INFO - Sleeping: 1.989622 seconds
+2026-05-31 20:30:44 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-05-31 20:30:45 - arxiv - INFO - Sleeping: 1.990194 seconds
+2026-05-31 20:30:47 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-05-31 20:30:47 - arxiv - INFO - Sleeping: 1.991145 seconds
+2026-05-31 20:30:49 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-05-31 20:30:50 - arxiv - INFO - Sleeping: 1.986607 seconds
+2026-05-31 20:30:51 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-05-31 20:30:52 - arxiv - INFO - Sleeping: 1.989351 seconds
+2026-05-31 20:30:54 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-05-31 20:30:54 - arxiv - INFO - Sleeping: 1.990573 seconds
+2026-05-31 20:30:56 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=900&max_results=100
+2026-05-31 20:30:57 - arxiv - INFO - Sleeping: 1.989533 seconds
+2026-05-31 20:30:59 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=1000&max_results=100
+2026-05-31 20:30:59 - arxiv - INFO - Sleeping: 1.989939 seconds
+2026-05-31 20:31:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=1100&max_results=100
+2026-05-31 20:31:02 - arxiv - INFO - Sleeping: 1.989526 seconds
+2026-05-31 20:31:04 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=1200&max_results=100
+2026-05-31 20:31:04 - arxiv - INFO - Sleeping: 1.983380 seconds
+2026-05-31 20:31:06 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=1300&max_results=100
+2026-05-31 20:31:07 - arxiv - INFO - Sleeping: 1.989560 seconds
+2026-05-31 20:31:09 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=1400&max_results=100
+2026-05-31 20:31:09 - arxiv - INFO - Sleeping: 1.989111 seconds
+2026-05-31 20:31:11 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=1500&max_results=100
+2026-05-31 20:31:12 - arxiv - INFO - Sleeping: 1.990043 seconds
+2026-05-31 20:31:14 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=1600&max_results=100
+2026-05-31 20:31:15 - arxiv - INFO - Sleeping: 1.988745 seconds
+2026-05-31 20:31:17 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=1700&max_results=100
+2026-05-31 20:31:18 - arxiv - INFO - Sleeping: 1.990644 seconds
+2026-05-31 20:31:20 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=1800&max_results=100
+2026-05-31 20:31:20 - arxiv - INFO - Sleeping: 1.990060 seconds
+2026-05-31 20:31:22 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=1900&max_results=100
+2026-05-31 20:31:23 - __main__ - INFO - 📥 Получено 2000 статей из ArXiv
+2026-05-31 20:31:23 - __main__ - INFO - ✅ Собрано 0 статей из категории cs.LG
+2026-05-31 20:31:23 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-05-31 20:31:23 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 0 уникальных статей)
+2026-05-31 20:31:23 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_multiclass_fixed.csv
+2026-05-31 20:31:23 - __main__ - WARNING - ⚠️  Нет статей для сохранения
+2026-05-31 20:31:23 - __main__ - INFO - 📚 Сбор из ArXiv: quant-ph → Physics (макс. 1000)
+2026-05-31 20:31:23 - arxiv - INFO - Sleeping: 1.910506 seconds
+2026-05-31 20:31:25 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-31 20:31:28 - arxiv - INFO - Got first page: 100 of 180073 total results
+2026-05-31 20:31:28 - arxiv - INFO - Sleeping: 1.990824 seconds
+2026-05-31 20:31:30 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-05-31 20:31:31 - arxiv - INFO - Sleeping: 1.988423 seconds
+2026-05-31 20:31:33 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-05-31 20:31:34 - arxiv - INFO - Sleeping: 1.989850 seconds
+2026-05-31 20:31:36 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-05-31 20:31:38 - arxiv - INFO - Sleeping: 1.990007 seconds
+2026-05-31 20:31:40 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-05-31 20:31:41 - arxiv - INFO - Sleeping: 1.990147 seconds
+2026-05-31 20:31:43 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-05-31 20:31:44 - arxiv - INFO - Sleeping: 1.989960 seconds
+2026-05-31 20:31:46 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-05-31 20:31:48 - arxiv - INFO - Sleeping: 1.990339 seconds
+2026-05-31 20:31:50 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-05-31 20:31:51 - arxiv - INFO - Sleeping: 1.990510 seconds
+2026-05-31 20:31:53 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-05-31 20:31:54 - arxiv - INFO - Sleeping: 1.988642 seconds
+2026-05-31 20:31:56 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=900&max_results=100
+2026-05-31 20:31:57 - arxiv - INFO - Sleeping: 1.984827 seconds
+2026-05-31 20:31:59 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1000&max_results=100
+2026-05-31 20:32:00 - arxiv - INFO - Sleeping: 1.988222 seconds
+2026-05-31 20:32:02 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1100&max_results=100
+2026-05-31 20:32:03 - arxiv - INFO - Sleeping: 1.991335 seconds
+2026-05-31 20:32:05 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1200&max_results=100
+2026-05-31 20:32:06 - arxiv - INFO - Sleeping: 1.990125 seconds
+2026-05-31 20:32:08 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1300&max_results=100
+2026-05-31 20:32:09 - arxiv - INFO - Sleeping: 1.988520 seconds
+2026-05-31 20:32:11 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1400&max_results=100
+2026-05-31 20:32:12 - arxiv - INFO - Sleeping: 1.991723 seconds
+2026-05-31 20:32:14 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1500&max_results=100
+2026-05-31 20:32:16 - arxiv - INFO - Sleeping: 1.990146 seconds
+2026-05-31 20:32:18 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1600&max_results=100
+2026-05-31 20:32:19 - arxiv - INFO - Sleeping: 1.989687 seconds
+2026-05-31 20:32:21 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1700&max_results=100
+2026-05-31 20:32:22 - arxiv - INFO - Sleeping: 1.990333 seconds
+2026-05-31 20:32:24 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1800&max_results=100
+2026-05-31 20:32:25 - arxiv - INFO - Sleeping: 1.986906 seconds
+2026-05-31 20:32:27 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1900&max_results=100
+2026-05-31 20:32:28 - __main__ - INFO - 📥 Получено 2000 статей из ArXiv
+2026-05-31 20:33:35 - __main__ - INFO - ✅ Собрано 1187 статей из категории quant-ph
+2026-05-31 20:33:35 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-05-31 20:33:35 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 1187 уникальных статей)
+2026-05-31 20:33:35 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_multiclass_fixed.csv
+2026-05-31 20:33:35 - __main__ - INFO - ✅ Датасет успешно сохранён (1187 статей)
+2026-05-31 20:33:35 - __main__ - INFO - 📚 Сбор из ArXiv: math.PR → Mathematics (макс. 1000)
+2026-05-31 20:33:35 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-31 20:33:35 - arxiv - INFO - Got first page: 100 of 65845 total results
+2026-05-31 20:33:35 - arxiv - INFO - Sleeping: 1.991386 seconds
+2026-05-31 20:33:37 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-05-31 20:33:38 - arxiv - INFO - Sleeping: 1.991556 seconds
+2026-05-31 20:33:40 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-05-31 20:33:41 - arxiv - INFO - Sleeping: 1.991667 seconds
+2026-05-31 20:33:43 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-05-31 20:33:44 - arxiv - INFO - Sleeping: 1.983092 seconds
+2026-05-31 20:33:46 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-05-31 20:33:47 - arxiv - INFO - Sleeping: 1.991700 seconds
+2026-05-31 20:33:49 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-05-31 20:33:50 - arxiv - INFO - Sleeping: 1.991519 seconds
+2026-05-31 20:33:52 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-05-31 20:33:53 - arxiv - INFO - Sleeping: 1.991289 seconds
+2026-05-31 20:33:55 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-05-31 20:33:56 - arxiv - INFO - Sleeping: 1.986876 seconds
+2026-05-31 20:33:58 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-05-31 20:33:59 - arxiv - INFO - Sleeping: 1.990132 seconds
+2026-05-31 20:34:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=900&max_results=100
+2026-05-31 20:34:01 - arxiv - INFO - Sleeping: 1.991287 seconds
+2026-05-31 20:34:03 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=1000&max_results=100
+2026-05-31 20:34:05 - arxiv - INFO - Sleeping: 1.991583 seconds
+2026-05-31 20:34:07 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=1100&max_results=100
+2026-05-31 20:34:08 - arxiv - INFO - Sleeping: 1.989749 seconds
+2026-05-31 20:34:10 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=1200&max_results=100
+2026-05-31 20:34:12 - arxiv - INFO - Sleeping: 1.990781 seconds
+2026-05-31 20:34:14 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=1300&max_results=100
+2026-05-31 20:34:14 - arxiv - INFO - Sleeping: 1.985544 seconds
+2026-05-31 20:34:16 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=1400&max_results=100
+2026-05-31 20:34:17 - arxiv - INFO - Sleeping: 1.990317 seconds
+2026-05-31 20:34:19 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=1500&max_results=100
+2026-05-31 20:34:20 - arxiv - INFO - Sleeping: 1.990200 seconds
+2026-05-31 20:34:22 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=1600&max_results=100
+2026-05-31 20:34:24 - arxiv - INFO - Sleeping: 1.990068 seconds
+2026-05-31 20:34:26 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=1700&max_results=100
+2026-05-31 20:34:27 - arxiv - INFO - Sleeping: 1.990367 seconds
+2026-05-31 20:34:29 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=1800&max_results=100
+2026-05-31 20:34:29 - arxiv - INFO - Sleeping: 1.990238 seconds
+2026-05-31 20:34:31 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=1900&max_results=100
+2026-05-31 20:34:33 - __main__ - INFO - 📥 Получено 2000 статей из ArXiv
+2026-05-31 20:35:45 - __main__ - INFO - ✅ Собрано 1298 статей из категории math.PR
+2026-05-31 20:35:45 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-05-31 20:35:45 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 2485 уникальных статей)
+2026-05-31 20:35:45 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_multiclass_fixed.csv
+2026-05-31 20:35:45 - __main__ - INFO - ✅ Датасет успешно сохранён (2485 статей)
+2026-05-31 20:35:45 - __main__ - INFO - 📚 Сбор из ArXiv: econ.TH → Economics (макс. 1000)
+2026-05-31 20:35:45 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-31 20:35:46 - arxiv - INFO - Got first page: 100 of 3987 total results
+2026-05-31 20:35:46 - arxiv - INFO - Sleeping: 1.991834 seconds
+2026-05-31 20:35:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-05-31 20:35:49 - arxiv - INFO - Sleeping: 1.988945 seconds
+2026-05-31 20:35:51 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-05-31 20:35:52 - arxiv - INFO - Sleeping: 1.990742 seconds
+2026-05-31 20:35:54 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-05-31 20:35:54 - arxiv - INFO - Sleeping: 1.992033 seconds
+2026-05-31 20:35:56 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-05-31 20:35:57 - arxiv - INFO - Sleeping: 1.992467 seconds
+2026-05-31 20:35:59 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-05-31 20:36:00 - arxiv - INFO - Sleeping: 1.988802 seconds
+2026-05-31 20:36:02 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-05-31 20:36:03 - arxiv - INFO - Sleeping: 1.990804 seconds
+2026-05-31 20:36:05 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-05-31 20:36:06 - arxiv - INFO - Sleeping: 1.991992 seconds
+2026-05-31 20:36:08 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-05-31 20:36:09 - arxiv - INFO - Sleeping: 1.992302 seconds
+2026-05-31 20:36:11 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=900&max_results=100
+2026-05-31 20:36:12 - arxiv - INFO - Sleeping: 1.991537 seconds
+2026-05-31 20:36:14 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=1000&max_results=100
+2026-05-31 20:36:15 - arxiv - INFO - Sleeping: 1.990813 seconds
+2026-05-31 20:36:17 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=1100&max_results=100
+2026-05-31 20:36:18 - arxiv - INFO - Sleeping: 1.991125 seconds
+2026-05-31 20:36:20 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=1200&max_results=100
+2026-05-31 20:36:21 - arxiv - INFO - Sleeping: 1.988945 seconds
+2026-05-31 20:36:23 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=1300&max_results=100
+2026-05-31 20:36:24 - arxiv - INFO - Sleeping: 1.989384 seconds
+2026-05-31 20:36:26 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=1400&max_results=100
+2026-05-31 20:36:26 - arxiv - INFO - Sleeping: 1.991495 seconds
+2026-05-31 20:36:28 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=1500&max_results=100
+2026-05-31 20:36:29 - arxiv - INFO - Sleeping: 1.991865 seconds
+2026-05-31 20:36:31 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=1600&max_results=100
+2026-05-31 20:36:32 - arxiv - INFO - Sleeping: 1.988824 seconds
+2026-05-31 20:36:34 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=1700&max_results=100
+2026-05-31 20:36:35 - arxiv - INFO - Sleeping: 1.990750 seconds
+2026-05-31 20:36:37 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=1800&max_results=100
+2026-05-31 20:36:38 - arxiv - INFO - Sleeping: 1.991381 seconds
+2026-05-31 20:36:40 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=1900&max_results=100
+2026-05-31 20:36:40 - __main__ - INFO - 📥 Получено 2000 статей из ArXiv
+2026-05-31 20:37:57 - __main__ - INFO - ✅ Собрано 1386 статей из категории econ.TH
+2026-05-31 20:37:57 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-05-31 20:37:57 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 3871 уникальных статей)
+2026-05-31 20:37:57 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_multiclass_fixed.csv
+2026-05-31 20:37:57 - __main__ - INFO - ✅ Датасет успешно сохранён (3871 статей)
+2026-05-31 20:37:57 - __main__ - INFO - 📚 Сбор из ArXiv: stat.TH → Mathematics (макс. 1000)
+2026-05-31 20:37:57 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-31 20:37:58 - arxiv - INFO - Got empty first page; stopping generation
+2026-05-31 20:37:58 - __main__ - WARNING - ⚠️  ArXiv вернул пустой результат для stat.TH
+2026-05-31 20:37:58 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-05-31 20:37:58 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 3871 уникальных статей)
+2026-05-31 20:37:58 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_multiclass_fixed.csv
+2026-05-31 20:37:58 - __main__ - INFO - ✅ Датасет успешно сохранён (3871 статей)
+2026-05-31 20:37:58 - __main__ - INFO - 📚 Сбор из ArXiv: q-bio.NC → Biology (макс. 1000)
+2026-05-31 20:37:58 - arxiv - INFO - Sleeping: 1.790867 seconds
+2026-05-31 20:38:00 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-31 20:38:00 - arxiv - INFO - Got first page: 100 of 12091 total results
+2026-05-31 20:38:00 - arxiv - INFO - Sleeping: 1.989579 seconds
+2026-05-31 20:38:02 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-05-31 20:38:04 - arxiv - INFO - Sleeping: 1.988187 seconds
+2026-05-31 20:38:06 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-05-31 20:38:07 - arxiv - INFO - Sleeping: 1.990692 seconds
+2026-05-31 20:38:09 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-05-31 20:38:11 - arxiv - INFO - Sleeping: 1.989312 seconds
+2026-05-31 20:38:13 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-05-31 20:38:14 - arxiv - INFO - Sleeping: 1.989290 seconds
+2026-05-31 20:38:16 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-05-31 20:38:17 - arxiv - INFO - Sleeping: 1.989562 seconds
+2026-05-31 20:38:19 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-05-31 20:38:20 - arxiv - INFO - Sleeping: 1.989504 seconds
+2026-05-31 20:38:22 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-05-31 20:38:23 - arxiv - INFO - Sleeping: 1.988603 seconds
+2026-05-31 20:38:25 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-05-31 20:38:27 - arxiv - INFO - Sleeping: 1.991243 seconds
+2026-05-31 20:38:29 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=900&max_results=100
+2026-05-31 20:38:30 - arxiv - INFO - Sleeping: 1.986177 seconds
+2026-05-31 20:38:32 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=1000&max_results=100
+2026-05-31 20:38:33 - arxiv - INFO - Sleeping: 1.930517 seconds
+2026-05-31 20:38:35 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=1100&max_results=100
+2026-05-31 20:38:36 - arxiv - INFO - Sleeping: 1.989266 seconds
+2026-05-31 20:38:38 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=1200&max_results=100
+2026-05-31 20:38:39 - arxiv - INFO - Sleeping: 1.989651 seconds
+2026-05-31 20:38:41 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=1300&max_results=100
+2026-05-31 20:38:42 - arxiv - INFO - Sleeping: 1.990499 seconds
+2026-05-31 20:38:44 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=1400&max_results=100
+2026-05-31 20:38:45 - arxiv - INFO - Sleeping: 1.989710 seconds
+2026-05-31 20:38:47 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=1500&max_results=100
+2026-05-31 20:38:48 - arxiv - INFO - Sleeping: 1.989819 seconds
+2026-05-31 20:38:50 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=1600&max_results=100
+2026-05-31 20:38:51 - arxiv - INFO - Sleeping: 1.989109 seconds
+2026-05-31 20:38:53 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=1700&max_results=100
+2026-05-31 20:38:54 - arxiv - INFO - Sleeping: 1.989724 seconds
+2026-05-31 20:38:56 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=1800&max_results=100
+2026-05-31 20:38:57 - arxiv - INFO - Sleeping: 1.988691 seconds
+2026-05-31 20:38:59 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=1900&max_results=100
+2026-05-31 20:39:00 - __main__ - INFO - 📥 Получено 2000 статей из ArXiv
+2026-05-31 20:39:09 - __main__ - WARNING - ⚠️  Invalid DOI format: 1.5281/zenodo.1387210
+2026-05-31 20:40:17 - __main__ - INFO - ✅ Собрано 1393 статей из категории q-bio.NC
+2026-05-31 20:40:17 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-05-31 20:40:17 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 5264 уникальных статей)
+2026-05-31 20:40:17 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_multiclass_fixed.csv
+2026-05-31 20:40:18 - __main__ - INFO - ✅ Датасет успешно сохранён (5264 статей)
+2026-05-31 20:40:18 - __main__ - INFO - 
+2026-05-31 20:40:18 - __main__ - INFO - ================================================================================
+2026-05-31 20:40:18 - __main__ - INFO - 📊 СТАТИСТИКА СБОРА
+2026-05-31 20:40:18 - __main__ - INFO - ================================================================================
+2026-05-31 20:40:18 - __main__ - INFO - Всего статей: 5264
+2026-05-31 20:40:18 - __main__ - INFO - 
+2026-05-31 20:40:18 - __main__ - INFO - По источникам:
+2026-05-31 20:40:18 - __main__ - INFO -   arxiv: 5264
+2026-05-31 20:40:18 - __main__ - INFO - 
+2026-05-31 20:40:18 - __main__ - INFO - По категориям:
+2026-05-31 20:40:18 - __main__ - INFO -   Physics: 1233
+2026-05-31 20:40:18 - __main__ - INFO -   Mathematics: 1215
+2026-05-31 20:40:18 - __main__ - INFO -   Economics: 1063
+2026-05-31 20:40:18 - __main__ - INFO -   Biology: 977
+2026-05-31 20:40:18 - __main__ - INFO -   Computer Science: 413
+2026-05-31 20:40:18 - __main__ - INFO -   Machine Learning: 196
+2026-05-31 20:40:18 - __main__ - INFO -   Engineering: 69
+2026-05-31 20:40:18 - __main__ - INFO -   Artificial Intelligence: 49
+2026-05-31 20:40:18 - __main__ - INFO -   Social Sciences: 30
+2026-05-31 20:40:18 - __main__ - INFO -   Chemistry: 12
+2026-05-31 20:40:18 - __main__ - INFO -   Education: 5
+2026-05-31 20:40:18 - __main__ - INFO -   Medicine: 2
+2026-05-31 20:40:18 - __main__ - INFO - 
+2026-05-31 20:40:18 - __main__ - INFO - По языкам:
+2026-05-31 20:40:18 - __main__ - INFO -   en: 5264
+2026-05-31 20:40:18 - __main__ - INFO - 
+2026-05-31 20:40:18 - __main__ - INFO - По годам (топ-10):
+2026-05-31 20:40:18 - __main__ - INFO -   2026: 2485
+2026-05-31 20:40:18 - __main__ - INFO -   2025: 1945
+2026-05-31 20:40:18 - __main__ - INFO -   2024: 626
+2026-05-31 20:40:18 - __main__ - INFO -   2023: 208
+2026-05-31 20:40:18 - __main__ - INFO - 
+2026-05-31 20:40:18 - __main__ - INFO - Время сбора: 9.8 минут
+2026-05-31 20:40:18 - __main__ - INFO - Скорость: 8.99 статей/секунду
+2026-05-31 20:40:18 - __main__ - INFO - 
+2026-05-31 20:40:18 - __main__ - INFO - Checkpoint статистика:
+2026-05-31 20:40:18 - __main__ - INFO -   IDs: 30204
+2026-05-31 20:40:18 - __main__ - INFO -   Text hashes: 30204
+2026-05-31 20:40:18 - __main__ - INFO -   Title hashes: 30204
+2026-05-31 20:40:18 - __main__ - INFO -   DOIs: 1414
+2026-05-31 20:40:18 - __main__ - INFO - ================================================================================
+2026-05-31 20:40:18 - __main__ - INFO - 🔍 Валидация выходного файла...
+2026-05-31 20:40:18 - __main__ - INFO - ✅ Валидация пройдена: 5264 записей
+2026-05-31 20:40:18 - __main__ - INFO - ================================================================================
+2026-05-31 20:40:18 - __main__ - INFO - ✅ Сбор датасета завершён
+2026-05-31 20:40:18 - __main__ - INFO - ================================================================================

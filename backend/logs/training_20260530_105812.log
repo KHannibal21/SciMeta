@@ -1,0 +1,33 @@
+2026-05-30 10:58:12 - __main__ - INFO - ✅ Логирование настроено: logs\training_20260530_105812.log
+2026-05-30 10:58:12 - __main__ - INFO - ================================================================================
+2026-05-30 10:58:12 - __main__ - INFO - 🚀 Начало обучения модели / Модельді оқытуды бастау
+2026-05-30 10:58:12 - __main__ - INFO - ================================================================================
+2026-05-30 10:58:12 - __main__ - INFO - 📂 Загрузка датасета: data/scientific_papers_20260530_010922.csv
+2026-05-30 10:58:12 - __main__ - INFO -    Начальное количество образцов: 2760
+2026-05-30 10:58:12 - __main__ - INFO -    После удаления NaN: 2760
+2026-05-30 10:58:12 - __main__ - INFO -    После фильтрации длины (50-10000): 2760
+2026-05-30 10:58:12 - __main__ - INFO -    После дедупликации: 2760
+2026-05-30 10:58:12 - __main__ - INFO -    После фильтрации labels: 2760
+2026-05-30 10:58:12 - __main__ - INFO - 📊 Распределение labels:
+2026-05-30 10:58:12 - __main__ - INFO -    Mathematics: 755
+2026-05-30 10:58:12 - __main__ - INFO -    Physics: 754
+2026-05-30 10:58:12 - __main__ - INFO -    Machine Learning: 583
+2026-05-30 10:58:12 - __main__ - INFO -    Artificial Intelligence: 400
+2026-05-30 10:58:12 - __main__ - INFO -    Computer Science: 268
+2026-05-30 10:58:12 - __main__ - INFO - ✅ Финальный датасет: 2760 образцов, 5 классов
+2026-05-30 10:58:12 - __main__ - INFO - 🚂 Train: 2208, 🎯 Val: 552
+2026-05-30 10:58:12 - __main__ - INFO - 🤖 Загрузка модели: allenai/scibert_scivocab_uncased
+2026-05-30 10:58:13 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-30 10:58:13 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/config.json "HTTP/1.1 200 OK"
+2026-05-30 10:58:13 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-05-30 10:58:14 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-05-30 10:58:14 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-30 10:58:14 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-05-30 10:58:14 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-05-30 10:58:14 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-05-30 10:58:14 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/vocab.txt "HTTP/1.1 200 OK"
+2026-05-30 10:58:14 - __main__ - INFO - 🔄 Продолжение обучения из: models/bert_classifier
+2026-05-30 10:58:15 - __main__ - INFO - 🔤 Токенизация датасетов...
+2026-05-30 10:58:16 - __main__ - INFO - 🎯 Начало обучения...
+2026-05-30 11:03:45 - __main__ - INFO - ⏱️  ETA: 145.5 минут (2.43 часов)
+2026-05-30 11:07:39 - __main__ - WARNING - ⚠️  Обучение прервано пользователем

@@ -1,0 +1,53 @@
+2026-05-30 10:54:19 - __main__ - INFO - ✅ Логирование настроено: logs\collection_20260530_105419.log
+2026-05-30 10:54:19 - __main__ - INFO - 📂 Чекпоинт загружен: 2760 статей уже собрано
+2026-05-30 10:54:19 - __main__ - INFO - ================================================================================
+2026-05-30 10:54:19 - __main__ - INFO - 🚀 Начало сбора датасета
+2026-05-30 10:54:19 - __main__ - INFO - ================================================================================
+2026-05-30 10:54:19 - __main__ - INFO - 📚 Сбор из ArXiv: math → Mathematics
+2026-05-30 10:54:19 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-30 10:54:35 - arxiv - INFO - Got empty first page; stopping generation
+2026-05-30 10:54:35 - __main__ - WARNING - ⚠️  ArXiv вернул пустой результат для math
+2026-05-30 10:54:35 - __main__ - INFO - 📚 Сбор из ArXiv: math.CO → Mathematics
+2026-05-30 10:54:35 - arxiv - INFO - Sleeping: 2.987391 seconds
+2026-05-30 10:54:38 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-30 10:54:54 - arxiv - INFO - Got first page: 100 of 78549 total results
+2026-05-30 10:54:54 - arxiv - INFO - Sleeping: 2.990725 seconds
+2026-05-30 10:54:57 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-05-30 10:55:15 - arxiv - INFO - Sleeping: 2.991447 seconds
+2026-05-30 10:55:18 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-05-30 10:55:21 - arxiv - INFO - Sleeping: 2.990774 seconds
+2026-05-30 10:55:24 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-05-30 10:56:21 - arxiv - INFO - Sleeping: 2.999927 seconds
+2026-05-30 10:56:24 - arxiv - INFO - Requesting page (first: False, try: 1): https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-05-30 10:56:36 - arxiv - INFO - Sleeping: 2.999965 seconds
+2026-05-30 10:56:39 - arxiv - INFO - Requesting page (first: False, try: 2): https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-05-30 10:56:39 - arxiv - INFO - Sleeping: 2.999983 seconds
+2026-05-30 10:56:42 - arxiv - INFO - Requesting page (first: False, try: 3): https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-05-30 10:56:42 - __main__ - ERROR - ❌ Ошибка сбора из ArXiv для math.CO: Page request resulted in HTTP 429 (https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100)
+2026-05-30 10:56:42 - __main__ - INFO - 📚 Сбор из ArXiv: math.PR → Mathematics
+2026-05-30 10:56:42 - arxiv - INFO - Sleeping: 2.993177 seconds
+2026-05-30 10:56:45 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-30 10:56:46 - arxiv - INFO - Sleeping: 2.999983 seconds
+2026-05-30 10:56:49 - arxiv - INFO - Requesting page (first: True, try: 1): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-30 10:56:49 - arxiv - INFO - Sleeping: 2.999982 seconds
+2026-05-30 10:56:52 - arxiv - INFO - Requesting page (first: True, try: 2): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-30 10:56:52 - arxiv - INFO - Sleeping: 2.999983 seconds
+2026-05-30 10:56:55 - arxiv - INFO - Requesting page (first: True, try: 3): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-30 10:57:11 - __main__ - ERROR - ❌ Ошибка сбора из ArXiv для math.PR: Page request resulted in HTTP 429 (https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100)
+2026-05-30 10:57:11 - __main__ - WARNING - ⚠️  Неизвестная ArXiv категория: physics.hist-ph
+2026-05-30 10:57:11 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-05-30 10:57:11 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 0 уникальных статей)
+2026-05-30 10:57:11 - __main__ - INFO - 💾 Сохранение датасета: data\scientific_papers_20260530_105711.csv
+2026-05-30 10:57:11 - __main__ - WARNING - ⚠️  Нет статей для сохранения
+2026-05-30 10:57:11 - __main__ - INFO - 
+2026-05-30 10:57:11 - __main__ - INFO - ================================================================================
+2026-05-30 10:57:11 - __main__ - INFO - 📊 СТАТИСТИКА СБОРА
+2026-05-30 10:57:11 - __main__ - INFO - ================================================================================
+2026-05-30 10:57:11 - __main__ - INFO - Всего статей: 0
+2026-05-30 10:57:11 - __main__ - INFO - 
+2026-05-30 10:57:11 - __main__ - INFO - Время: 2.9 минут
+2026-05-30 10:57:11 - __main__ - INFO - Скорость: 0.00 статей/секунду
+2026-05-30 10:57:11 - __main__ - INFO - ================================================================================
+2026-05-30 10:57:11 - __main__ - INFO - ================================================================================
+2026-05-30 10:57:11 - __main__ - INFO - ✅ Сбор датасета завершён
+2026-05-30 10:57:11 - __main__ - INFO - ================================================================================

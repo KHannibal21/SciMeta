@@ -1,0 +1,129 @@
+2026-05-30 01:12:23 - __main__ - INFO - ✅ Логирование настроено: logs\training_20260530_011223.log
+2026-05-30 01:12:23 - __main__ - INFO - ================================================================================
+2026-05-30 01:12:23 - __main__ - INFO - 🚀 Начало обучения модели / Модельді оқытуды бастау
+2026-05-30 01:12:23 - __main__ - INFO - ================================================================================
+2026-05-30 01:12:23 - __main__ - INFO - 📂 Загрузка датасета: data/scientific_papers_20260530_010922.csv
+2026-05-30 01:12:24 - __main__ - INFO -    Начальное количество образцов: 2760
+2026-05-30 01:12:24 - __main__ - INFO -    После удаления NaN: 2760
+2026-05-30 01:12:24 - __main__ - INFO -    После фильтрации длины (50-10000): 2760
+2026-05-30 01:12:24 - __main__ - INFO -    После дедупликации: 2760
+2026-05-30 01:12:24 - __main__ - INFO -    После фильтрации labels: 2760
+2026-05-30 01:12:24 - __main__ - INFO - 📊 Распределение labels:
+2026-05-30 01:12:24 - __main__ - INFO -    Mathematics: 755
+2026-05-30 01:12:24 - __main__ - INFO -    Physics: 754
+2026-05-30 01:12:24 - __main__ - INFO -    Machine Learning: 583
+2026-05-30 01:12:24 - __main__ - INFO -    Artificial Intelligence: 400
+2026-05-30 01:12:24 - __main__ - INFO -    Computer Science: 268
+2026-05-30 01:12:24 - __main__ - INFO - ✅ Финальный датасет: 2760 образцов, 5 классов
+2026-05-30 01:12:24 - __main__ - INFO - 🚂 Train: 2208, 🎯 Val: 552
+2026-05-30 01:12:24 - __main__ - INFO - 🤖 Загрузка модели: allenai/scibert_scivocab_uncased
+2026-05-30 01:12:24 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-30 01:12:24 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-30 01:12:25 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/config.json "HTTP/1.1 200 OK"
+2026-05-30 01:12:25 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-05-30 01:12:25 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-05-30 01:12:25 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-05-30 01:12:26 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-05-30 01:12:26 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-05-30 01:12:26 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/vocab.txt "HTTP/1.1 200 OK"
+2026-05-30 01:12:26 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-30 01:12:26 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/config.json "HTTP/1.1 200 OK"
+2026-05-30 01:12:27 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-05-30 01:12:27 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased "HTTP/1.1 200 OK"
+2026-05-30 01:12:27 - __main__ - INFO - 🔤 Токенизация датасетов...
+2026-05-30 01:12:27 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/commits/main "HTTP/1.1 200 OK"
+2026-05-30 01:12:28 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/discussions?p=0 "HTTP/1.1 200 OK"
+2026-05-30 01:12:28 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/commits/refs%2Fpr%2F7 "HTTP/1.1 200 OK"
+2026-05-30 01:12:28 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/refs%2Fpr%2F7/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-05-30 01:12:28 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/refs%2Fpr%2F7/model.safetensors "HTTP/1.1 302 Found"
+2026-05-30 01:12:30 - __main__ - INFO - 🎯 Начало обучения...
+2026-05-30 01:20:53 - __main__ - INFO - ⏱️  ETA: 570.2 минут (9.50 часов)
+2026-05-30 01:26:56 - __main__ - INFO - ⏱️  ETA: 483.6 минут (8.06 часов)
+2026-05-30 01:31:31 - __main__ - INFO - ⏱️  ETA: 418.5 минут (6.97 часов)
+2026-05-30 01:36:08 - __main__ - INFO - ⏱️  ETA: 384.1 минут (6.40 часов)
+2026-05-30 01:41:13 - __main__ - INFO - ⏱️  ETA: 367.5 минут (6.12 часов)
+2026-05-30 01:50:03 - __main__ - INFO - ⏱️  ETA: 394.3 минут (6.57 часов)
+2026-05-30 01:57:42 - __main__ - INFO - ⏱️  ETA: 400.3 минут (6.67 часов)
+2026-05-30 02:03:03 - __main__ - INFO - ⏱️  ETA: 385.4 минут (6.42 часов)
+2026-05-30 02:07:36 - __main__ - INFO - ⏱️  ETA: 367.3 минут (6.12 часов)
+2026-05-30 02:12:07 - __main__ - INFO - ⏱️  ETA: 351.7 минут (5.86 часов)
+2026-05-30 02:19:34 - __main__ - INFO - ⏱️  ETA: 353.6 минут (5.89 часов)
+2026-05-30 02:24:07 - __main__ - INFO - ⏱️  ETA: 340.1 минут (5.67 часов)
+2026-05-30 02:28:39 - __main__ - INFO - ⏱️  ETA: 328.0 минут (5.47 часов)
+2026-05-30 02:33:10 - __main__ - INFO - ⏱️  ETA: 316.9 минут (5.28 часов)
+2026-05-30 02:37:48 - __main__ - INFO - ⏱️  ETA: 307.1 минут (5.12 часов)
+2026-05-30 02:45:15 - __main__ - INFO - ⏱️  ETA: 307.2 минут (5.12 часов)
+2026-05-30 02:49:49 - __main__ - INFO - ⏱️  ETA: 297.6 минут (4.96 часов)
+2026-05-30 02:54:20 - __main__ - INFO - ⏱️  ETA: 288.5 минут (4.81 часов)
+2026-05-30 02:58:52 - __main__ - INFO - ⏱️  ETA: 279.9 минут (4.67 часов)
+2026-05-30 03:03:23 - __main__ - INFO - ⏱️  ETA: 271.7 минут (4.53 часов)
+2026-05-30 03:10:49 - __main__ - INFO - ⏱️  ETA: 270.4 минут (4.51 часов)
+2026-05-30 03:15:23 - __main__ - INFO - ⏱️  ETA: 262.5 минут (4.38 часов)
+2026-05-30 03:19:56 - __main__ - INFO - ⏱️  ETA: 254.9 минут (4.25 часов)
+2026-05-30 03:24:29 - __main__ - INFO - ⏱️  ETA: 247.5 минут (4.12 часов)
+2026-05-30 03:29:02 - __main__ - INFO - ⏱️  ETA: 240.3 минут (4.01 часов)
+2026-05-30 03:36:33 - __main__ - INFO - ⏱️  ETA: 238.2 минут (3.97 часов)
+2026-05-30 03:41:08 - __main__ - INFO - ⏱️  ETA: 231.2 минут (3.85 часов)
+2026-05-30 03:45:45 - __main__ - INFO - ⏱️  ETA: 224.4 минут (3.74 часов)
+2026-05-30 03:50:18 - __main__ - INFO - ⏱️  ETA: 217.6 минут (3.63 часов)
+2026-05-30 03:54:48 - __main__ - INFO - ⏱️  ETA: 211.0 минут (3.52 часов)
+2026-05-30 04:02:10 - __main__ - INFO - ⏱️  ETA: 208.0 минут (3.47 часов)
+2026-05-30 04:06:40 - __main__ - INFO - ⏱️  ETA: 201.4 минут (3.36 часов)
+2026-05-30 04:11:11 - __main__ - INFO - ⏱️  ETA: 194.9 минут (3.25 часов)
+2026-05-30 04:15:45 - __main__ - INFO - ⏱️  ETA: 188.6 минут (3.14 часов)
+2026-05-30 04:20:15 - __main__ - INFO - ⏱️  ETA: 182.4 минут (3.04 часов)
+2026-05-30 04:27:32 - __main__ - INFO - ⏱️  ETA: 178.8 минут (2.98 часов)
+2026-05-30 04:32:03 - __main__ - INFO - ⏱️  ETA: 172.6 минут (2.88 часов)
+2026-05-30 04:36:33 - __main__ - INFO - ⏱️  ETA: 166.5 минут (2.77 часов)
+2026-05-30 04:41:05 - __main__ - INFO - ⏱️  ETA: 160.4 минут (2.67 часов)
+2026-05-30 04:45:37 - __main__ - INFO - ⏱️  ETA: 154.5 минут (2.58 часов)
+2026-05-30 04:52:59 - __main__ - INFO - ⏱️  ETA: 150.6 минут (2.51 часов)
+2026-05-30 04:57:33 - __main__ - INFO - ⏱️  ETA: 144.7 минут (2.41 часов)
+2026-05-30 05:02:11 - __main__ - INFO - ⏱️  ETA: 138.9 минут (2.31 часов)
+2026-05-30 05:06:43 - __main__ - INFO - ⏱️  ETA: 133.1 минут (2.22 часов)
+2026-05-30 05:11:15 - __main__ - INFO - ⏱️  ETA: 127.3 минут (2.12 часов)
+2026-05-30 05:18:38 - __main__ - INFO - ⏱️  ETA: 123.1 минут (2.05 часов)
+2026-05-30 05:23:08 - __main__ - INFO - ⏱️  ETA: 117.3 минут (1.96 часов)
+2026-05-30 05:27:40 - __main__ - INFO - ⏱️  ETA: 111.6 минут (1.86 часов)
+2026-05-30 05:32:13 - __main__ - INFO - ⏱️  ETA: 106.0 минут (1.77 часов)
+2026-05-30 05:36:47 - __main__ - INFO - ⏱️  ETA: 100.4 минут (1.67 часов)
+2026-05-30 05:44:12 - __main__ - INFO - ⏱️  ETA: 95.9 минут (1.60 часов)
+2026-05-30 05:48:42 - __main__ - INFO - ⏱️  ETA: 90.3 минут (1.50 часов)
+2026-05-30 05:53:12 - __main__ - INFO - ⏱️  ETA: 84.7 минут (1.41 часов)
+2026-05-30 05:57:42 - __main__ - INFO - ⏱️  ETA: 79.2 минут (1.32 часов)
+2026-05-30 06:02:16 - __main__ - INFO - ⏱️  ETA: 73.8 минут (1.23 часов)
+2026-05-30 06:09:33 - __main__ - INFO - ⏱️  ETA: 69.0 минут (1.15 часов)
+2026-05-30 06:14:06 - __main__ - INFO - ⏱️  ETA: 63.5 минут (1.06 часов)
+2026-05-30 06:18:33 - __main__ - INFO - ⏱️  ETA: 58.0 минут (0.97 часов)
+2026-05-30 06:23:03 - __main__ - INFO - ⏱️  ETA: 52.6 минут (0.88 часов)
+2026-05-30 06:27:36 - __main__ - INFO - ⏱️  ETA: 47.3 минут (0.79 часов)
+2026-05-30 06:35:02 - __main__ - INFO - ⏱️  ETA: 42.3 минут (0.70 часов)
+2026-05-30 06:39:30 - __main__ - INFO - ⏱️  ETA: 36.9 минут (0.62 часов)
+2026-05-30 06:44:02 - __main__ - INFO - ⏱️  ETA: 31.6 минут (0.53 часов)
+2026-05-30 06:48:32 - __main__ - INFO - ⏱️  ETA: 26.3 минут (0.44 часов)
+2026-05-30 06:53:00 - __main__ - INFO - ⏱️  ETA: 21.0 минут (0.35 часов)
+2026-05-30 07:00:24 - __main__ - INFO - ⏱️  ETA: 15.8 минут (0.26 часов)
+2026-05-30 07:04:57 - __main__ - INFO - ⏱️  ETA: 10.5 минут (0.18 часов)
+2026-05-30 07:09:28 - __main__ - INFO - ⏱️  ETA: 5.2 минут (0.09 часов)
+2026-05-30 07:14:01 - __main__ - INFO - ⏱️  ETA: 0.0 минут (0.00 часов)
+2026-05-30 07:16:52 - __main__ - INFO - 💾 Сохранение модели: models/bert_classifier
+2026-05-30 07:16:53 - __main__ - INFO - 📊 Оценка на validation set...
+2026-05-30 07:19:43 - __main__ - INFO - 🔮 Получение предсказаний...
+2026-05-30 07:22:33 - __main__ - INFO - 📊 Confusion matrix сохранён: models\bert_classifier\confusion_matrix.png
+2026-05-30 07:22:33 - __main__ - INFO - 🔍 Анализ 137 ошибочно классифицированных примеров
+2026-05-30 07:22:33 - __main__ - WARNING - ⚠️  Не удалось проанализировать ошибочные примеры: 'text'
+2026-05-30 07:22:33 - __main__ - WARNING - ⚠️  Не удалось построить learning curves: x and y must have same first dimension, but have shapes (13,) and (15,)
+2026-05-30 07:22:33 - __main__ - INFO - 📝 Генерация Model Card...
+2026-05-30 07:22:33 - __main__ - INFO - 📝 Model Card сохранён: models\bert_classifier\README.md
+2026-05-30 07:22:33 - __main__ - INFO - 📊 Метрики сохранены: models\bert_classifier\metrics.json
+2026-05-30 07:22:33 - __main__ - INFO - ================================================================================
+2026-05-30 07:22:33 - __main__ - INFO - ✅ Обучение завершено / Оқыту аяқталды
+2026-05-30 07:22:33 - __main__ - INFO - ================================================================================
+2026-05-30 07:22:33 - __main__ - INFO - ⏱️  Время обучения: 370.16 минут
+2026-05-30 07:22:33 - __main__ - INFO - 📊 Финальные метрики:
+2026-05-30 07:22:33 - __main__ - INFO -    Accuracy: 0.7518
+2026-05-30 07:22:33 - __main__ - INFO -    F1: 0.7472
+2026-05-30 07:22:33 - __main__ - INFO -    Precision: 0.7450
+2026-05-30 07:22:33 - __main__ - INFO -    Recall: 0.7518
+2026-05-30 07:22:33 - __main__ - INFO - 💾 Модель сохранена: models/bert_classifier
+2026-05-30 07:22:33 - __main__ - INFO - ================================================================================

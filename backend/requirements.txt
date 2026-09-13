@@ -1,0 +1,62 @@
+# ============================================================================
+# SciMeta Backend – Барлық тәуелділіктер (Full Package List)
+# ============================================================================
+
+# 🌐 Веб-фреймворк
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+python-dotenv
+
+# 🗄️ База данных
+sqlmodel
+sqlalchemy
+
+# 📄 Обработка документов (PDF, DOCX, TXT)
+PyMuPDF
+pdfminer.six
+python-docx
+chardet
+pytesseract
+Pillow
+
+# 🔍 NLP и машинное обучение
+spacy
+langdetect
+torch
+transformers
+datasets
+sentence-transformers
+huggingface-hub
+safetensors
+tokenizers
+scikit-learn
+joblib
+packaging
+keybert
+
+# 📊 Обработка данных и визуализация
+numpy
+pandas
+matplotlib
+seaborn
+
+# 🔍 Сбор данных и перевод
+requests
+arxiv
+deep-translator
+
+# 🎨 CLI и мониторинг
+tqdm
+rich
+psutil
+
+# ============================================================================
+# 💡 После установки обязательно загрузи spaCy‑модели:
+#    python -m spacy download en_core_web_sm
+#    python -m spacy download xx_ent_wiki_sm
+#
+# Проверка:
+#    python -c "import fastapi, torch, spacy, sqlmodel; print('OK')"
+# ============================================================================

@@ -1,0 +1,1673 @@
+2026-06-02 01:17:39 - __main__ - INFO - Логтау басталды: logs\collection_20260602_011739.log
+2026-06-02 01:17:39 - __main__ - INFO - ================================================================================
+2026-06-02 01:17:39 - __main__ - INFO - Датасет жинау басталды
+2026-06-02 01:17:39 - __main__ - INFO - ================================================================================
+2026-06-02 01:17:39 - __main__ - WARNING - Мына белгілерде arXiv санаттары жоқ, үлестері қайта бөлінеді: ['Environmental Science', 'Psychology']
+2026-06-02 01:17:39 - __main__ - INFO - Мақсаттар (санат бойынша): {'adap-org': 7, 'ao-sci': 7, 'astro-ph.CO': 7, 'astro-ph.EP': 7, 'astro-ph.GA': 7, 'astro-ph.HE': 7, 'astro-ph.IM': 7, 'astro-ph.SR': 7, 'atom-ph': 7, 'chao-dyn': 7, 'comp-gas': 7, 'cond-mat.dis-nn': 7, 'cond-mat.mes-hall': 7, 'cond-mat.mtrl-sci': 7, 'cond-mat.other': 6, 'cond-mat.quant-gas': 6, 'cond-mat.soft': 6, 'cond-mat.stat-mech': 6, 'cond-mat.str-el': 6, 'cond-mat.supr-con': 6, 'gr-qc': 6, 'hep-ex': 6, 'hep-lat': 6, 'hep-ph': 6, 'hep-th': 6, 'mtrl-th': 6, 'nlin.AO': 6, 'nlin.CD': 6, 'nlin.CG': 6, 'nlin.PS': 6, 'nlin.SI': 6, 'nucl-ex': 6, 'nucl-th': 6, 'patt-sol': 6, 'physics.acc-ph': 6, 'physics.ao-ph': 6, 'physics.app-ph': 6, 'physics.atom-ph': 6, 'physics.class-ph': 6, 'physics.comp-ph': 6, 'physics.data-an': 6, 'physics.flu-dyn': 6, 'physics.gen-ph': 6, 'physics.geo-ph': 6, 'physics.ins-det': 6, 'physics.optics': 6, 'physics.plasm-ph': 6, 'physics.pop-ph': 6, 'physics.space-ph': 6, 'plasm-ph': 6, 'quant-ph': 6, 'solv-int': 6, 'supr-con': 6, 'alg-geom': 9, 'bayes-an': 9, 'funct-an': 9, 'math.AC': 9, 'math.AG': 9, 'math.AP': 9, 'math.AT': 9, 'math.CA': 9, 'math.CO': 9, 'math.CT': 9, 'math.CV': 9, 'math.DG': 9, 'math.DS': 9, 'math.FA': 8, 'math.GM': 8, 'math.GN': 8, 'math.GR': 8, 'math.GT': 8, 'math.HO': 8, 'math.IT': 8, 'math.KT': 8, 'math.LO': 8, 'math.MG': 8, 'math.MP': 8, 'math.NA': 8, 'math.NT': 8, 'math.OA': 8, 'math.OC': 8, 'math.PR': 8, 'math.QA': 8, 'math.RA': 8, 'math.RT': 8, 'math.SG': 8, 'math.SP': 8, 'math.ST': 8, 'stat.AP': 8, 'stat.CO': 8, 'stat.ME': 8, 'stat.OT': 8, 'stat.TH': 8, 'chem-ph': 167, 'physics.chem-ph': 167, 'cmp-lg': 10, 'cs.AR': 9, 'cs.CC': 9, 'cs.CE': 9, 'cs.CG': 9, 'cs.CL': 9, 'cs.CR': 9, 'cs.CV': 9, 'cs.CY': 9, 'cs.DB': 9, 'cs.DC': 9, 'cs.DL': 9, 'cs.DM': 9, 'cs.DS': 9, 'cs.ET': 9, 'cs.FL': 9, 'cs.GL': 9, 'cs.GR': 9, 'cs.GT': 9, 'cs.HC': 9, 'cs.IR': 9, 'cs.IT': 9, 'cs.LO': 9, 'cs.MA': 9, 'cs.MM': 9, 'cs.MS': 9, 'cs.NA': 9, 'cs.NE': 9, 'cs.NI': 9, 'cs.OH': 9, 'cs.OS': 9, 'cs.PF': 9, 'cs.PL': 9, 'cs.SC': 9, 'cs.SD': 9, 'cs.SE': 9, 'cs.SI': 9, 'cs.AI': 334, 'cs.LG': 167, 'stat.ML': 166, 'cs.RO': 56, 'cs.SY': 56, 'eess.AS': 56, 'eess.IV': 56, 'eess.SP': 55, 'eess.SY': 55, 'econ.EM': 28, 'econ.GN': 28, 'econ.TH': 28, 'q-fin.CP': 28, 'q-fin.EC': 28, 'q-fin.GN': 28, 'q-fin.MF': 28, 'q-fin.PM': 28, 'q-fin.PR': 28, 'q-fin.RM': 28, 'q-fin.ST': 27, 'q-fin.TR': 27, 'physics.bio-ph': 31, 'q-bio.BM': 31, 'q-bio.CB': 31, 'q-bio.GN': 31, 'q-bio.MN': 30, 'q-bio.NC': 30, 'q-bio.OT': 30, 'q-bio.PE': 30, 'q-bio.QM': 30, 'q-bio.SC': 30, 'q-bio.TO': 30, 'physics.ed-ph': 334, 'physics.hist-ph': 166, 'physics.soc-ph': 166, 'physics.med-ph': 332, 'cs': 0, 'physics': 0, 'astro-ph': 0, 'cond-mat': 0, 'math': 0, 'stat': 0, 'q-bio': 0, 'econ': 0, 'q-fin': 0, 'eess': 0, 'nlin': 0}
+2026-06-02 01:17:39 - __main__ - INFO - Жинау лимиттері (oversample): {'adap-org': 9, 'ao-sci': 9, 'astro-ph.CO': 9, 'astro-ph.EP': 9, 'astro-ph.GA': 9, 'astro-ph.HE': 9, 'astro-ph.IM': 9, 'astro-ph.SR': 9, 'atom-ph': 9, 'chao-dyn': 9, 'comp-gas': 9, 'cond-mat.dis-nn': 9, 'cond-mat.mes-hall': 9, 'cond-mat.mtrl-sci': 9, 'cond-mat.other': 8, 'cond-mat.quant-gas': 8, 'cond-mat.soft': 8, 'cond-mat.stat-mech': 8, 'cond-mat.str-el': 8, 'cond-mat.supr-con': 8, 'gr-qc': 8, 'hep-ex': 8, 'hep-lat': 8, 'hep-ph': 8, 'hep-th': 8, 'mtrl-th': 8, 'nlin.AO': 8, 'nlin.CD': 8, 'nlin.CG': 8, 'nlin.PS': 8, 'nlin.SI': 8, 'nucl-ex': 8, 'nucl-th': 8, 'patt-sol': 8, 'physics.acc-ph': 8, 'physics.ao-ph': 8, 'physics.app-ph': 8, 'physics.atom-ph': 8, 'physics.class-ph': 8, 'physics.comp-ph': 8, 'physics.data-an': 8, 'physics.flu-dyn': 8, 'physics.gen-ph': 8, 'physics.geo-ph': 8, 'physics.ins-det': 8, 'physics.optics': 8, 'physics.plasm-ph': 8, 'physics.pop-ph': 8, 'physics.space-ph': 8, 'plasm-ph': 8, 'quant-ph': 8, 'solv-int': 8, 'supr-con': 8, 'alg-geom': 11, 'bayes-an': 11, 'funct-an': 11, 'math.AC': 11, 'math.AG': 11, 'math.AP': 11, 'math.AT': 11, 'math.CA': 11, 'math.CO': 11, 'math.CT': 11, 'math.CV': 11, 'math.DG': 11, 'math.DS': 11, 'math.FA': 10, 'math.GM': 10, 'math.GN': 10, 'math.GR': 10, 'math.GT': 10, 'math.HO': 10, 'math.IT': 10, 'math.KT': 10, 'math.LO': 10, 'math.MG': 10, 'math.MP': 10, 'math.NA': 10, 'math.NT': 10, 'math.OA': 10, 'math.OC': 10, 'math.PR': 10, 'math.QA': 10, 'math.RA': 10, 'math.RT': 10, 'math.SG': 10, 'math.SP': 10, 'math.ST': 10, 'stat.AP': 10, 'stat.CO': 10, 'stat.ME': 10, 'stat.OT': 10, 'stat.TH': 10, 'chem-ph': 201, 'physics.chem-ph': 201, 'cmp-lg': 12, 'cs.AR': 11, 'cs.CC': 11, 'cs.CE': 11, 'cs.CG': 11, 'cs.CL': 11, 'cs.CR': 11, 'cs.CV': 11, 'cs.CY': 11, 'cs.DB': 11, 'cs.DC': 11, 'cs.DL': 11, 'cs.DM': 11, 'cs.DS': 11, 'cs.ET': 11, 'cs.FL': 11, 'cs.GL': 11, 'cs.GR': 11, 'cs.GT': 11, 'cs.HC': 11, 'cs.IR': 11, 'cs.IT': 11, 'cs.LO': 11, 'cs.MA': 11, 'cs.MM': 11, 'cs.MS': 11, 'cs.NA': 11, 'cs.NE': 11, 'cs.NI': 11, 'cs.OH': 11, 'cs.OS': 11, 'cs.PF': 11, 'cs.PL': 11, 'cs.SC': 11, 'cs.SD': 11, 'cs.SE': 11, 'cs.SI': 11, 'cs.AI': 401, 'cs.LG': 201, 'stat.ML': 200, 'cs.RO': 68, 'cs.SY': 68, 'eess.AS': 68, 'eess.IV': 68, 'eess.SP': 66, 'eess.SY': 66, 'econ.EM': 34, 'econ.GN': 34, 'econ.TH': 34, 'q-fin.CP': 34, 'q-fin.EC': 34, 'q-fin.GN': 34, 'q-fin.MF': 34, 'q-fin.PM': 34, 'q-fin.PR': 34, 'q-fin.RM': 34, 'q-fin.ST': 33, 'q-fin.TR': 33, 'physics.bio-ph': 38, 'q-bio.BM': 38, 'q-bio.CB': 38, 'q-bio.GN': 38, 'q-bio.MN': 36, 'q-bio.NC': 36, 'q-bio.OT': 36, 'q-bio.PE': 36, 'q-bio.QM': 36, 'q-bio.SC': 36, 'q-bio.TO': 36, 'physics.ed-ph': 401, 'physics.hist-ph': 200, 'physics.soc-ph': 200, 'physics.med-ph': 399, 'cs': 0, 'physics': 0, 'astro-ph': 0, 'cond-mat': 0, 'math': 0, 'stat': 0, 'q-bio': 0, 'econ': 0, 'q-fin': 0, 'eess': 0, 'nlin': 0}
+2026-06-02 01:17:39 - __main__ - INFO - Мақсаттар (белгі бойынша): {'Artificial Intelligence': 334, 'Biology': 334, 'Chemistry': 334, 'Computer Science': 334, 'Economics': 334, 'Education': 334, 'Engineering': 334, 'Machine Learning': 333, 'Mathematics': 333, 'Medicine': 332, 'Physics': 332, 'Social Sciences': 332}
+2026-06-02 01:17:39 - __main__ - INFO - cs.AI санатынан жинау (макс. 401)
+2026-06-02 01:17:39 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:17:40 - arxiv - INFO - Got first page: 100 of 181532 total results
+2026-06-02 01:17:40 - arxiv - INFO - Sleeping: 3.983428 seconds
+2026-06-02 01:17:44 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:17:44 - arxiv - INFO - Sleeping: 3.989075 seconds
+2026-06-02 01:17:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-02 01:17:50 - arxiv - INFO - Sleeping: 3.984122 seconds
+2026-06-02 01:17:53 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-02 01:17:54 - arxiv - INFO - Sleeping: 3.988095 seconds
+2026-06-02 01:17:58 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-06-02 01:17:59 - arxiv - INFO - Sleeping: 3.987546 seconds
+2026-06-02 01:18:03 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-06-02 01:18:03 - arxiv - INFO - Sleeping: 3.989426 seconds
+2026-06-02 01:18:07 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-06-02 01:18:08 - arxiv - INFO - Sleeping: 3.988752 seconds
+2026-06-02 01:18:12 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-06-02 01:18:12 - arxiv - INFO - Sleeping: 3.987260 seconds
+2026-06-02 01:18:16 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-06-02 01:18:17 - __main__ - INFO - ArXiv-тен 802 мақала алынды
+2026-06-02 01:19:02 - __main__ - INFO - ✅ cs.AI санатынан 801 мақала жиналды
+2026-06-02 01:19:02 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:02 - __main__ - INFO - 0 дубликат жойылды, 801 қалды
+2026-06-02 01:19:02 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:02 - __main__ - INFO - Датасет сақталды (801 мақала)
+2026-06-02 01:19:02 - __main__ - INFO - Artificial Intelligence белгісінің жинау лимитіне жеттік
+2026-06-02 01:19:02 - __main__ - INFO - physics.bio-ph санатынан жинау (макс. 38)
+2026-06-02 01:19:02 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.bio-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:04 - arxiv - INFO - Got first page: 100 of 17705 total results
+2026-06-02 01:19:04 - __main__ - INFO - ArXiv-тен 76 мақала алынды
+2026-06-02 01:19:08 - __main__ - INFO - ✅ physics.bio-ph санатынан 76 мақала жиналды
+2026-06-02 01:19:08 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:08 - __main__ - INFO - 0 дубликат жойылды, 877 қалды
+2026-06-02 01:19:08 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:08 - __main__ - INFO - Датасет сақталды (877 мақала)
+2026-06-02 01:19:08 - __main__ - INFO - q-bio.BM санатынан жинау (макс. 38)
+2026-06-02 01:19:08 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.BM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:09 - arxiv - INFO - Got first page: 100 of 6734 total results
+2026-06-02 01:19:09 - __main__ - INFO - ArXiv-тен 76 мақала алынды
+2026-06-02 01:19:13 - __main__ - INFO - ✅ q-bio.BM санатынан 72 мақала жиналды
+2026-06-02 01:19:13 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:13 - __main__ - INFO - 0 дубликат жойылды, 949 қалды
+2026-06-02 01:19:13 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:14 - __main__ - INFO - Датасет сақталды (949 мақала)
+2026-06-02 01:19:14 - __main__ - INFO - q-bio.CB санатынан жинау (макс. 38)
+2026-06-02 01:19:14 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.CB&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:15 - arxiv - INFO - Got first page: 100 of 2450 total results
+2026-06-02 01:19:15 - __main__ - INFO - ArXiv-тен 76 мақала алынды
+2026-06-02 01:19:19 - __main__ - INFO - ✅ q-bio.CB санатынан 71 мақала жиналды
+2026-06-02 01:19:19 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:19 - __main__ - INFO - 0 дубликат жойылды, 1020 қалды
+2026-06-02 01:19:19 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:19 - __main__ - INFO - Датасет сақталды (1020 мақала)
+2026-06-02 01:19:19 - __main__ - INFO - q-bio.GN санатынан жинау (макс. 38)
+2026-06-02 01:19:19 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:20 - arxiv - INFO - Got first page: 100 of 3829 total results
+2026-06-02 01:19:20 - __main__ - INFO - ArXiv-тен 76 мақала алынды
+2026-06-02 01:19:25 - __main__ - INFO - ✅ q-bio.GN санатынан 73 мақала жиналды
+2026-06-02 01:19:25 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:25 - __main__ - INFO - 0 дубликат жойылды, 1093 қалды
+2026-06-02 01:19:25 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:25 - __main__ - INFO - Датасет сақталды (1093 мақала)
+2026-06-02 01:19:25 - __main__ - INFO - q-bio.MN санатынан жинау (макс. 36)
+2026-06-02 01:19:25 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.MN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:26 - arxiv - INFO - Got first page: 100 of 4155 total results
+2026-06-02 01:19:26 - __main__ - INFO - ArXiv-тен 72 мақала алынды
+2026-06-02 01:19:30 - __main__ - INFO - ✅ q-bio.MN санатынан 63 мақала жиналды
+2026-06-02 01:19:30 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:30 - __main__ - INFO - 0 дубликат жойылды, 1156 қалды
+2026-06-02 01:19:30 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:30 - __main__ - INFO - Датасет сақталды (1156 мақала)
+2026-06-02 01:19:30 - __main__ - INFO - q-bio.NC санатынан жинау (макс. 36)
+2026-06-02 01:19:30 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:32 - arxiv - INFO - Got first page: 100 of 12099 total results
+2026-06-02 01:19:32 - __main__ - INFO - ArXiv-тен 72 мақала алынды
+2026-06-02 01:19:36 - __main__ - INFO - ✅ q-bio.NC санатынан 66 мақала жиналды
+2026-06-02 01:19:36 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:36 - __main__ - INFO - 0 дубликат жойылды, 1222 қалды
+2026-06-02 01:19:36 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:36 - __main__ - INFO - Датасет сақталды (1222 мақала)
+2026-06-02 01:19:36 - __main__ - INFO - Biology белгісінің жинау лимитіне жеттік
+2026-06-02 01:19:36 - __main__ - INFO - q-bio.OT санатынан жинау (макс. 36)
+2026-06-02 01:19:36 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.OT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:38 - arxiv - INFO - Got first page: 100 of 1585 total results
+2026-06-02 01:19:38 - __main__ - INFO - ArXiv-тен 72 мақала алынды
+2026-06-02 01:19:42 - __main__ - INFO - ✅ q-bio.OT санатынан 71 мақала жиналды
+2026-06-02 01:19:42 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:42 - __main__ - INFO - 0 дубликат жойылды, 1293 қалды
+2026-06-02 01:19:42 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:42 - __main__ - INFO - Датасет сақталды (1293 мақала)
+2026-06-02 01:19:42 - __main__ - INFO - Biology белгісінің жинау лимитіне жеттік
+2026-06-02 01:19:42 - __main__ - INFO - q-bio.PE санатынан жинау (макс. 36)
+2026-06-02 01:19:42 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.PE&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:43 - arxiv - INFO - Got first page: 100 of 12988 total results
+2026-06-02 01:19:43 - __main__ - INFO - ArXiv-тен 72 мақала алынды
+2026-06-02 01:19:47 - __main__ - INFO - ✅ q-bio.PE санатынан 62 мақала жиналды
+2026-06-02 01:19:47 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:47 - __main__ - INFO - 0 дубликат жойылды, 1355 қалды
+2026-06-02 01:19:47 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:47 - __main__ - INFO - Датасет сақталды (1355 мақала)
+2026-06-02 01:19:47 - __main__ - INFO - Biology белгісінің жинау лимитіне жеттік
+2026-06-02 01:19:47 - __main__ - INFO - q-bio.QM санатынан жинау (макс. 36)
+2026-06-02 01:19:47 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.QM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:48 - arxiv - INFO - Got first page: 100 of 13161 total results
+2026-06-02 01:19:48 - __main__ - INFO - ArXiv-тен 72 мақала алынды
+2026-06-02 01:19:52 - __main__ - INFO - ✅ q-bio.QM санатынан 59 мақала жиналды
+2026-06-02 01:19:52 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:52 - __main__ - INFO - 0 дубликат жойылды, 1414 қалды
+2026-06-02 01:19:52 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:52 - __main__ - INFO - Датасет сақталды (1414 мақала)
+2026-06-02 01:19:52 - __main__ - INFO - Biology белгісінің жинау лимитіне жеттік
+2026-06-02 01:19:52 - __main__ - INFO - q-bio.SC санатынан жинау (макс. 36)
+2026-06-02 01:19:52 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.SC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:53 - arxiv - INFO - Got first page: 100 of 1806 total results
+2026-06-02 01:19:53 - __main__ - INFO - ArXiv-тен 72 мақала алынды
+2026-06-02 01:19:57 - __main__ - INFO - ✅ q-bio.SC санатынан 64 мақала жиналды
+2026-06-02 01:19:57 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:19:57 - __main__ - INFO - 0 дубликат жойылды, 1478 қалды
+2026-06-02 01:19:57 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:19:57 - __main__ - INFO - Датасет сақталды (1478 мақала)
+2026-06-02 01:19:57 - __main__ - INFO - Biology белгісінің жинау лимитіне жеттік
+2026-06-02 01:19:57 - __main__ - INFO - q-bio.TO санатынан жинау (макс. 36)
+2026-06-02 01:19:57 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.TO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:19:59 - arxiv - INFO - Got first page: 100 of 2616 total results
+2026-06-02 01:19:59 - __main__ - INFO - ArXiv-тен 72 мақала алынды
+2026-06-02 01:20:02 - __main__ - INFO - ✅ q-bio.TO санатынан 64 мақала жиналды
+2026-06-02 01:20:02 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:20:02 - __main__ - INFO - 0 дубликат жойылды, 1542 қалды
+2026-06-02 01:20:02 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:20:03 - __main__ - INFO - Датасет сақталды (1542 мақала)
+2026-06-02 01:20:03 - __main__ - INFO - Biology белгісінің жинау лимитіне жеттік
+2026-06-02 01:20:03 - __main__ - INFO - chem-ph санатынан жинау (макс. 201)
+2026-06-02 01:20:03 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Achem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:20:03 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:20:03 - __main__ - WARNING - chem-ph санаты бос
+2026-06-02 01:20:03 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:20:04 - __main__ - INFO - 0 дубликат жойылды, 1542 қалды
+2026-06-02 01:20:04 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:20:04 - __main__ - INFO - Датасет сақталды (1542 мақала)
+2026-06-02 01:20:04 - __main__ - INFO - physics.chem-ph санатынан жинау (макс. 201)
+2026-06-02 01:20:04 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:20:05 - arxiv - INFO - Got first page: 100 of 27341 total results
+2026-06-02 01:20:05 - arxiv - INFO - Sleeping: 3.989164 seconds
+2026-06-02 01:20:09 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:20:10 - arxiv - INFO - Sleeping: 3.982857 seconds
+2026-06-02 01:20:14 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-02 01:20:17 - arxiv - INFO - Sleeping: 3.989275 seconds
+2026-06-02 01:20:21 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-02 01:20:21 - arxiv - INFO - Sleeping: 3.987491 seconds
+2026-06-02 01:20:25 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-06-02 01:20:30 - __main__ - INFO - ArXiv-тен 402 мақала алынды
+2026-06-02 01:20:53 - __main__ - INFO - ✅ physics.chem-ph санатынан 398 мақала жиналды
+2026-06-02 01:20:53 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:20:53 - __main__ - INFO - 0 дубликат жойылды, 1940 қалды
+2026-06-02 01:20:53 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:20:53 - __main__ - INFO - Датасет сақталды (1940 мақала)
+2026-06-02 01:20:53 - __main__ - INFO - cmp-lg санатынан жинау (макс. 12)
+2026-06-02 01:20:53 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acmp-lg&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:20:54 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:20:54 - __main__ - WARNING - cmp-lg санаты бос
+2026-06-02 01:20:54 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:20:54 - __main__ - INFO - 0 дубликат жойылды, 1940 қалды
+2026-06-02 01:20:54 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:20:54 - __main__ - INFO - Датасет сақталды (1940 мақала)
+2026-06-02 01:20:54 - __main__ - INFO - cs.AR санатынан жинау (макс. 11)
+2026-06-02 01:20:54 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:20:55 - arxiv - INFO - Got first page: 100 of 8276 total results
+2026-06-02 01:20:55 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:20:57 - __main__ - INFO - ✅ cs.AR санатынан 20 мақала жиналды
+2026-06-02 01:20:57 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:20:57 - __main__ - INFO - 0 дубликат жойылды, 1960 қалды
+2026-06-02 01:20:57 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:20:57 - __main__ - INFO - Датасет сақталды (1960 мақала)
+2026-06-02 01:20:57 - __main__ - INFO - cs.CC санатынан жинау (макс. 11)
+2026-06-02 01:20:57 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:20:59 - arxiv - INFO - Got first page: 100 of 12893 total results
+2026-06-02 01:20:59 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:00 - __main__ - INFO - ✅ cs.CC санатынан 20 мақала жиналды
+2026-06-02 01:21:00 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:00 - __main__ - INFO - 0 дубликат жойылды, 1980 қалды
+2026-06-02 01:21:00 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:00 - __main__ - INFO - Датасет сақталды (1980 мақала)
+2026-06-02 01:21:00 - __main__ - INFO - cs.CE санатынан жинау (макс. 11)
+2026-06-02 01:21:00 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CE&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:02 - arxiv - INFO - Got first page: 100 of 10559 total results
+2026-06-02 01:21:02 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:03 - __main__ - INFO - ✅ cs.CE санатынан 16 мақала жиналды
+2026-06-02 01:21:03 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:03 - __main__ - INFO - 0 дубликат жойылды, 1996 қалды
+2026-06-02 01:21:03 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:03 - __main__ - INFO - Датасет сақталды (1996 мақала)
+2026-06-02 01:21:03 - __main__ - INFO - cs.CG санатынан жинау (макс. 11)
+2026-06-02 01:21:03 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:05 - arxiv - INFO - Got first page: 100 of 8068 total results
+2026-06-02 01:21:05 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:06 - __main__ - INFO - ✅ cs.CG санатынан 21 мақала жиналды
+2026-06-02 01:21:06 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:06 - __main__ - INFO - 0 дубликат жойылды, 2017 қалды
+2026-06-02 01:21:06 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:06 - __main__ - INFO - Датасет сақталды (2017 мақала)
+2026-06-02 01:21:06 - __main__ - INFO - cs.CL санатынан жинау (макс. 11)
+2026-06-02 01:21:06 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:09 - arxiv - INFO - Got first page: 100 of 110714 total results
+2026-06-02 01:21:09 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:09 - __main__ - INFO - ✅ cs.CL санатынан 14 мақала жиналды
+2026-06-02 01:21:09 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:10 - __main__ - INFO - 0 дубликат жойылды, 2031 қалды
+2026-06-02 01:21:10 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:10 - __main__ - INFO - Датасет сақталды (2031 мақала)
+2026-06-02 01:21:10 - __main__ - INFO - cs.CR санатынан жинау (макс. 11)
+2026-06-02 01:21:10 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:11 - arxiv - INFO - Got first page: 100 of 48731 total results
+2026-06-02 01:21:11 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:12 - __main__ - INFO - ✅ cs.CR санатынан 16 мақала жиналды
+2026-06-02 01:21:12 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:12 - __main__ - INFO - 0 дубликат жойылды, 2047 қалды
+2026-06-02 01:21:12 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:12 - __main__ - INFO - Датасет сақталды (2047 мақала)
+2026-06-02 01:21:12 - __main__ - INFO - cs.CV санатынан жинау (макс. 11)
+2026-06-02 01:21:12 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CV&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:13 - arxiv - INFO - Got first page: 100 of 194233 total results
+2026-06-02 01:21:13 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:14 - __main__ - INFO - ✅ cs.CV санатынан 16 мақала жиналды
+2026-06-02 01:21:14 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:14 - __main__ - INFO - 0 дубликат жойылды, 2063 қалды
+2026-06-02 01:21:14 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:15 - __main__ - INFO - Датасет сақталды (2063 мақала)
+2026-06-02 01:21:15 - __main__ - INFO - cs.CY санатынан жинау (макс. 11)
+2026-06-02 01:21:15 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CY&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:16 - arxiv - INFO - Got first page: 100 of 28611 total results
+2026-06-02 01:21:16 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:16 - __main__ - INFO - ✅ cs.CY санатынан 10 мақала жиналды
+2026-06-02 01:21:16 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:17 - __main__ - INFO - 0 дубликат жойылды, 2073 қалды
+2026-06-02 01:21:17 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:17 - __main__ - INFO - Датасет сақталды (2073 мақала)
+2026-06-02 01:21:17 - __main__ - INFO - cs.DB санатынан жинау (макс. 11)
+2026-06-02 01:21:17 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DB&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:18 - arxiv - INFO - Got first page: 100 of 11754 total results
+2026-06-02 01:21:18 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:19 - __main__ - INFO - ✅ cs.DB санатынан 18 мақала жиналды
+2026-06-02 01:21:19 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:19 - __main__ - INFO - 0 дубликат жойылды, 2091 қалды
+2026-06-02 01:21:19 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:19 - __main__ - INFO - Датасет сақталды (2091 мақала)
+2026-06-02 01:21:19 - __main__ - INFO - cs.DC санатынан жинау (макс. 11)
+2026-06-02 01:21:19 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:20 - arxiv - INFO - Got first page: 100 of 28698 total results
+2026-06-02 01:21:20 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:21 - __main__ - INFO - ✅ cs.DC санатынан 17 мақала жиналды
+2026-06-02 01:21:21 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:21 - __main__ - INFO - 0 дубликат жойылды, 2108 қалды
+2026-06-02 01:21:21 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:22 - __main__ - INFO - Датасет сақталды (2108 мақала)
+2026-06-02 01:21:22 - __main__ - INFO - cs.DL санатынан жинау (макс. 11)
+2026-06-02 01:21:22 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:23 - arxiv - INFO - Got first page: 100 of 6027 total results
+2026-06-02 01:21:23 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:24 - __main__ - INFO - ✅ cs.DL санатынан 21 мақала жиналды
+2026-06-02 01:21:24 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:24 - __main__ - INFO - 0 дубликат жойылды, 2129 қалды
+2026-06-02 01:21:24 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:25 - __main__ - INFO - Датасет сақталды (2129 мақала)
+2026-06-02 01:21:25 - __main__ - INFO - cs.DM санатынан жинау (макс. 11)
+2026-06-02 01:21:25 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:26 - arxiv - INFO - Got first page: 100 of 15612 total results
+2026-06-02 01:21:26 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:27 - __main__ - INFO - ✅ cs.DM санатынан 19 мақала жиналды
+2026-06-02 01:21:27 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:27 - __main__ - INFO - 0 дубликат жойылды, 2148 қалды
+2026-06-02 01:21:27 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:27 - __main__ - INFO - Датасет сақталды (2148 мақала)
+2026-06-02 01:21:27 - __main__ - INFO - cs.DS санатынан жинау (макс. 11)
+2026-06-02 01:21:27 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:29 - arxiv - INFO - Got first page: 100 of 28854 total results
+2026-06-02 01:21:29 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:29 - __main__ - INFO - ✅ cs.DS санатынан 10 мақала жиналды
+2026-06-02 01:21:29 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:30 - __main__ - INFO - 0 дубликат жойылды, 2158 қалды
+2026-06-02 01:21:30 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:30 - __main__ - INFO - Датасет сақталды (2158 мақала)
+2026-06-02 01:21:30 - __main__ - INFO - cs.ET санатынан жинау (макс. 11)
+2026-06-02 01:21:30 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.ET&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:32 - arxiv - INFO - Got first page: 100 of 7335 total results
+2026-06-02 01:21:32 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:33 - __main__ - INFO - ✅ cs.ET санатынан 17 мақала жиналды
+2026-06-02 01:21:33 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:33 - __main__ - INFO - 0 дубликат жойылды, 2175 қалды
+2026-06-02 01:21:33 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:33 - __main__ - INFO - Датасет сақталды (2175 мақала)
+2026-06-02 01:21:33 - __main__ - INFO - cs.FL санатынан жинау (макс. 11)
+2026-06-02 01:21:33 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.FL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:35 - arxiv - INFO - Got first page: 100 of 5999 total results
+2026-06-02 01:21:35 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:36 - __main__ - INFO - ✅ cs.FL санатынан 20 мақала жиналды
+2026-06-02 01:21:36 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:36 - __main__ - INFO - 0 дубликат жойылды, 2195 қалды
+2026-06-02 01:21:36 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:36 - __main__ - INFO - Датасет сақталды (2195 мақала)
+2026-06-02 01:21:36 - __main__ - INFO - cs.GL санатынан жинау (макс. 11)
+2026-06-02 01:21:36 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.GL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:37 - arxiv - INFO - Got first page: 100 of 239 total results
+2026-06-02 01:21:37 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:39 - __main__ - INFO - ✅ cs.GL санатынан 22 мақала жиналды
+2026-06-02 01:21:39 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:39 - __main__ - INFO - 0 дубликат жойылды, 2217 қалды
+2026-06-02 01:21:39 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:39 - __main__ - INFO - Датасет сақталды (2217 мақала)
+2026-06-02 01:21:39 - __main__ - INFO - cs.GR санатынан жинау (макс. 11)
+2026-06-02 01:21:39 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.GR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:40 - arxiv - INFO - Got first page: 100 of 9235 total results
+2026-06-02 01:21:40 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:41 - __main__ - INFO - ✅ cs.GR санатынан 17 мақала жиналды
+2026-06-02 01:21:41 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:41 - __main__ - INFO - 0 дубликат жойылды, 2234 қалды
+2026-06-02 01:21:41 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:41 - __main__ - INFO - Датасет сақталды (2234 мақала)
+2026-06-02 01:21:41 - __main__ - INFO - cs.GT санатынан жинау (макс. 11)
+2026-06-02 01:21:41 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.GT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:43 - arxiv - INFO - Got first page: 100 of 14764 total results
+2026-06-02 01:21:43 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:44 - __main__ - INFO - ✅ cs.GT санатынан 18 мақала жиналды
+2026-06-02 01:21:44 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:44 - __main__ - INFO - 0 дубликат жойылды, 2252 қалды
+2026-06-02 01:21:44 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:44 - __main__ - INFO - Датасет сақталды (2252 мақала)
+2026-06-02 01:21:44 - __main__ - INFO - cs.HC санатынан жинау (макс. 11)
+2026-06-02 01:21:44 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.HC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:46 - arxiv - INFO - Got first page: 100 of 30667 total results
+2026-06-02 01:21:46 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:46 - __main__ - INFO - ✅ cs.HC санатынан 5 мақала жиналды
+2026-06-02 01:21:46 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:46 - __main__ - INFO - 0 дубликат жойылды, 2257 қалды
+2026-06-02 01:21:46 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:46 - __main__ - INFO - Датасет сақталды (2257 мақала)
+2026-06-02 01:21:46 - __main__ - INFO - cs.IR санатынан жинау (макс. 11)
+2026-06-02 01:21:46 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.IR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:48 - arxiv - INFO - Got first page: 100 of 25491 total results
+2026-06-02 01:21:48 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:48 - __main__ - INFO - ✅ cs.IR санатынан 9 мақала жиналды
+2026-06-02 01:21:48 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:48 - __main__ - INFO - 0 дубликат жойылды, 2266 қалды
+2026-06-02 01:21:48 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:48 - __main__ - INFO - Датасет сақталды (2266 мақала)
+2026-06-02 01:21:48 - __main__ - INFO - cs.IT санатынан жинау (макс. 11)
+2026-06-02 01:21:48 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.IT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:50 - arxiv - INFO - Got first page: 100 of 54557 total results
+2026-06-02 01:21:50 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:51 - __main__ - INFO - ✅ cs.IT санатынан 22 мақала жиналды
+2026-06-02 01:21:51 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:51 - __main__ - INFO - 0 дубликат жойылды, 2288 қалды
+2026-06-02 01:21:51 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:51 - __main__ - INFO - Датасет сақталды (2288 мақала)
+2026-06-02 01:21:51 - __main__ - INFO - cs.LO санатынан жинау (макс. 11)
+2026-06-02 01:21:51 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:53 - arxiv - INFO - Got first page: 100 of 19416 total results
+2026-06-02 01:21:53 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:54 - __main__ - INFO - ✅ cs.LO санатынан 9 мақала жиналды
+2026-06-02 01:21:54 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:54 - __main__ - INFO - 0 дубликат жойылды, 2297 қалды
+2026-06-02 01:21:54 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:54 - __main__ - INFO - Датасет сақталды (2297 мақала)
+2026-06-02 01:21:54 - __main__ - INFO - cs.MA санатынан жинау (макс. 11)
+2026-06-02 01:21:54 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.MA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:56 - arxiv - INFO - Got first page: 100 of 12458 total results
+2026-06-02 01:21:56 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:56 - __main__ - INFO - ✅ cs.MA санатынан 5 мақала жиналды
+2026-06-02 01:21:56 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:57 - __main__ - INFO - 0 дубликат жойылды, 2302 қалды
+2026-06-02 01:21:57 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:57 - __main__ - INFO - Датасет сақталды (2302 мақала)
+2026-06-02 01:21:57 - __main__ - INFO - cs.MM санатынан жинау (макс. 11)
+2026-06-02 01:21:57 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.MM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:21:58 - arxiv - INFO - Got first page: 100 of 9587 total results
+2026-06-02 01:21:58 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:21:59 - __main__ - INFO - ✅ cs.MM санатынан 12 мақала жиналды
+2026-06-02 01:21:59 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:21:59 - __main__ - INFO - 0 дубликат жойылды, 2314 қалды
+2026-06-02 01:21:59 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:21:59 - __main__ - INFO - Датасет сақталды (2314 мақала)
+2026-06-02 01:21:59 - __main__ - INFO - cs.MS санатынан жинау (макс. 11)
+2026-06-02 01:21:59 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.MS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:01 - arxiv - INFO - Got first page: 100 of 2642 total results
+2026-06-02 01:22:01 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:03 - __main__ - INFO - ✅ cs.MS санатынан 20 мақала жиналды
+2026-06-02 01:22:03 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:03 - __main__ - INFO - 0 дубликат жойылды, 2334 қалды
+2026-06-02 01:22:03 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:03 - __main__ - INFO - Датасет сақталды (2334 мақала)
+2026-06-02 01:22:03 - __main__ - INFO - cs.NA санатынан жинау (макс. 11)
+2026-06-02 01:22:03 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.NA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:04 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:22:04 - __main__ - WARNING - cs.NA санаты бос
+2026-06-02 01:22:04 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:04 - __main__ - INFO - 0 дубликат жойылды, 2334 қалды
+2026-06-02 01:22:04 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:04 - __main__ - INFO - Датасет сақталды (2334 мақала)
+2026-06-02 01:22:04 - __main__ - INFO - cs.NE санатынан жинау (макс. 11)
+2026-06-02 01:22:04 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.NE&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:05 - arxiv - INFO - Got first page: 100 of 17747 total results
+2026-06-02 01:22:05 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:06 - __main__ - INFO - ✅ cs.NE санатынан 9 мақала жиналды
+2026-06-02 01:22:06 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:06 - __main__ - INFO - 0 дубликат жойылды, 2343 қалды
+2026-06-02 01:22:06 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:06 - __main__ - INFO - Датасет сақталды (2343 мақала)
+2026-06-02 01:22:06 - __main__ - INFO - Computer Science белгісінің жинау лимитіне жеттік
+2026-06-02 01:22:06 - __main__ - INFO - cs.NI санатынан жинау (макс. 11)
+2026-06-02 01:22:06 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.NI&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:07 - arxiv - INFO - Got first page: 100 of 27452 total results
+2026-06-02 01:22:07 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:08 - __main__ - INFO - ✅ cs.NI санатынан 15 мақала жиналды
+2026-06-02 01:22:08 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:08 - __main__ - INFO - 0 дубликат жойылды, 2358 қалды
+2026-06-02 01:22:08 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:08 - __main__ - INFO - Датасет сақталды (2358 мақала)
+2026-06-02 01:22:08 - __main__ - INFO - Computer Science белгісінің жинау лимитіне жеттік
+2026-06-02 01:22:08 - __main__ - INFO - cs.OH санатынан жинау (макс. 11)
+2026-06-02 01:22:08 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.OH&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:09 - arxiv - INFO - Got first page: 100 of 2314 total results
+2026-06-02 01:22:09 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:11 - __main__ - INFO - ✅ cs.OH санатынан 22 мақала жиналды
+2026-06-02 01:22:11 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:11 - __main__ - INFO - 0 дубликат жойылды, 2380 қалды
+2026-06-02 01:22:11 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:11 - __main__ - INFO - Датасет сақталды (2380 мақала)
+2026-06-02 01:22:11 - __main__ - INFO - Computer Science белгісінің жинау лимитіне жеттік
+2026-06-02 01:22:11 - __main__ - INFO - cs.OS санатынан жинау (макс. 11)
+2026-06-02 01:22:11 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.OS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:12 - arxiv - INFO - Got first page: 100 of 1358 total results
+2026-06-02 01:22:12 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:13 - __main__ - INFO - ✅ cs.OS санатынан 21 мақала жиналды
+2026-06-02 01:22:13 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:14 - __main__ - INFO - 0 дубликат жойылды, 2401 қалды
+2026-06-02 01:22:14 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:14 - __main__ - INFO - Датасет сақталды (2401 мақала)
+2026-06-02 01:22:14 - __main__ - INFO - Computer Science белгісінің жинау лимитіне жеттік
+2026-06-02 01:22:14 - __main__ - INFO - cs.PF санатынан жинау (макс. 11)
+2026-06-02 01:22:14 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.PF&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:15 - arxiv - INFO - Got first page: 100 of 5254 total results
+2026-06-02 01:22:15 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:16 - __main__ - INFO - ✅ cs.PF санатынан 13 мақала жиналды
+2026-06-02 01:22:16 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:16 - __main__ - INFO - 0 дубликат жойылды, 2414 қалды
+2026-06-02 01:22:16 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:16 - __main__ - INFO - Датасет сақталды (2414 мақала)
+2026-06-02 01:22:16 - __main__ - INFO - Computer Science белгісінің жинау лимитіне жеттік
+2026-06-02 01:22:16 - __main__ - INFO - cs.PL санатынан жинау (макс. 11)
+2026-06-02 01:22:16 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.PL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:17 - arxiv - INFO - Got first page: 100 of 9841 total results
+2026-06-02 01:22:17 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:18 - __main__ - INFO - ✅ cs.PL санатынан 16 мақала жиналды
+2026-06-02 01:22:18 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:18 - __main__ - INFO - 0 дубликат жойылды, 2430 қалды
+2026-06-02 01:22:18 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:18 - __main__ - INFO - Датасет сақталды (2430 мақала)
+2026-06-02 01:22:18 - __main__ - INFO - Computer Science белгісінің жинау лимитіне жеттік
+2026-06-02 01:22:18 - __main__ - INFO - cs.SC санатынан жинау (макс. 11)
+2026-06-02 01:22:18 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.SC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:20 - arxiv - INFO - Got first page: 100 of 3122 total results
+2026-06-02 01:22:20 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:21 - __main__ - INFO - ✅ cs.SC санатынан 21 мақала жиналды
+2026-06-02 01:22:21 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:21 - __main__ - INFO - 0 дубликат жойылды, 2451 қалды
+2026-06-02 01:22:21 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:22 - __main__ - INFO - Датасет сақталды (2451 мақала)
+2026-06-02 01:22:22 - __main__ - INFO - Computer Science белгісінің жинау лимитіне жеттік
+2026-06-02 01:22:22 - __main__ - INFO - cs.SD санатынан жинау (макс. 11)
+2026-06-02 01:22:22 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.SD&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:23 - arxiv - INFO - Got first page: 100 of 20790 total results
+2026-06-02 01:22:23 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:23 - __main__ - INFO - ✅ cs.SD санатынан 5 мақала жиналды
+2026-06-02 01:22:23 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:24 - __main__ - INFO - 0 дубликат жойылды, 2456 қалды
+2026-06-02 01:22:24 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:24 - __main__ - INFO - Датасет сақталды (2456 мақала)
+2026-06-02 01:22:24 - __main__ - INFO - Computer Science белгісінің жинау лимитіне жеттік
+2026-06-02 01:22:24 - __main__ - INFO - cs.SE санатынан жинау (макс. 11)
+2026-06-02 01:22:24 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.SE&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:25 - arxiv - INFO - Got first page: 100 of 26974 total results
+2026-06-02 01:22:25 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:26 - __main__ - INFO - ✅ cs.SE санатынан 9 мақала жиналды
+2026-06-02 01:22:26 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:26 - __main__ - INFO - 0 дубликат жойылды, 2465 қалды
+2026-06-02 01:22:26 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:26 - __main__ - INFO - Датасет сақталды (2465 мақала)
+2026-06-02 01:22:26 - __main__ - INFO - Computer Science белгісінің жинау лимитіне жеттік
+2026-06-02 01:22:26 - __main__ - INFO - cs.SI санатынан жинау (макс. 11)
+2026-06-02 01:22:26 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.SI&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:28 - arxiv - INFO - Got first page: 100 of 23416 total results
+2026-06-02 01:22:28 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:22:28 - __main__ - INFO - ✅ cs.SI санатынан 12 мақала жиналды
+2026-06-02 01:22:28 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:29 - __main__ - INFO - 0 дубликат жойылды, 2477 қалды
+2026-06-02 01:22:29 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:29 - __main__ - INFO - Датасет сақталды (2477 мақала)
+2026-06-02 01:22:29 - __main__ - INFO - Computer Science белгісінің жинау лимитіне жеттік
+2026-06-02 01:22:29 - __main__ - INFO - econ.EM санатынан жинау (макс. 34)
+2026-06-02 01:22:29 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.EM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:31 - arxiv - INFO - Got first page: 100 of 5427 total results
+2026-06-02 01:22:31 - __main__ - INFO - ArXiv-тен 68 мақала алынды
+2026-06-02 01:22:35 - __main__ - INFO - ✅ econ.EM санатынан 66 мақала жиналды
+2026-06-02 01:22:35 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:35 - __main__ - INFO - 0 дубликат жойылды, 2543 қалды
+2026-06-02 01:22:35 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:35 - __main__ - INFO - Датасет сақталды (2543 мақала)
+2026-06-02 01:22:35 - __main__ - INFO - econ.GN санатынан жинау (макс. 34)
+2026-06-02 01:22:35 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:36 - arxiv - INFO - Got first page: 100 of 7120 total results
+2026-06-02 01:22:36 - __main__ - INFO - ArXiv-тен 68 мақала алынды
+2026-06-02 01:22:40 - __main__ - INFO - ✅ econ.GN санатынан 64 мақала жиналды
+2026-06-02 01:22:40 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:40 - __main__ - INFO - 0 дубликат жойылды, 2607 қалды
+2026-06-02 01:22:40 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:40 - __main__ - INFO - Датасет сақталды (2607 мақала)
+2026-06-02 01:22:40 - __main__ - INFO - econ.TH санатынан жинау (макс. 34)
+2026-06-02 01:22:40 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:42 - arxiv - INFO - Got first page: 100 of 3993 total results
+2026-06-02 01:22:42 - __main__ - INFO - ArXiv-тен 68 мақала алынды
+2026-06-02 01:22:45 - __main__ - INFO - ✅ econ.TH санатынан 58 мақала жиналды
+2026-06-02 01:22:45 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:45 - __main__ - INFO - 0 дубликат жойылды, 2665 қалды
+2026-06-02 01:22:45 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:45 - __main__ - INFO - Датасет сақталды (2665 мақала)
+2026-06-02 01:22:45 - __main__ - INFO - q-fin.CP санатынан жинау (макс. 34)
+2026-06-02 01:22:45 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.CP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:46 - arxiv - INFO - Got first page: 100 of 3209 total results
+2026-06-02 01:22:46 - __main__ - INFO - ArXiv-тен 68 мақала алынды
+2026-06-02 01:22:50 - __main__ - INFO - ✅ q-fin.CP санатынан 66 мақала жиналды
+2026-06-02 01:22:50 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:50 - __main__ - INFO - 0 дубликат жойылды, 2731 қалды
+2026-06-02 01:22:50 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:50 - __main__ - INFO - Датасет сақталды (2731 мақала)
+2026-06-02 01:22:50 - __main__ - INFO - q-fin.EC санатынан жинау (макс. 34)
+2026-06-02 01:22:50 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.EC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:51 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:22:51 - __main__ - WARNING - q-fin.EC санаты бос
+2026-06-02 01:22:51 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:51 - __main__ - INFO - 0 дубликат жойылды, 2731 қалды
+2026-06-02 01:22:51 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:52 - __main__ - INFO - Датасет сақталды (2731 мақала)
+2026-06-02 01:22:52 - __main__ - INFO - q-fin.GN санатынан жинау (макс. 34)
+2026-06-02 01:22:52 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:53 - arxiv - INFO - Got first page: 100 of 3012 total results
+2026-06-02 01:22:53 - __main__ - INFO - ArXiv-тен 68 мақала алынды
+2026-06-02 01:22:56 - __main__ - INFO - ✅ q-fin.GN санатынан 57 мақала жиналды
+2026-06-02 01:22:56 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:22:56 - __main__ - INFO - 0 дубликат жойылды, 2788 қалды
+2026-06-02 01:22:56 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:22:56 - __main__ - INFO - Датасет сақталды (2788 мақала)
+2026-06-02 01:22:56 - __main__ - INFO - q-fin.MF санатынан жинау (макс. 34)
+2026-06-02 01:22:56 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.MF&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:22:58 - arxiv - INFO - Got first page: 100 of 3230 total results
+2026-06-02 01:22:58 - __main__ - INFO - ArXiv-тен 68 мақала алынды
+2026-06-02 01:23:01 - __main__ - INFO - ✅ q-fin.MF санатынан 56 мақала жиналды
+2026-06-02 01:23:01 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:23:01 - __main__ - INFO - 0 дубликат жойылды, 2844 қалды
+2026-06-02 01:23:01 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:23:01 - __main__ - INFO - Датасет сақталды (2844 мақала)
+2026-06-02 01:23:01 - __main__ - INFO - q-fin.PM санатынан жинау (макс. 34)
+2026-06-02 01:23:01 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.PM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:23:02 - arxiv - INFO - Got first page: 100 of 2363 total results
+2026-06-02 01:23:02 - __main__ - INFO - ArXiv-тен 68 мақала алынды
+2026-06-02 01:23:05 - __main__ - INFO - ✅ q-fin.PM санатынан 50 мақала жиналды
+2026-06-02 01:23:05 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:23:06 - __main__ - INFO - 0 дубликат жойылды, 2894 қалды
+2026-06-02 01:23:06 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:23:06 - __main__ - INFO - Датасет сақталды (2894 мақала)
+2026-06-02 01:23:06 - __main__ - INFO - Economics белгісінің жинау лимитіне жеттік
+2026-06-02 01:23:06 - __main__ - INFO - q-fin.PR санатынан жинау (макс. 34)
+2026-06-02 01:23:06 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:23:07 - arxiv - INFO - Got first page: 100 of 2212 total results
+2026-06-02 01:23:07 - __main__ - INFO - ArXiv-тен 68 мақала алынды
+2026-06-02 01:23:10 - __main__ - INFO - ✅ q-fin.PR санатынан 44 мақала жиналды
+2026-06-02 01:23:10 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:23:10 - __main__ - INFO - 0 дубликат жойылды, 2938 қалды
+2026-06-02 01:23:10 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:23:10 - __main__ - INFO - Датасет сақталды (2938 мақала)
+2026-06-02 01:23:10 - __main__ - INFO - Economics белгісінің жинау лимитіне жеттік
+2026-06-02 01:23:10 - __main__ - INFO - q-fin.RM санатынан жинау (макс. 34)
+2026-06-02 01:23:10 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.RM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:23:11 - arxiv - INFO - Got first page: 100 of 2912 total results
+2026-06-02 01:23:11 - __main__ - INFO - ArXiv-тен 68 мақала алынды
+2026-06-02 01:23:14 - __main__ - INFO - ✅ q-fin.RM санатынан 43 мақала жиналды
+2026-06-02 01:23:14 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:23:14 - __main__ - INFO - 0 дубликат жойылды, 2981 қалды
+2026-06-02 01:23:14 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:23:14 - __main__ - INFO - Датасет сақталды (2981 мақала)
+2026-06-02 01:23:14 - __main__ - INFO - Economics белгісінің жинау лимитіне жеттік
+2026-06-02 01:23:14 - __main__ - INFO - q-fin.ST санатынан жинау (макс. 33)
+2026-06-02 01:23:14 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:23:16 - arxiv - INFO - Got first page: 100 of 4221 total results
+2026-06-02 01:23:16 - __main__ - INFO - ArXiv-тен 66 мақала алынды
+2026-06-02 01:23:18 - __main__ - INFO - ✅ q-fin.ST санатынан 32 мақала жиналды
+2026-06-02 01:23:18 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:23:18 - __main__ - INFO - 0 дубликат жойылды, 3013 қалды
+2026-06-02 01:23:18 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:23:18 - __main__ - INFO - Датасет сақталды (3013 мақала)
+2026-06-02 01:23:18 - __main__ - INFO - Economics белгісінің жинау лимитіне жеттік
+2026-06-02 01:23:18 - __main__ - INFO - q-fin.TR санатынан жинау (макс. 33)
+2026-06-02 01:23:18 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.TR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:23:19 - arxiv - INFO - Got first page: 100 of 2237 total results
+2026-06-02 01:23:19 - __main__ - INFO - ArXiv-тен 66 мақала алынды
+2026-06-02 01:23:21 - __main__ - INFO - ✅ q-fin.TR санатынан 29 мақала жиналды
+2026-06-02 01:23:21 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:23:21 - __main__ - INFO - 0 дубликат жойылды, 3042 қалды
+2026-06-02 01:23:21 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:23:21 - __main__ - INFO - Датасет сақталды (3042 мақала)
+2026-06-02 01:23:21 - __main__ - INFO - Economics белгісінің жинау лимитіне жеттік
+2026-06-02 01:23:21 - __main__ - INFO - physics.ed-ph санатынан жинау (макс. 401)
+2026-06-02 01:23:21 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:23:23 - arxiv - INFO - Got first page: 100 of 4586 total results
+2026-06-02 01:23:23 - arxiv - INFO - Sleeping: 3.989933 seconds
+2026-06-02 01:23:27 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:23:27 - arxiv - INFO - Sleeping: 3.989997 seconds
+2026-06-02 01:23:31 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-02 01:23:33 - arxiv - INFO - Sleeping: 3.987772 seconds
+2026-06-02 01:23:37 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-02 01:23:38 - arxiv - INFO - Sleeping: 3.990176 seconds
+2026-06-02 01:23:42 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-06-02 01:23:43 - arxiv - INFO - Sleeping: 3.990387 seconds
+2026-06-02 01:23:47 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-06-02 01:23:47 - arxiv - INFO - Sleeping: 3.988767 seconds
+2026-06-02 01:23:51 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-06-02 01:23:52 - arxiv - INFO - Sleeping: 3.988916 seconds
+2026-06-02 01:23:56 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-06-02 01:23:57 - arxiv - INFO - Sleeping: 3.989418 seconds
+2026-06-02 01:24:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-06-02 01:24:02 - __main__ - INFO - ArXiv-тен 802 мақала алынды
+2026-06-02 01:24:46 - __main__ - INFO - ✅ physics.ed-ph санатынан 801 мақала жиналды
+2026-06-02 01:24:46 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:24:47 - __main__ - INFO - 0 дубликат жойылды, 3843 қалды
+2026-06-02 01:24:47 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:24:47 - __main__ - INFO - Датасет сақталды (3843 мақала)
+2026-06-02 01:24:47 - __main__ - INFO - Education белгісінің жинау лимитіне жеттік
+2026-06-02 01:24:47 - __main__ - INFO - cs.RO санатынан жинау (макс. 68)
+2026-06-02 01:24:47 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.RO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:24:48 - arxiv - INFO - Got first page: 100 of 53494 total results
+2026-06-02 01:24:48 - arxiv - INFO - Sleeping: 3.986488 seconds
+2026-06-02 01:24:52 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.RO&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:24:52 - __main__ - INFO - ArXiv-тен 136 мақала алынды
+2026-06-02 01:24:59 - __main__ - INFO - ✅ cs.RO санатынан 111 мақала жиналды
+2026-06-02 01:24:59 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:24:59 - __main__ - INFO - 0 дубликат жойылды, 3954 қалды
+2026-06-02 01:24:59 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:25:00 - __main__ - INFO - Датасет сақталды (3954 мақала)
+2026-06-02 01:25:00 - __main__ - INFO - cs.SY санатынан жинау (макс. 68)
+2026-06-02 01:25:00 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.SY&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:25:00 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:25:00 - __main__ - WARNING - cs.SY санаты бос
+2026-06-02 01:25:00 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:25:01 - __main__ - INFO - 0 дубликат жойылды, 3954 қалды
+2026-06-02 01:25:01 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:25:01 - __main__ - INFO - Датасет сақталды (3954 мақала)
+2026-06-02 01:25:01 - __main__ - INFO - eess.AS санатынан жинау (макс. 68)
+2026-06-02 01:25:01 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.AS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:25:03 - arxiv - INFO - Got first page: 100 of 21515 total results
+2026-06-02 01:25:03 - arxiv - INFO - Sleeping: 3.988194 seconds
+2026-06-02 01:25:07 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.AS&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:25:07 - __main__ - INFO - ArXiv-тен 136 мақала алынды
+2026-06-02 01:25:14 - __main__ - INFO - ✅ eess.AS санатынан 119 мақала жиналды
+2026-06-02 01:25:14 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:25:15 - __main__ - INFO - 0 дубликат жойылды, 4073 қалды
+2026-06-02 01:25:15 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:25:15 - __main__ - INFO - Датасет сақталды (4073 мақала)
+2026-06-02 01:25:15 - __main__ - INFO - eess.IV санатынан жинау (макс. 68)
+2026-06-02 01:25:15 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:25:16 - arxiv - INFO - Got first page: 100 of 30867 total results
+2026-06-02 01:25:16 - arxiv - INFO - Sleeping: 3.988680 seconds
+2026-06-02 01:25:20 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:25:21 - __main__ - INFO - ArXiv-тен 136 мақала алынды
+2026-06-02 01:25:28 - __main__ - INFO - ✅ eess.IV санатынан 127 мақала жиналды
+2026-06-02 01:25:28 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:25:29 - __main__ - INFO - 0 дубликат жойылды, 4200 қалды
+2026-06-02 01:25:29 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:25:29 - __main__ - INFO - Датасет сақталды (4200 мақала)
+2026-06-02 01:25:29 - __main__ - INFO - eess.SP санатынан жинау (макс. 66)
+2026-06-02 01:25:29 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:25:31 - arxiv - INFO - Got first page: 100 of 40126 total results
+2026-06-02 01:25:31 - arxiv - INFO - Sleeping: 3.989989 seconds
+2026-06-02 01:25:35 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SP&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:25:39 - __main__ - INFO - ArXiv-тен 132 мақала алынды
+2026-06-02 01:25:45 - __main__ - INFO - ✅ eess.SP санатынан 108 мақала жиналды
+2026-06-02 01:25:45 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:25:46 - __main__ - INFO - 0 дубликат жойылды, 4308 қалды
+2026-06-02 01:25:46 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:25:46 - __main__ - INFO - Датасет сақталды (4308 мақала)
+2026-06-02 01:25:46 - __main__ - INFO - Engineering белгісінің жинау лимитіне жеттік
+2026-06-02 01:25:46 - __main__ - INFO - eess.SY санатынан жинау (макс. 66)
+2026-06-02 01:25:46 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SY&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:25:47 - arxiv - INFO - Got first page: 100 of 45861 total results
+2026-06-02 01:25:47 - arxiv - INFO - Sleeping: 3.991424 seconds
+2026-06-02 01:25:51 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SY&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:25:52 - __main__ - INFO - ArXiv-тен 132 мақала алынды
+2026-06-02 01:25:58 - __main__ - INFO - ✅ eess.SY санатынан 108 мақала жиналды
+2026-06-02 01:25:58 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:25:59 - __main__ - INFO - 0 дубликат жойылды, 4416 қалды
+2026-06-02 01:25:59 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:25:59 - __main__ - INFO - Датасет сақталды (4416 мақала)
+2026-06-02 01:25:59 - __main__ - INFO - Engineering белгісінің жинау лимитіне жеттік
+2026-06-02 01:25:59 - __main__ - INFO - cs.LG санатынан жинау (макс. 201)
+2026-06-02 01:25:59 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:26:00 - arxiv - INFO - Got first page: 100 of 270137 total results
+2026-06-02 01:26:00 - arxiv - INFO - Sleeping: 3.991486 seconds
+2026-06-02 01:26:04 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:26:05 - arxiv - INFO - Sleeping: 3.989998 seconds
+2026-06-02 01:26:09 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-02 01:26:10 - arxiv - INFO - Sleeping: 3.990794 seconds
+2026-06-02 01:26:14 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-02 01:26:15 - arxiv - INFO - Sleeping: 3.988926 seconds
+2026-06-02 01:26:19 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-06-02 01:26:19 - __main__ - INFO - ArXiv-тен 402 мақала алынды
+2026-06-02 01:26:31 - __main__ - INFO - ✅ cs.LG санатынан 201 мақала жиналды
+2026-06-02 01:26:31 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:26:32 - __main__ - INFO - 0 дубликат жойылды, 4617 қалды
+2026-06-02 01:26:32 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:26:32 - __main__ - INFO - Датасет сақталды (4617 мақала)
+2026-06-02 01:26:32 - __main__ - INFO - stat.ML санатынан жинау (макс. 200)
+2026-06-02 01:26:32 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:26:34 - arxiv - INFO - Got first page: 100 of 78035 total results
+2026-06-02 01:26:34 - arxiv - INFO - Sleeping: 3.990891 seconds
+2026-06-02 01:26:38 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:26:39 - arxiv - INFO - Sleeping: 3.990464 seconds
+2026-06-02 01:26:43 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-02 01:26:44 - arxiv - INFO - Sleeping: 3.990520 seconds
+2026-06-02 01:26:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-02 01:26:50 - __main__ - INFO - ArXiv-тен 400 мақала алынды
+2026-06-02 01:27:08 - __main__ - INFO - ✅ stat.ML санатынан 324 мақала жиналды
+2026-06-02 01:27:08 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:09 - __main__ - INFO - 0 дубликат жойылды, 4941 қалды
+2026-06-02 01:27:09 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:09 - __main__ - INFO - Датасет сақталды (4941 мақала)
+2026-06-02 01:27:09 - __main__ - INFO - Machine Learning белгісінің жинау лимитіне жеттік
+2026-06-02 01:27:09 - __main__ - INFO - alg-geom санатынан жинау (макс. 11)
+2026-06-02 01:27:09 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aalg-geom&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:10 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:27:10 - __main__ - WARNING - alg-geom санаты бос
+2026-06-02 01:27:10 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:11 - __main__ - INFO - 0 дубликат жойылды, 4941 қалды
+2026-06-02 01:27:11 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:11 - __main__ - INFO - Датасет сақталды (4941 мақала)
+2026-06-02 01:27:11 - __main__ - INFO - bayes-an санатынан жинау (макс. 11)
+2026-06-02 01:27:11 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Abayes-an&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:12 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:27:12 - __main__ - WARNING - bayes-an санаты бос
+2026-06-02 01:27:12 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:14 - __main__ - INFO - 0 дубликат жойылды, 4941 қалды
+2026-06-02 01:27:14 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:14 - __main__ - INFO - Датасет сақталды (4941 мақала)
+2026-06-02 01:27:14 - __main__ - INFO - funct-an санатынан жинау (макс. 11)
+2026-06-02 01:27:14 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Afunct-an&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:15 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:27:15 - __main__ - WARNING - funct-an санаты бос
+2026-06-02 01:27:15 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:16 - __main__ - INFO - 0 дубликат жойылды, 4941 қалды
+2026-06-02 01:27:16 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:17 - __main__ - INFO - Датасет сақталды (4941 мақала)
+2026-06-02 01:27:17 - __main__ - INFO - math.AC санатынан жинау (макс. 11)
+2026-06-02 01:27:17 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.AC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:18 - arxiv - INFO - Got first page: 100 of 14785 total results
+2026-06-02 01:27:18 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:27:19 - __main__ - INFO - ✅ math.AC санатынан 21 мақала жиналды
+2026-06-02 01:27:19 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:21 - __main__ - INFO - 0 дубликат жойылды, 4962 қалды
+2026-06-02 01:27:21 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:21 - __main__ - INFO - Датасет сақталды (4962 мақала)
+2026-06-02 01:27:21 - __main__ - INFO - math.AG санатынан жинау (макс. 11)
+2026-06-02 01:27:21 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.AG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:22 - arxiv - INFO - Got first page: 100 of 59614 total results
+2026-06-02 01:27:22 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:27:23 - __main__ - INFO - ✅ math.AG санатынан 20 мақала жиналды
+2026-06-02 01:27:23 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:24 - __main__ - INFO - 0 дубликат жойылды, 4982 қалды
+2026-06-02 01:27:24 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:25 - __main__ - INFO - Датасет сақталды (4982 мақала)
+2026-06-02 01:27:25 - __main__ - INFO - math.AP санатынан жинау (макс. 11)
+2026-06-02 01:27:25 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.AP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:26 - arxiv - INFO - Got first page: 100 of 74143 total results
+2026-06-02 01:27:26 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:27:27 - __main__ - INFO - ✅ math.AP санатынан 21 мақала жиналды
+2026-06-02 01:27:27 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:29 - __main__ - INFO - 0 дубликат жойылды, 5003 қалды
+2026-06-02 01:27:29 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:29 - __main__ - INFO - Датасет сақталды (5003 мақала)
+2026-06-02 01:27:29 - __main__ - INFO - math.AT санатынан жинау (макс. 11)
+2026-06-02 01:27:29 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.AT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:30 - arxiv - INFO - Got first page: 100 of 17933 total results
+2026-06-02 01:27:30 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:27:31 - __main__ - INFO - ✅ math.AT санатынан 19 мақала жиналды
+2026-06-02 01:27:31 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:32 - __main__ - INFO - 0 дубликат жойылды, 5022 қалды
+2026-06-02 01:27:32 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:33 - __main__ - INFO - Датасет сақталды (5022 мақала)
+2026-06-02 01:27:33 - __main__ - INFO - math.CA санатынан жинау (макс. 11)
+2026-06-02 01:27:33 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:35 - arxiv - INFO - Got first page: 100 of 24984 total results
+2026-06-02 01:27:35 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:27:36 - __main__ - INFO - ✅ math.CA санатынан 22 мақала жиналды
+2026-06-02 01:27:36 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:37 - __main__ - INFO - 0 дубликат жойылды, 5044 қалды
+2026-06-02 01:27:37 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:38 - __main__ - INFO - Датасет сақталды (5044 мақала)
+2026-06-02 01:27:38 - __main__ - INFO - math.CO санатынан жинау (макс. 11)
+2026-06-02 01:27:38 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:40 - arxiv - INFO - Got first page: 100 of 78571 total results
+2026-06-02 01:27:40 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:27:41 - __main__ - INFO - ✅ math.CO санатынан 17 мақала жиналды
+2026-06-02 01:27:41 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:42 - __main__ - INFO - 0 дубликат жойылды, 5061 қалды
+2026-06-02 01:27:42 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:42 - __main__ - INFO - Датасет сақталды (5061 мақала)
+2026-06-02 01:27:42 - __main__ - INFO - math.CT санатынан жинау (макс. 11)
+2026-06-02 01:27:42 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:44 - arxiv - INFO - Got first page: 100 of 10196 total results
+2026-06-02 01:27:44 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:27:44 - __main__ - INFO - ✅ math.CT санатынан 15 мақала жиналды
+2026-06-02 01:27:45 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:46 - __main__ - INFO - 0 дубликат жойылды, 5076 қалды
+2026-06-02 01:27:46 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:46 - __main__ - INFO - Датасет сақталды (5076 мақала)
+2026-06-02 01:27:46 - __main__ - INFO - math.CV санатынан жинау (макс. 11)
+2026-06-02 01:27:46 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CV&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:47 - arxiv - INFO - Got first page: 100 of 19399 total results
+2026-06-02 01:27:47 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:27:48 - __main__ - INFO - ✅ math.CV санатынан 15 мақала жиналды
+2026-06-02 01:27:48 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:50 - __main__ - INFO - 0 дубликат жойылды, 5091 қалды
+2026-06-02 01:27:50 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:50 - __main__ - INFO - Датасет сақталды (5091 мақала)
+2026-06-02 01:27:50 - __main__ - INFO - math.DG санатынан жинау (макс. 11)
+2026-06-02 01:27:50 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.DG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:51 - arxiv - INFO - Got first page: 100 of 47859 total results
+2026-06-02 01:27:51 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:27:52 - __main__ - INFO - ✅ math.DG санатынан 15 мақала жиналды
+2026-06-02 01:27:52 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:53 - __main__ - INFO - 0 дубликат жойылды, 5106 қалды
+2026-06-02 01:27:53 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:53 - __main__ - INFO - Датасет сақталды (5106 мақала)
+2026-06-02 01:27:53 - __main__ - INFO - math.DS санатынан жинау (макс. 11)
+2026-06-02 01:27:53 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.DS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:55 - arxiv - INFO - Got first page: 100 of 43027 total results
+2026-06-02 01:27:55 - __main__ - INFO - ArXiv-тен 22 мақала алынды
+2026-06-02 01:27:56 - __main__ - INFO - ✅ math.DS санатынан 18 мақала жиналды
+2026-06-02 01:27:56 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:27:57 - __main__ - INFO - 0 дубликат жойылды, 5124 қалды
+2026-06-02 01:27:57 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:27:57 - __main__ - INFO - Датасет сақталды (5124 мақала)
+2026-06-02 01:27:57 - __main__ - INFO - math.FA санатынан жинау (макс. 10)
+2026-06-02 01:27:57 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.FA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:27:59 - arxiv - INFO - Got first page: 100 of 36225 total results
+2026-06-02 01:27:59 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:27:59 - __main__ - INFO - ✅ math.FA санатынан 16 мақала жиналды
+2026-06-02 01:27:59 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:01 - __main__ - INFO - 0 дубликат жойылды, 5140 қалды
+2026-06-02 01:28:01 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:01 - __main__ - INFO - Датасет сақталды (5140 мақала)
+2026-06-02 01:28:01 - __main__ - INFO - math.GM санатынан жинау (макс. 10)
+2026-06-02 01:28:01 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.GM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:03 - arxiv - INFO - Got first page: 100 of 4791 total results
+2026-06-02 01:28:03 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:04 - __main__ - INFO - ✅ math.GM санатынан 20 мақала жиналды
+2026-06-02 01:28:04 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:06 - __main__ - INFO - 0 дубликат жойылды, 5160 қалды
+2026-06-02 01:28:06 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:06 - __main__ - INFO - Датасет сақталды (5160 мақала)
+2026-06-02 01:28:06 - __main__ - INFO - math.GN санатынан жинау (макс. 10)
+2026-06-02 01:28:06 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:07 - arxiv - INFO - Got first page: 100 of 5892 total results
+2026-06-02 01:28:07 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:08 - __main__ - INFO - ✅ math.GN санатынан 20 мақала жиналды
+2026-06-02 01:28:08 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:10 - __main__ - INFO - 0 дубликат жойылды, 5180 қалды
+2026-06-02 01:28:10 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:10 - __main__ - INFO - Датасет сақталды (5180 мақала)
+2026-06-02 01:28:10 - __main__ - INFO - math.GR санатынан жинау (макс. 10)
+2026-06-02 01:28:10 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.GR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:11 - arxiv - INFO - Got first page: 100 of 25594 total results
+2026-06-02 01:28:11 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:12 - __main__ - INFO - ✅ math.GR санатынан 16 мақала жиналды
+2026-06-02 01:28:12 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:14 - __main__ - INFO - 0 дубликат жойылды, 5196 қалды
+2026-06-02 01:28:14 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:14 - __main__ - INFO - Датасет сақталды (5196 мақала)
+2026-06-02 01:28:14 - __main__ - INFO - math.GT санатынан жинау (макс. 10)
+2026-06-02 01:28:14 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.GT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:15 - arxiv - INFO - Got first page: 100 of 25760 total results
+2026-06-02 01:28:15 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:16 - __main__ - INFO - ✅ math.GT санатынан 14 мақала жиналды
+2026-06-02 01:28:16 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:17 - __main__ - INFO - 0 дубликат жойылды, 5210 қалды
+2026-06-02 01:28:17 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:18 - __main__ - INFO - Датасет сақталды (5210 мақала)
+2026-06-02 01:28:18 - __main__ - INFO - math.HO санатынан жинау (макс. 10)
+2026-06-02 01:28:18 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.HO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:19 - arxiv - INFO - Got first page: 100 of 4221 total results
+2026-06-02 01:28:19 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:20 - __main__ - INFO - ✅ math.HO санатынан 19 мақала жиналды
+2026-06-02 01:28:20 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:21 - __main__ - INFO - 0 дубликат жойылды, 5229 қалды
+2026-06-02 01:28:21 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:22 - __main__ - INFO - Датасет сақталды (5229 мақала)
+2026-06-02 01:28:22 - __main__ - INFO - math.IT санатынан жинау (макс. 10)
+2026-06-02 01:28:22 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.IT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:22 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:28:22 - __main__ - WARNING - math.IT санаты бос
+2026-06-02 01:28:22 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:24 - __main__ - INFO - 0 дубликат жойылды, 5229 қалды
+2026-06-02 01:28:24 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:24 - __main__ - INFO - Датасет сақталды (5229 мақала)
+2026-06-02 01:28:24 - __main__ - INFO - math.KT санатынан жинау (макс. 10)
+2026-06-02 01:28:24 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.KT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:25 - arxiv - INFO - Got first page: 100 of 6581 total results
+2026-06-02 01:28:25 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:26 - __main__ - INFO - ✅ math.KT санатынан 18 мақала жиналды
+2026-06-02 01:28:26 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:28 - __main__ - INFO - 0 дубликат жойылды, 5247 қалды
+2026-06-02 01:28:28 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:28 - __main__ - INFO - Датасет сақталды (5247 мақала)
+2026-06-02 01:28:28 - __main__ - INFO - math.LO санатынан жинау (макс. 10)
+2026-06-02 01:28:28 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.LO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:29 - arxiv - INFO - Got first page: 100 of 15552 total results
+2026-06-02 01:28:29 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:30 - __main__ - INFO - ✅ math.LO санатынан 13 мақала жиналды
+2026-06-02 01:28:30 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:31 - __main__ - INFO - 0 дубликат жойылды, 5260 қалды
+2026-06-02 01:28:31 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:32 - __main__ - INFO - Датасет сақталды (5260 мақала)
+2026-06-02 01:28:32 - __main__ - INFO - math.MG санатынан жинау (макс. 10)
+2026-06-02 01:28:32 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.MG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:33 - arxiv - INFO - Got first page: 100 of 12981 total results
+2026-06-02 01:28:33 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:34 - __main__ - INFO - ✅ math.MG санатынан 13 мақала жиналды
+2026-06-02 01:28:34 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:35 - __main__ - INFO - 0 дубликат жойылды, 5273 қалды
+2026-06-02 01:28:35 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:35 - __main__ - INFO - Датасет сақталды (5273 мақала)
+2026-06-02 01:28:35 - __main__ - INFO - math.MP санатынан жинау (макс. 10)
+2026-06-02 01:28:35 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.MP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:36 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:28:36 - __main__ - WARNING - math.MP санаты бос
+2026-06-02 01:28:36 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:37 - __main__ - INFO - 0 дубликат жойылды, 5273 қалды
+2026-06-02 01:28:37 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:38 - __main__ - INFO - Датасет сақталды (5273 мақала)
+2026-06-02 01:28:38 - __main__ - INFO - math.NA санатынан жинау (макс. 10)
+2026-06-02 01:28:38 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.NA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:39 - arxiv - INFO - Got first page: 100 of 49488 total results
+2026-06-02 01:28:39 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:40 - __main__ - INFO - ✅ math.NA санатынан 14 мақала жиналды
+2026-06-02 01:28:40 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:41 - __main__ - INFO - 0 дубликат жойылды, 5287 қалды
+2026-06-02 01:28:41 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:42 - __main__ - INFO - Датасет сақталды (5287 мақала)
+2026-06-02 01:28:42 - __main__ - INFO - math.NT санатынан жинау (макс. 10)
+2026-06-02 01:28:42 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:43 - arxiv - INFO - Got first page: 100 of 49016 total results
+2026-06-02 01:28:43 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:43 - __main__ - INFO - ✅ math.NT санатынан 14 мақала жиналды
+2026-06-02 01:28:43 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:45 - __main__ - INFO - 0 дубликат жойылды, 5301 қалды
+2026-06-02 01:28:45 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:45 - __main__ - INFO - Датасет сақталды (5301 мақала)
+2026-06-02 01:28:45 - __main__ - INFO - math.OA санатынан жинау (макс. 10)
+2026-06-02 01:28:45 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.OA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:46 - arxiv - INFO - Got first page: 100 of 14192 total results
+2026-06-02 01:28:46 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:47 - __main__ - INFO - ✅ math.OA санатынан 15 мақала жиналды
+2026-06-02 01:28:47 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:49 - __main__ - INFO - 0 дубликат жойылды, 5316 қалды
+2026-06-02 01:28:49 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:49 - __main__ - INFO - Датасет сақталды (5316 мақала)
+2026-06-02 01:28:49 - __main__ - INFO - math.OC санатынан жинау (макс. 10)
+2026-06-02 01:28:49 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.OC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:50 - arxiv - INFO - Got first page: 100 of 61755 total results
+2026-06-02 01:28:50 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:51 - __main__ - INFO - ✅ math.OC санатынан 8 мақала жиналды
+2026-06-02 01:28:51 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:52 - __main__ - INFO - 0 дубликат жойылды, 5324 қалды
+2026-06-02 01:28:52 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:53 - __main__ - INFO - Датасет сақталды (5324 мақала)
+2026-06-02 01:28:53 - __main__ - INFO - math.PR санатынан жинау (макс. 10)
+2026-06-02 01:28:53 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:54 - arxiv - INFO - Got first page: 100 of 65872 total results
+2026-06-02 01:28:54 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:55 - __main__ - INFO - ✅ math.PR санатынан 12 мақала жиналды
+2026-06-02 01:28:55 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:28:57 - __main__ - INFO - 0 дубликат жойылды, 5336 қалды
+2026-06-02 01:28:57 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:28:57 - __main__ - INFO - Датасет сақталды (5336 мақала)
+2026-06-02 01:28:57 - __main__ - INFO - math.QA санатынан жинау (макс. 10)
+2026-06-02 01:28:57 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.QA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:28:58 - arxiv - INFO - Got first page: 100 of 20852 total results
+2026-06-02 01:28:58 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:28:59 - __main__ - INFO - ✅ math.QA санатынан 12 мақала жиналды
+2026-06-02 01:28:59 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:00 - __main__ - INFO - 0 дубликат жойылды, 5348 қалды
+2026-06-02 01:29:00 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:01 - __main__ - INFO - Датасет сақталды (5348 мақала)
+2026-06-02 01:29:01 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:01 - __main__ - INFO - math.RA санатынан жинау (макс. 10)
+2026-06-02 01:29:01 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.RA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:02 - arxiv - INFO - Got first page: 100 of 20009 total results
+2026-06-02 01:29:02 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:29:03 - __main__ - INFO - ✅ math.RA санатынан 10 мақала жиналды
+2026-06-02 01:29:03 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:04 - __main__ - INFO - 0 дубликат жойылды, 5358 қалды
+2026-06-02 01:29:04 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:05 - __main__ - INFO - Датасет сақталды (5358 мақала)
+2026-06-02 01:29:05 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:05 - __main__ - INFO - math.RT санатынан жинау (макс. 10)
+2026-06-02 01:29:05 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.RT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:06 - arxiv - INFO - Got first page: 100 of 30052 total results
+2026-06-02 01:29:06 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:29:06 - __main__ - INFO - ✅ math.RT санатынан 7 мақала жиналды
+2026-06-02 01:29:06 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:08 - __main__ - INFO - 0 дубликат жойылды, 5365 қалды
+2026-06-02 01:29:08 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:08 - __main__ - INFO - Датасет сақталды (5365 мақала)
+2026-06-02 01:29:08 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:08 - __main__ - INFO - math.SG санатынан жинау (макс. 10)
+2026-06-02 01:29:08 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.SG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:09 - arxiv - INFO - Got first page: 100 of 10154 total results
+2026-06-02 01:29:09 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:29:10 - __main__ - INFO - ✅ math.SG санатынан 17 мақала жиналды
+2026-06-02 01:29:10 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:11 - __main__ - INFO - 0 дубликат жойылды, 5382 қалды
+2026-06-02 01:29:11 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:12 - __main__ - INFO - Датасет сақталды (5382 мақала)
+2026-06-02 01:29:12 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:12 - __main__ - INFO - math.SP санатынан жинау (макс. 10)
+2026-06-02 01:29:12 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.SP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:13 - arxiv - INFO - Got first page: 100 of 11177 total results
+2026-06-02 01:29:13 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:29:14 - __main__ - INFO - ✅ math.SP санатынан 9 мақала жиналды
+2026-06-02 01:29:14 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:15 - __main__ - INFO - 0 дубликат жойылды, 5391 қалды
+2026-06-02 01:29:15 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:15 - __main__ - INFO - Датасет сақталды (5391 мақала)
+2026-06-02 01:29:15 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:15 - __main__ - INFO - math.ST санатынан жинау (макс. 10)
+2026-06-02 01:29:15 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:17 - arxiv - INFO - Got first page: 100 of 27918 total results
+2026-06-02 01:29:17 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:29:17 - __main__ - INFO - ✅ math.ST санатынан 7 мақала жиналды
+2026-06-02 01:29:18 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:19 - __main__ - INFO - 0 дубликат жойылды, 5398 қалды
+2026-06-02 01:29:19 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:19 - __main__ - INFO - Датасет сақталды (5398 мақала)
+2026-06-02 01:29:19 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:19 - __main__ - INFO - stat.AP санатынан жинау (макс. 10)
+2026-06-02 01:29:19 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.AP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:21 - arxiv - INFO - Got first page: 100 of 23408 total results
+2026-06-02 01:29:21 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:29:21 - __main__ - INFO - ✅ stat.AP санатынан 13 мақала жиналды
+2026-06-02 01:29:21 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:23 - __main__ - INFO - 0 дубликат жойылды, 5411 қалды
+2026-06-02 01:29:23 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:23 - __main__ - INFO - Датасет сақталды (5411 мақала)
+2026-06-02 01:29:23 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:23 - __main__ - INFO - stat.CO санатынан жинау (макс. 10)
+2026-06-02 01:29:23 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:24 - arxiv - INFO - Got first page: 100 of 10233 total results
+2026-06-02 01:29:24 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:29:25 - __main__ - INFO - ✅ stat.CO санатынан 15 мақала жиналды
+2026-06-02 01:29:25 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:27 - __main__ - INFO - 0 дубликат жойылды, 5426 қалды
+2026-06-02 01:29:27 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:27 - __main__ - INFO - Датасет сақталды (5426 мақала)
+2026-06-02 01:29:27 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:27 - __main__ - INFO - stat.ME санатынан жинау (макс. 10)
+2026-06-02 01:29:27 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ME&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:28 - arxiv - INFO - Got first page: 100 of 35912 total results
+2026-06-02 01:29:28 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:29:28 - __main__ - INFO - ✅ stat.ME санатынан 3 мақала жиналды
+2026-06-02 01:29:28 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:30 - __main__ - INFO - 0 дубликат жойылды, 5429 қалды
+2026-06-02 01:29:30 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:30 - __main__ - INFO - Датасет сақталды (5429 мақала)
+2026-06-02 01:29:30 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:30 - __main__ - INFO - stat.OT санатынан жинау (макс. 10)
+2026-06-02 01:29:30 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.OT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:32 - arxiv - INFO - Got first page: 100 of 1678 total results
+2026-06-02 01:29:32 - __main__ - INFO - ArXiv-тен 20 мақала алынды
+2026-06-02 01:29:33 - __main__ - INFO - ✅ stat.OT санатынан 18 мақала жиналды
+2026-06-02 01:29:33 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:35 - __main__ - INFO - 0 дубликат жойылды, 5447 қалды
+2026-06-02 01:29:35 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:35 - __main__ - INFO - Датасет сақталды (5447 мақала)
+2026-06-02 01:29:35 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:35 - __main__ - INFO - stat.TH санатынан жинау (макс. 10)
+2026-06-02 01:29:35 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:36 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:29:36 - __main__ - WARNING - stat.TH санаты бос
+2026-06-02 01:29:36 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:29:37 - __main__ - INFO - 0 дубликат жойылды, 5447 қалды
+2026-06-02 01:29:37 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:29:37 - __main__ - INFO - Датасет сақталды (5447 мақала)
+2026-06-02 01:29:37 - __main__ - INFO - Mathematics белгісінің жинау лимитіне жеттік
+2026-06-02 01:29:37 - __main__ - INFO - physics.med-ph санатынан жинау (макс. 399)
+2026-06-02 01:29:37 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:29:39 - arxiv - INFO - Got first page: 100 of 8933 total results
+2026-06-02 01:29:39 - arxiv - INFO - Sleeping: 3.987420 seconds
+2026-06-02 01:29:43 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:29:45 - arxiv - INFO - Sleeping: 3.987928 seconds
+2026-06-02 01:29:49 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-02 01:29:50 - arxiv - INFO - Sleeping: 3.986539 seconds
+2026-06-02 01:29:54 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-02 01:29:56 - arxiv - INFO - Sleeping: 3.987518 seconds
+2026-06-02 01:30:00 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-06-02 01:30:05 - arxiv - INFO - Sleeping: 3.987373 seconds
+2026-06-02 01:30:09 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-06-02 01:30:11 - arxiv - INFO - Sleeping: 3.988248 seconds
+2026-06-02 01:30:15 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-06-02 01:30:23 - arxiv - INFO - Sleeping: 3.984025 seconds
+2026-06-02 01:30:27 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-06-02 01:30:31 - __main__ - INFO - ArXiv-тен 798 мақала алынды
+2026-06-02 01:31:15 - __main__ - INFO - ✅ physics.med-ph санатынан 779 мақала жиналды
+2026-06-02 01:31:15 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:17 - __main__ - INFO - 0 дубликат жойылды, 6226 қалды
+2026-06-02 01:31:17 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:17 - __main__ - INFO - Датасет сақталды (6226 мақала)
+2026-06-02 01:31:17 - __main__ - INFO - Medicine белгісінің жинау лимитіне жеттік
+2026-06-02 01:31:17 - __main__ - INFO - adap-org санатынан жинау (макс. 9)
+2026-06-02 01:31:17 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aadap-org&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:31:20 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:31:20 - __main__ - WARNING - adap-org санаты бос
+2026-06-02 01:31:20 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:22 - __main__ - INFO - 0 дубликат жойылды, 6226 қалды
+2026-06-02 01:31:22 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:22 - __main__ - INFO - Датасет сақталды (6226 мақала)
+2026-06-02 01:31:22 - __main__ - INFO - ao-sci санатынан жинау (макс. 9)
+2026-06-02 01:31:22 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aao-sci&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:31:23 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:31:23 - __main__ - WARNING - ao-sci санаты бос
+2026-06-02 01:31:23 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:25 - __main__ - INFO - 0 дубликат жойылды, 6226 қалды
+2026-06-02 01:31:25 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:25 - __main__ - INFO - Датасет сақталды (6226 мақала)
+2026-06-02 01:31:25 - __main__ - INFO - astro-ph.CO санатынан жинау (макс. 9)
+2026-06-02 01:31:25 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:31:27 - arxiv - INFO - Got first page: 100 of 77069 total results
+2026-06-02 01:31:27 - __main__ - INFO - ArXiv-тен 18 мақала алынды
+2026-06-02 01:31:27 - __main__ - INFO - ✅ astro-ph.CO санатынан 17 мақала жиналды
+2026-06-02 01:31:27 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:30 - __main__ - INFO - 0 дубликат жойылды, 6243 қалды
+2026-06-02 01:31:30 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:30 - __main__ - INFO - Датасет сақталды (6243 мақала)
+2026-06-02 01:31:30 - __main__ - INFO - astro-ph.EP санатынан жинау (макс. 9)
+2026-06-02 01:31:30 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.EP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:31:31 - arxiv - INFO - Got first page: 100 of 34969 total results
+2026-06-02 01:31:31 - __main__ - INFO - ArXiv-тен 18 мақала алынды
+2026-06-02 01:31:32 - __main__ - INFO - ✅ astro-ph.EP санатынан 17 мақала жиналды
+2026-06-02 01:31:32 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:34 - __main__ - INFO - 0 дубликат жойылды, 6260 қалды
+2026-06-02 01:31:34 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:35 - __main__ - INFO - Датасет сақталды (6260 мақала)
+2026-06-02 01:31:35 - __main__ - INFO - astro-ph.GA санатынан жинау (макс. 9)
+2026-06-02 01:31:35 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.GA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:31:36 - arxiv - INFO - Got first page: 100 of 77458 total results
+2026-06-02 01:31:36 - __main__ - INFO - ArXiv-тен 18 мақала алынды
+2026-06-02 01:31:37 - __main__ - INFO - ✅ astro-ph.GA санатынан 16 мақала жиналды
+2026-06-02 01:31:37 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:39 - __main__ - INFO - 0 дубликат жойылды, 6276 қалды
+2026-06-02 01:31:39 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:39 - __main__ - INFO - Датасет сақталды (6276 мақала)
+2026-06-02 01:31:39 - __main__ - INFO - astro-ph.HE санатынан жинау (макс. 9)
+2026-06-02 01:31:39 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.HE&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:31:41 - arxiv - INFO - Got first page: 100 of 69043 total results
+2026-06-02 01:31:41 - __main__ - INFO - ArXiv-тен 18 мақала алынды
+2026-06-02 01:31:42 - __main__ - INFO - ✅ astro-ph.HE санатынан 15 мақала жиналды
+2026-06-02 01:31:42 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:44 - __main__ - INFO - 0 дубликат жойылды, 6291 қалды
+2026-06-02 01:31:44 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:44 - __main__ - INFO - Датасет сақталды (6291 мақала)
+2026-06-02 01:31:44 - __main__ - INFO - astro-ph.IM санатынан жинау (макс. 9)
+2026-06-02 01:31:44 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.IM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:31:46 - arxiv - INFO - Got first page: 100 of 35777 total results
+2026-06-02 01:31:46 - __main__ - INFO - ArXiv-тен 18 мақала алынды
+2026-06-02 01:31:46 - __main__ - INFO - ✅ astro-ph.IM санатынан 12 мақала жиналды
+2026-06-02 01:31:46 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:49 - __main__ - INFO - 0 дубликат жойылды, 6303 қалды
+2026-06-02 01:31:49 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:49 - __main__ - INFO - Датасет сақталды (6303 мақала)
+2026-06-02 01:31:49 - __main__ - INFO - astro-ph.SR санатынан жинау (макс. 9)
+2026-06-02 01:31:49 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.SR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:31:50 - arxiv - INFO - Got first page: 100 of 69450 total results
+2026-06-02 01:31:50 - __main__ - INFO - ArXiv-тен 18 мақала алынды
+2026-06-02 01:31:51 - __main__ - INFO - ✅ astro-ph.SR санатынан 9 мақала жиналды
+2026-06-02 01:31:51 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:53 - __main__ - INFO - 0 дубликат жойылды, 6312 қалды
+2026-06-02 01:31:53 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:53 - __main__ - INFO - Датасет сақталды (6312 мақала)
+2026-06-02 01:31:53 - __main__ - INFO - atom-ph санатынан жинау (макс. 9)
+2026-06-02 01:31:53 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aatom-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:31:54 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:31:54 - __main__ - WARNING - atom-ph санаты бос
+2026-06-02 01:31:54 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:56 - __main__ - INFO - 0 дубликат жойылды, 6312 қалды
+2026-06-02 01:31:56 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:56 - __main__ - INFO - Датасет сақталды (6312 мақала)
+2026-06-02 01:31:56 - __main__ - INFO - chao-dyn санатынан жинау (макс. 9)
+2026-06-02 01:31:56 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Achao-dyn&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:31:57 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:31:57 - __main__ - WARNING - chao-dyn санаты бос
+2026-06-02 01:31:57 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:31:59 - __main__ - INFO - 0 дубликат жойылды, 6312 қалды
+2026-06-02 01:31:59 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:31:59 - __main__ - INFO - Датасет сақталды (6312 мақала)
+2026-06-02 01:31:59 - __main__ - INFO - comp-gas санатынан жинау (макс. 9)
+2026-06-02 01:31:59 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acomp-gas&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:00 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:32:00 - __main__ - WARNING - comp-gas санаты бос
+2026-06-02 01:32:00 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:02 - __main__ - INFO - 0 дубликат жойылды, 6312 қалды
+2026-06-02 01:32:02 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:02 - __main__ - INFO - Датасет сақталды (6312 мақала)
+2026-06-02 01:32:02 - __main__ - INFO - cond-mat.dis-nn санатынан жинау (макс. 9)
+2026-06-02 01:32:02 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.dis-nn&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:05 - arxiv - INFO - Got first page: 100 of 26495 total results
+2026-06-02 01:32:05 - __main__ - INFO - ArXiv-тен 18 мақала алынды
+2026-06-02 01:32:05 - __main__ - INFO - ✅ cond-mat.dis-nn санатынан 13 мақала жиналды
+2026-06-02 01:32:05 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:07 - __main__ - INFO - 0 дубликат жойылды, 6325 қалды
+2026-06-02 01:32:07 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:08 - __main__ - INFO - Датасет сақталды (6325 мақала)
+2026-06-02 01:32:08 - __main__ - INFO - cond-mat.mes-hall санатынан жинау (макс. 9)
+2026-06-02 01:32:08 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.mes-hall&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:09 - arxiv - INFO - Got first page: 100 of 101407 total results
+2026-06-02 01:32:09 - __main__ - INFO - ArXiv-тен 18 мақала алынды
+2026-06-02 01:32:10 - __main__ - INFO - ✅ cond-mat.mes-hall санатынан 18 мақала жиналды
+2026-06-02 01:32:10 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:12 - __main__ - INFO - 0 дубликат жойылды, 6343 қалды
+2026-06-02 01:32:12 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:12 - __main__ - INFO - Датасет сақталды (6343 мақала)
+2026-06-02 01:32:12 - __main__ - INFO - cond-mat.mtrl-sci санатынан жинау (макс. 9)
+2026-06-02 01:32:12 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.mtrl-sci&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:14 - arxiv - INFO - Got first page: 100 of 109402 total results
+2026-06-02 01:32:14 - __main__ - INFO - ArXiv-тен 18 мақала алынды
+2026-06-02 01:32:14 - __main__ - INFO - ✅ cond-mat.mtrl-sci санатынан 12 мақала жиналды
+2026-06-02 01:32:14 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:16 - __main__ - INFO - 0 дубликат жойылды, 6355 қалды
+2026-06-02 01:32:16 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:17 - __main__ - INFO - Датасет сақталды (6355 мақала)
+2026-06-02 01:32:17 - __main__ - INFO - cond-mat.other санатынан жинау (макс. 8)
+2026-06-02 01:32:17 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.other&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:18 - arxiv - INFO - Got first page: 100 of 17184 total results
+2026-06-02 01:32:18 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:32:19 - __main__ - INFO - ✅ cond-mat.other санатынан 14 мақала жиналды
+2026-06-02 01:32:19 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:21 - __main__ - INFO - 0 дубликат жойылды, 6369 қалды
+2026-06-02 01:32:21 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:21 - __main__ - INFO - Датасет сақталды (6369 мақала)
+2026-06-02 01:32:21 - __main__ - INFO - cond-mat.quant-gas санатынан жинау (макс. 8)
+2026-06-02 01:32:21 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.quant-gas&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:23 - arxiv - INFO - Got first page: 100 of 24147 total results
+2026-06-02 01:32:23 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:32:23 - __main__ - INFO - ✅ cond-mat.quant-gas санатынан 12 мақала жиналды
+2026-06-02 01:32:23 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:25 - __main__ - INFO - 0 дубликат жойылды, 6381 қалды
+2026-06-02 01:32:25 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:26 - __main__ - INFO - Датасет сақталды (6381 мақала)
+2026-06-02 01:32:26 - __main__ - INFO - cond-mat.soft санатынан жинау (макс. 8)
+2026-06-02 01:32:26 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.soft&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:27 - arxiv - INFO - Got first page: 100 of 45166 total results
+2026-06-02 01:32:27 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:32:28 - __main__ - INFO - ✅ cond-mat.soft санатынан 9 мақала жиналды
+2026-06-02 01:32:28 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:30 - __main__ - INFO - 0 дубликат жойылды, 6390 қалды
+2026-06-02 01:32:30 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:30 - __main__ - INFO - Датасет сақталды (6390 мақала)
+2026-06-02 01:32:30 - __main__ - INFO - cond-mat.stat-mech санатынан жинау (макс. 8)
+2026-06-02 01:32:30 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.stat-mech&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:32 - arxiv - INFO - Got first page: 100 of 81630 total results
+2026-06-02 01:32:32 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:32:32 - __main__ - INFO - ✅ cond-mat.stat-mech санатынан 11 мақала жиналды
+2026-06-02 01:32:32 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:34 - __main__ - INFO - 0 дубликат жойылды, 6401 қалды
+2026-06-02 01:32:34 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:35 - __main__ - INFO - Датасет сақталды (6401 мақала)
+2026-06-02 01:32:35 - __main__ - INFO - cond-mat.str-el санатынан жинау (макс. 8)
+2026-06-02 01:32:35 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.str-el&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:36 - arxiv - INFO - Got first page: 100 of 82935 total results
+2026-06-02 01:32:36 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:32:36 - __main__ - INFO - ✅ cond-mat.str-el санатынан 10 мақала жиналды
+2026-06-02 01:32:36 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:38 - __main__ - INFO - 0 дубликат жойылды, 6411 қалды
+2026-06-02 01:32:38 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:39 - __main__ - INFO - Датасет сақталды (6411 мақала)
+2026-06-02 01:32:39 - __main__ - INFO - cond-mat.supr-con санатынан жинау (макс. 8)
+2026-06-02 01:32:39 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.supr-con&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:40 - arxiv - INFO - Got first page: 100 of 47388 total results
+2026-06-02 01:32:40 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:32:40 - __main__ - INFO - ✅ cond-mat.supr-con санатынан 10 мақала жиналды
+2026-06-02 01:32:40 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:42 - __main__ - INFO - 0 дубликат жойылды, 6421 қалды
+2026-06-02 01:32:42 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:43 - __main__ - INFO - Датасет сақталды (6421 мақала)
+2026-06-02 01:32:43 - __main__ - INFO - gr-qc санатынан жинау (макс. 8)
+2026-06-02 01:32:43 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Agr-qc&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:44 - arxiv - INFO - Got first page: 100 of 121944 total results
+2026-06-02 01:32:44 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:32:45 - __main__ - INFO - ✅ gr-qc санатынан 9 мақала жиналды
+2026-06-02 01:32:45 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:47 - __main__ - INFO - 0 дубликат жойылды, 6430 қалды
+2026-06-02 01:32:47 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:47 - __main__ - INFO - Датасет сақталды (6430 мақала)
+2026-06-02 01:32:47 - __main__ - INFO - hep-ex санатынан жинау (макс. 8)
+2026-06-02 01:32:47 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-ex&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:48 - arxiv - INFO - Got first page: 100 of 60266 total results
+2026-06-02 01:32:48 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:32:49 - __main__ - INFO - ✅ hep-ex санатынан 13 мақала жиналды
+2026-06-02 01:32:49 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:51 - __main__ - INFO - 0 дубликат жойылды, 6443 қалды
+2026-06-02 01:32:51 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:52 - __main__ - INFO - Датасет сақталды (6443 мақала)
+2026-06-02 01:32:52 - __main__ - INFO - hep-lat санатынан жинау (макс. 8)
+2026-06-02 01:32:52 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-lat&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:53 - arxiv - INFO - Got first page: 100 of 30387 total results
+2026-06-02 01:32:53 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:32:54 - __main__ - INFO - ✅ hep-lat санатынан 13 мақала жиналды
+2026-06-02 01:32:54 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:32:56 - __main__ - INFO - 0 дубликат жойылды, 6456 қалды
+2026-06-02 01:32:56 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:32:56 - __main__ - INFO - Датасет сақталды (6456 мақала)
+2026-06-02 01:32:56 - __main__ - INFO - hep-ph санатынан жинау (макс. 8)
+2026-06-02 01:32:56 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:32:57 - arxiv - INFO - Got first page: 100 of 196365 total results
+2026-06-02 01:32:57 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:32:58 - __main__ - INFO - ✅ hep-ph санатынан 9 мақала жиналды
+2026-06-02 01:32:58 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:00 - __main__ - INFO - 0 дубликат жойылды, 6465 қалды
+2026-06-02 01:33:00 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:00 - __main__ - INFO - Датасет сақталды (6465 мақала)
+2026-06-02 01:33:00 - __main__ - INFO - hep-th санатынан жинау (макс. 8)
+2026-06-02 01:33:00 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:02 - arxiv - INFO - Got first page: 100 of 182666 total results
+2026-06-02 01:33:02 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:02 - __main__ - INFO - ✅ hep-th санатынан 4 мақала жиналды
+2026-06-02 01:33:02 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:04 - __main__ - INFO - 0 дубликат жойылды, 6469 қалды
+2026-06-02 01:33:04 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:04 - __main__ - INFO - Датасет сақталды (6469 мақала)
+2026-06-02 01:33:04 - __main__ - INFO - mtrl-th санатынан жинау (макс. 8)
+2026-06-02 01:33:04 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amtrl-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:05 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:33:05 - __main__ - WARNING - mtrl-th санаты бос
+2026-06-02 01:33:05 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:07 - __main__ - INFO - 0 дубликат жойылды, 6469 қалды
+2026-06-02 01:33:07 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:07 - __main__ - INFO - Датасет сақталды (6469 мақала)
+2026-06-02 01:33:07 - __main__ - INFO - nlin.AO санатынан жинау (макс. 8)
+2026-06-02 01:33:07 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anlin.AO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:09 - arxiv - INFO - Got first page: 100 of 8147 total results
+2026-06-02 01:33:09 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:09 - __main__ - INFO - ✅ nlin.AO санатынан 10 мақала жиналды
+2026-06-02 01:33:09 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:11 - __main__ - INFO - 0 дубликат жойылды, 6479 қалды
+2026-06-02 01:33:11 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:11 - __main__ - INFO - Датасет сақталды (6479 мақала)
+2026-06-02 01:33:11 - __main__ - INFO - nlin.CD санатынан жинау (макс. 8)
+2026-06-02 01:33:11 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anlin.CD&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:13 - arxiv - INFO - Got first page: 100 of 17208 total results
+2026-06-02 01:33:13 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:13 - __main__ - INFO - ✅ nlin.CD санатынан 13 мақала жиналды
+2026-06-02 01:33:13 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:15 - __main__ - INFO - 0 дубликат жойылды, 6492 қалды
+2026-06-02 01:33:15 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:16 - __main__ - INFO - Датасет сақталды (6492 мақала)
+2026-06-02 01:33:16 - __main__ - INFO - nlin.CG санатынан жинау (макс. 8)
+2026-06-02 01:33:16 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anlin.CG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:17 - arxiv - INFO - Got first page: 100 of 1668 total results
+2026-06-02 01:33:17 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:18 - __main__ - INFO - ✅ nlin.CG санатынан 14 мақала жиналды
+2026-06-02 01:33:18 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:20 - __main__ - INFO - 0 дубликат жойылды, 6506 қалды
+2026-06-02 01:33:20 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:20 - __main__ - INFO - Датасет сақталды (6506 мақала)
+2026-06-02 01:33:20 - __main__ - INFO - nlin.PS санатынан жинау (макс. 8)
+2026-06-02 01:33:20 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anlin.PS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:21 - arxiv - INFO - Got first page: 100 of 10755 total results
+2026-06-02 01:33:21 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:22 - __main__ - INFO - ✅ nlin.PS санатынан 15 мақала жиналды
+2026-06-02 01:33:22 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:24 - __main__ - INFO - 0 дубликат жойылды, 6521 қалды
+2026-06-02 01:33:24 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:25 - __main__ - INFO - Датасет сақталды (6521 мақала)
+2026-06-02 01:33:25 - __main__ - INFO - nlin.SI санатынан жинау (макс. 8)
+2026-06-02 01:33:25 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anlin.SI&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:26 - arxiv - INFO - Got first page: 100 of 12867 total results
+2026-06-02 01:33:26 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:26 - __main__ - INFO - ✅ nlin.SI санатынан 14 мақала жиналды
+2026-06-02 01:33:27 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:29 - __main__ - INFO - 0 дубликат жойылды, 6535 қалды
+2026-06-02 01:33:29 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:29 - __main__ - INFO - Датасет сақталды (6535 мақала)
+2026-06-02 01:33:29 - __main__ - INFO - nucl-ex санатынан жинау (макс. 8)
+2026-06-02 01:33:29 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anucl-ex&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:31 - arxiv - INFO - Got first page: 100 of 28475 total results
+2026-06-02 01:33:31 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:32 - __main__ - INFO - ✅ nucl-ex санатынан 15 мақала жиналды
+2026-06-02 01:33:32 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:34 - __main__ - INFO - 0 дубликат жойылды, 6550 қалды
+2026-06-02 01:33:34 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:35 - __main__ - INFO - Датасет сақталды (6550 мақала)
+2026-06-02 01:33:35 - __main__ - INFO - nucl-th санатынан жинау (макс. 8)
+2026-06-02 01:33:35 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anucl-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:36 - arxiv - INFO - Got first page: 100 of 62535 total results
+2026-06-02 01:33:36 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:37 - __main__ - INFO - ✅ nucl-th санатынан 9 мақала жиналды
+2026-06-02 01:33:37 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:39 - __main__ - INFO - 0 дубликат жойылды, 6559 қалды
+2026-06-02 01:33:39 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:39 - __main__ - INFO - Датасет сақталды (6559 мақала)
+2026-06-02 01:33:39 - __main__ - INFO - patt-sol санатынан жинау (макс. 8)
+2026-06-02 01:33:39 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Apatt-sol&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:40 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:33:40 - __main__ - WARNING - patt-sol санаты бос
+2026-06-02 01:33:40 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:42 - __main__ - INFO - 0 дубликат жойылды, 6559 қалды
+2026-06-02 01:33:42 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:43 - __main__ - INFO - Датасет сақталды (6559 мақала)
+2026-06-02 01:33:43 - __main__ - INFO - physics.acc-ph санатынан жинау (макс. 8)
+2026-06-02 01:33:43 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.acc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:44 - arxiv - INFO - Got first page: 100 of 8832 total results
+2026-06-02 01:33:44 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:45 - __main__ - INFO - ✅ physics.acc-ph санатынан 13 мақала жиналды
+2026-06-02 01:33:45 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:47 - __main__ - INFO - 0 дубликат жойылды, 6572 қалды
+2026-06-02 01:33:47 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:47 - __main__ - INFO - Датасет сақталды (6572 мақала)
+2026-06-02 01:33:47 - __main__ - INFO - physics.ao-ph санатынан жинау (макс. 8)
+2026-06-02 01:33:47 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ao-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:48 - arxiv - INFO - Got first page: 100 of 8335 total results
+2026-06-02 01:33:48 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:49 - __main__ - INFO - ✅ physics.ao-ph санатынан 10 мақала жиналды
+2026-06-02 01:33:49 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:51 - __main__ - INFO - 0 дубликат жойылды, 6582 қалды
+2026-06-02 01:33:51 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:51 - __main__ - INFO - Датасет сақталды (6582 мақала)
+2026-06-02 01:33:51 - __main__ - INFO - physics.app-ph санатынан жинау (макс. 8)
+2026-06-02 01:33:51 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.app-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:54 - arxiv - INFO - Got first page: 100 of 23522 total results
+2026-06-02 01:33:54 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:33:55 - __main__ - INFO - ✅ physics.app-ph санатынан 10 мақала жиналды
+2026-06-02 01:33:55 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:33:57 - __main__ - INFO - 0 дубликат жойылды, 6592 қалды
+2026-06-02 01:33:57 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:33:57 - __main__ - INFO - Датасет сақталды (6592 мақала)
+2026-06-02 01:33:57 - __main__ - INFO - physics.atom-ph санатынан жинау (макс. 8)
+2026-06-02 01:33:57 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.atom-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:33:59 - arxiv - INFO - Got first page: 100 of 23983 total results
+2026-06-02 01:33:59 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:34:00 - __main__ - INFO - ✅ physics.atom-ph санатынан 12 мақала жиналды
+2026-06-02 01:34:00 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:34:02 - __main__ - INFO - 0 дубликат жойылды, 6604 қалды
+2026-06-02 01:34:02 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:34:02 - __main__ - INFO - Датасет сақталды (6604 мақала)
+2026-06-02 01:34:02 - __main__ - INFO - physics.class-ph санатынан жинау (макс. 8)
+2026-06-02 01:34:02 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.class-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:34:03 - arxiv - INFO - Got first page: 100 of 9412 total results
+2026-06-02 01:34:03 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:34:04 - __main__ - INFO - ✅ physics.class-ph санатынан 13 мақала жиналды
+2026-06-02 01:34:04 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:34:06 - __main__ - INFO - 0 дубликат жойылды, 6617 қалды
+2026-06-02 01:34:06 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:34:07 - __main__ - INFO - Датасет сақталды (6617 мақала)
+2026-06-02 01:34:07 - __main__ - INFO - physics.comp-ph санатынан жинау (макс. 8)
+2026-06-02 01:34:07 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.comp-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:34:08 - arxiv - INFO - Got first page: 100 of 28481 total results
+2026-06-02 01:34:08 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:34:08 - __main__ - INFO - ✅ physics.comp-ph санатынан 4 мақала жиналды
+2026-06-02 01:34:08 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:34:11 - __main__ - INFO - 0 дубликат жойылды, 6621 қалды
+2026-06-02 01:34:11 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:34:11 - __main__ - INFO - Датасет сақталды (6621 мақала)
+2026-06-02 01:34:11 - __main__ - INFO - physics.data-an санатынан жинау (макс. 8)
+2026-06-02 01:34:11 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.data-an&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:34:12 - arxiv - INFO - Got first page: 100 of 11891 total results
+2026-06-02 01:34:12 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:34:13 - __main__ - INFO - ✅ physics.data-an санатынан 7 мақала жиналды
+2026-06-02 01:34:13 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:34:15 - __main__ - INFO - 0 дубликат жойылды, 6628 қалды
+2026-06-02 01:34:15 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:34:15 - __main__ - INFO - Датасет сақталды (6628 мақала)
+2026-06-02 01:34:15 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:34:15 - __main__ - INFO - physics.flu-dyn санатынан жинау (макс. 8)
+2026-06-02 01:34:15 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.flu-dyn&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:34:17 - arxiv - INFO - Got first page: 100 of 34090 total results
+2026-06-02 01:34:17 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:34:17 - __main__ - INFO - ✅ physics.flu-dyn санатынан 9 мақала жиналды
+2026-06-02 01:34:17 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:34:20 - __main__ - INFO - 0 дубликат жойылды, 6637 қалды
+2026-06-02 01:34:20 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:34:20 - __main__ - INFO - Датасет сақталды (6637 мақала)
+2026-06-02 01:34:20 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:34:20 - __main__ - INFO - physics.gen-ph санатынан жинау (макс. 8)
+2026-06-02 01:34:20 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.gen-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:34:23 - arxiv - INFO - Got first page: 100 of 10841 total results
+2026-06-02 01:34:23 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:34:24 - __main__ - INFO - ✅ physics.gen-ph санатынан 16 мақала жиналды
+2026-06-02 01:34:24 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:34:27 - __main__ - INFO - 0 дубликат жойылды, 6653 қалды
+2026-06-02 01:34:27 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:34:27 - __main__ - INFO - Датасет сақталды (6653 мақала)
+2026-06-02 01:34:27 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:34:27 - __main__ - INFO - physics.geo-ph санатынан жинау (макс. 8)
+2026-06-02 01:34:27 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.geo-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:34:36 - arxiv - INFO - Got first page: 100 of 8686 total results
+2026-06-02 01:34:36 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:34:36 - __main__ - INFO - ✅ physics.geo-ph санатынан 12 мақала жиналды
+2026-06-02 01:34:36 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:34:39 - __main__ - INFO - 0 дубликат жойылды, 6665 қалды
+2026-06-02 01:34:39 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:34:39 - __main__ - INFO - Датасет сақталды (6665 мақала)
+2026-06-02 01:34:39 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:34:39 - __main__ - INFO - physics.ins-det санатынан жинау (макс. 8)
+2026-06-02 01:34:39 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ins-det&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:34:49 - arxiv - INFO - Got first page: 100 of 24379 total results
+2026-06-02 01:34:49 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:34:49 - __main__ - INFO - ✅ physics.ins-det санатынан 9 мақала жиналды
+2026-06-02 01:34:49 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:34:51 - __main__ - INFO - 0 дубликат жойылды, 6674 қалды
+2026-06-02 01:34:51 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:34:52 - __main__ - INFO - Датасет сақталды (6674 мақала)
+2026-06-02 01:34:52 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:34:52 - __main__ - INFO - physics.optics санатынан жинау (макс. 8)
+2026-06-02 01:34:52 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.optics&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:34:53 - arxiv - INFO - Got first page: 100 of 56406 total results
+2026-06-02 01:34:53 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:34:53 - __main__ - INFO - ✅ physics.optics санатынан 14 мақала жиналды
+2026-06-02 01:34:53 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:34:56 - __main__ - INFO - 0 дубликат жойылды, 6688 қалды
+2026-06-02 01:34:56 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:34:56 - __main__ - INFO - Датасет сақталды (6688 мақала)
+2026-06-02 01:34:56 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:34:56 - __main__ - INFO - physics.plasm-ph санатынан жинау (макс. 8)
+2026-06-02 01:34:56 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.plasm-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:35:38 - arxiv - INFO - Got first page: 100 of 19872 total results
+2026-06-02 01:35:38 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:35:39 - __main__ - INFO - ✅ physics.plasm-ph санатынан 12 мақала жиналды
+2026-06-02 01:35:39 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:35:41 - __main__ - INFO - 0 дубликат жойылды, 6700 қалды
+2026-06-02 01:35:41 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:35:41 - __main__ - INFO - Датасет сақталды (6700 мақала)
+2026-06-02 01:35:41 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:35:41 - __main__ - INFO - physics.pop-ph санатынан жинау (макс. 8)
+2026-06-02 01:35:41 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.pop-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:36:44 - arxiv - INFO - Sleeping: 3.999955 seconds
+2026-06-02 01:36:48 - arxiv - INFO - Requesting page (first: True, try: 1): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.pop-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:37:14 - arxiv - INFO - Got first page: 100 of 2646 total results
+2026-06-02 01:37:14 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:37:15 - __main__ - INFO - ✅ physics.pop-ph санатынан 12 мақала жиналды
+2026-06-02 01:37:15 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:37:18 - __main__ - INFO - 0 дубликат жойылды, 6712 қалды
+2026-06-02 01:37:18 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:37:18 - __main__ - INFO - Датасет сақталды (6712 мақала)
+2026-06-02 01:37:18 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:37:18 - __main__ - INFO - physics.space-ph санатынан жинау (макс. 8)
+2026-06-02 01:37:18 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.space-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:37:20 - arxiv - INFO - Got first page: 100 of 7556 total results
+2026-06-02 01:37:20 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:37:20 - __main__ - INFO - ✅ physics.space-ph санатынан 11 мақала жиналды
+2026-06-02 01:37:20 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:37:23 - __main__ - INFO - 0 дубликат жойылды, 6723 қалды
+2026-06-02 01:37:23 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:37:23 - __main__ - INFO - Датасет сақталды (6723 мақала)
+2026-06-02 01:37:23 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:37:23 - __main__ - INFO - plasm-ph санатынан жинау (макс. 8)
+2026-06-02 01:37:23 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aplasm-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:37:24 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:37:24 - __main__ - WARNING - plasm-ph санаты бос
+2026-06-02 01:37:24 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:37:26 - __main__ - INFO - 0 дубликат жойылды, 6723 қалды
+2026-06-02 01:37:26 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:37:27 - __main__ - INFO - Датасет сақталды (6723 мақала)
+2026-06-02 01:37:27 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:37:27 - __main__ - INFO - quant-ph санатынан жинау (макс. 8)
+2026-06-02 01:37:27 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:37:28 - arxiv - INFO - Got first page: 100 of 180134 total results
+2026-06-02 01:37:28 - __main__ - INFO - ArXiv-тен 16 мақала алынды
+2026-06-02 01:37:28 - __main__ - INFO - ✅ quant-ph санатынан 9 мақала жиналды
+2026-06-02 01:37:28 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:37:31 - __main__ - INFO - 0 дубликат жойылды, 6732 қалды
+2026-06-02 01:37:31 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:37:31 - __main__ - INFO - Датасет сақталды (6732 мақала)
+2026-06-02 01:37:31 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:37:31 - __main__ - INFO - solv-int санатынан жинау (макс. 8)
+2026-06-02 01:37:31 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Asolv-int&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:37:32 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:37:32 - __main__ - WARNING - solv-int санаты бос
+2026-06-02 01:37:32 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:37:34 - __main__ - INFO - 0 дубликат жойылды, 6732 қалды
+2026-06-02 01:37:34 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:37:34 - __main__ - INFO - Датасет сақталды (6732 мақала)
+2026-06-02 01:37:34 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:37:34 - __main__ - INFO - supr-con санатынан жинау (макс. 8)
+2026-06-02 01:37:34 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Asupr-con&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:37:35 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-02 01:37:35 - __main__ - WARNING - supr-con санаты бос
+2026-06-02 01:37:35 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:37:37 - __main__ - INFO - 0 дубликат жойылды, 6732 қалды
+2026-06-02 01:37:37 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:37:38 - __main__ - INFO - Датасет сақталды (6732 мақала)
+2026-06-02 01:37:38 - __main__ - INFO - Physics белгісінің жинау лимитіне жеттік
+2026-06-02 01:37:38 - __main__ - INFO - physics.hist-ph санатынан жинау (макс. 200)
+2026-06-02 01:37:38 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:37:39 - arxiv - INFO - Got first page: 100 of 5600 total results
+2026-06-02 01:37:39 - arxiv - INFO - Sleeping: 3.991876 seconds
+2026-06-02 01:37:43 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:37:44 - arxiv - INFO - Sleeping: 3.991354 seconds
+2026-06-02 01:37:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-02 01:37:48 - arxiv - INFO - Sleeping: 3.987819 seconds
+2026-06-02 01:37:52 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-02 01:37:53 - __main__ - INFO - ArXiv-тен 400 мақала алынды
+2026-06-02 01:38:15 - __main__ - INFO - ✅ physics.hist-ph санатынан 393 мақала жиналды
+2026-06-02 01:38:15 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:38:17 - __main__ - INFO - 0 дубликат жойылды, 7125 қалды
+2026-06-02 01:38:17 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:38:17 - __main__ - INFO - Датасет сақталды (7125 мақала)
+2026-06-02 01:38:18 - __main__ - INFO - physics.soc-ph санатынан жинау (макс. 200)
+2026-06-02 01:38:18 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-02 01:38:19 - arxiv - INFO - Got first page: 100 of 25141 total results
+2026-06-02 01:38:19 - arxiv - INFO - Sleeping: 3.990423 seconds
+2026-06-02 01:38:23 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-02 01:38:23 - arxiv - INFO - Sleeping: 3.988677 seconds
+2026-06-02 01:38:27 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-02 01:38:28 - arxiv - INFO - Sleeping: 3.990486 seconds
+2026-06-02 01:38:32 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-02 01:38:34 - __main__ - INFO - ArXiv-тен 400 мақала алынды
+2026-06-02 01:38:53 - __main__ - INFO - ✅ physics.soc-ph санатынан 345 мақала жиналды
+2026-06-02 01:38:53 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:38:56 - __main__ - INFO - 0 дубликат жойылды, 7470 қалды
+2026-06-02 01:38:56 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:38:56 - __main__ - INFO - Датасет сақталды (7470 мақала)
+2026-06-02 01:38:56 - __main__ - INFO - Social Sciences белгісінің жинау лимитіне жеттік
+2026-06-02 01:38:56 - __main__ - INFO - Бар датасет жүктелуде: data\arxiv_balanced.csv
+2026-06-02 01:38:57 - __main__ - INFO - 14940 мақала жүктелді
+2026-06-02 01:38:57 - __main__ - INFO - Иерархиялық теңестіру басталды
+2026-06-02 01:38:57 - __main__ - INFO - Теңестіру аяқталды: 4000 мақала (мақсат 4000)
+2026-06-02 01:38:57 - __main__ - INFO - Дубликаттар жойылуда...
+2026-06-02 01:38:58 - __main__ - INFO - 641 дубликат жойылды, 3359 қалды
+2026-06-02 01:38:58 - __main__ - INFO - Датасет сақталуда: data\arxiv_balanced.csv
+2026-06-02 01:38:58 - __main__ - INFO - Датасет сақталды (3359 мақала)
+2026-06-02 01:38:58 - __main__ - INFO - ================================================================================
+2026-06-02 01:38:58 - __main__ - INFO - Статистика
+2026-06-02 01:38:58 - __main__ - INFO - ================================================================================
+2026-06-02 01:38:58 - __main__ - INFO - Барлығы: 3359 мақала
+2026-06-02 01:38:58 - __main__ - INFO - Белгілер бойынша:
+2026-06-02 01:38:58 - __main__ - INFO -   Physics: 303
+2026-06-02 01:38:58 - __main__ - INFO -   Mathematics: 298
+2026-06-02 01:38:58 - __main__ - INFO -   Education: 292
+2026-06-02 01:38:58 - __main__ - INFO -   Engineering: 288
+2026-06-02 01:38:58 - __main__ - INFO -   Computer Science: 287
+2026-06-02 01:38:58 - __main__ - INFO -   Medicine: 285
+2026-06-02 01:38:58 - __main__ - INFO -   Economics: 280
+2026-06-02 01:38:58 - __main__ - INFO -   Machine Learning: 279
+2026-06-02 01:38:58 - __main__ - INFO -   Social Sciences: 278
+2026-06-02 01:38:58 - __main__ - INFO -   Biology: 271
+2026-06-02 01:38:58 - __main__ - INFO -   Artificial Intelligence: 263
+2026-06-02 01:38:58 - __main__ - INFO -   Chemistry: 235
+2026-06-02 01:38:58 - __main__ - INFO - Жинау уақыты: 21.3 мин
+2026-06-02 01:38:58 - __main__ - INFO - Жылдамдық: 2.63 мақала/сек
+2026-06-02 01:38:58 - __main__ - INFO - Шығыс файлы тексерілуде...
+2026-06-02 01:38:58 - __main__ - INFO - Валидация сәтті: 3359 жазба
+2026-06-02 01:38:58 - __main__ - INFO - ✅ Датасет жинау аяқталды

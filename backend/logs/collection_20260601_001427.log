@@ -1,0 +1,562 @@
+2026-06-01 00:14:27 - __main__ - INFO - ✅ Логирование настроено: logs\collection_20260601_001427.log
+2026-06-01 00:14:27 - __main__ - INFO - ================================================================================
+2026-06-01 00:14:27 - __main__ - INFO - 🚀 Начало сбора датасета
+2026-06-01 00:14:27 - __main__ - INFO - ================================================================================
+2026-06-01 00:14:27 - __main__ - INFO -    Категории: ['cs.AI', 'cs.LG', 'cs.CL', 'cs.CV', 'cs.DB', 'cs.SE', 'cs.CR', 'cs.NE', 'physics', 'quant-ph', 'hep-th', 'hep-ph', 'hep-ex', 'cond-mat', 'astro-ph', 'gr-qc', 'nucl-th', 'nucl-ex', 'math', 'math.ML', 'math.ST', 'math.NA', 'math.OC', 'q-bio', 'q-bio.GN', 'q-bio.NC', 'q-bio.QM', 'stat', 'stat.ML', 'stat.AP', 'econ', 'econ.EM', 'q-fin', 'q-fin.ST', 'eess', 'eess.AS', 'eess.SP']
+2026-06-01 00:14:27 - __main__ - INFO -    Макс. на категорию: 200
+2026-06-01 00:14:27 - __main__ - INFO -    Resume: False
+2026-06-01 00:14:27 - __main__ - INFO - ================================================================================
+2026-06-01 00:14:27 - __main__ - INFO - 📚 Сбор из ArXiv: cs.AI → Artificial Intelligence (макс. 200)
+2026-06-01 00:14:27 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:14:28 - arxiv - INFO - Got first page: 100 of 181307 total results
+2026-06-01 00:14:28 - arxiv - INFO - Sleeping: 1.986759 seconds
+2026-06-01 00:14:30 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:14:30 - arxiv - INFO - Sleeping: 1.988425 seconds
+2026-06-01 00:14:32 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:14:33 - arxiv - INFO - Sleeping: 1.989165 seconds
+2026-06-01 00:14:35 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:14:36 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:14:59 - __main__ - INFO - ✅ Собрано 400 статей из категории cs.AI
+2026-06-01 00:14:59 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:14:59 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 400 уникальных статей)
+2026-06-01 00:14:59 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:14:59 - __main__ - INFO - ✅ Датасет успешно сохранён (400 статей)
+2026-06-01 00:14:59 - __main__ - INFO - 📚 Сбор из ArXiv: cs.LG → Machine Learning (макс. 200)
+2026-06-01 00:14:59 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:14:59 - arxiv - INFO - Got first page: 100 of 269873 total results
+2026-06-01 00:14:59 - arxiv - INFO - Sleeping: 1.989995 seconds
+2026-06-01 00:15:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:15:02 - arxiv - INFO - Sleeping: 1.988944 seconds
+2026-06-01 00:15:04 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:15:04 - arxiv - INFO - Sleeping: 1.988575 seconds
+2026-06-01 00:15:06 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:15:06 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:15:22 - __main__ - INFO - ✅ Собрано 277 статей из категории cs.LG
+2026-06-01 00:15:22 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:15:22 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 677 уникальных статей)
+2026-06-01 00:15:22 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:15:22 - __main__ - INFO - ✅ Датасет успешно сохранён (677 статей)
+2026-06-01 00:15:22 - __main__ - INFO - 📚 Сбор из ArXiv: cs.CL → Computer Science (макс. 200)
+2026-06-01 00:15:22 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:15:22 - arxiv - INFO - Got first page: 100 of 110558 total results
+2026-06-01 00:15:22 - arxiv - INFO - Sleeping: 1.989659 seconds
+2026-06-01 00:15:24 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CL&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:15:25 - arxiv - INFO - Sleeping: 1.989176 seconds
+2026-06-01 00:15:27 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CL&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:15:27 - arxiv - INFO - Sleeping: 1.990135 seconds
+2026-06-01 00:15:29 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CL&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:15:29 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:15:44 - __main__ - INFO - ✅ Собрано 268 статей из категории cs.CL
+2026-06-01 00:15:44 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:15:44 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 945 уникальных статей)
+2026-06-01 00:15:44 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:15:44 - __main__ - INFO - ✅ Датасет успешно сохранён (945 статей)
+2026-06-01 00:15:44 - __main__ - INFO - 📚 Сбор из ArXiv: cs.CV → Computer Science (макс. 200)
+2026-06-01 00:15:44 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CV&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:15:45 - arxiv - INFO - Got first page: 100 of 194086 total results
+2026-06-01 00:15:45 - arxiv - INFO - Sleeping: 1.988446 seconds
+2026-06-01 00:15:47 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CV&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:15:47 - arxiv - INFO - Sleeping: 1.990122 seconds
+2026-06-01 00:15:49 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CV&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:15:50 - arxiv - INFO - Sleeping: 1.985886 seconds
+2026-06-01 00:15:52 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CV&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:15:53 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:16:11 - __main__ - INFO - ✅ Собрано 324 статей из категории cs.CV
+2026-06-01 00:16:11 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:16:11 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 1269 уникальных статей)
+2026-06-01 00:16:11 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:16:12 - __main__ - INFO - ✅ Датасет успешно сохранён (1269 статей)
+2026-06-01 00:16:12 - __main__ - INFO - 📚 Сбор из ArXiv: cs.DB → Computer Science (макс. 200)
+2026-06-01 00:16:12 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DB&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:16:13 - arxiv - INFO - Got first page: 100 of 11746 total results
+2026-06-01 00:16:13 - arxiv - INFO - Sleeping: 1.989241 seconds
+2026-06-01 00:16:15 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DB&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:16:15 - arxiv - INFO - Sleeping: 1.989892 seconds
+2026-06-01 00:16:17 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DB&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:16:18 - arxiv - INFO - Sleeping: 1.989294 seconds
+2026-06-01 00:16:20 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DB&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:16:21 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:16:43 - __main__ - INFO - ✅ Собрано 398 статей из категории cs.DB
+2026-06-01 00:16:43 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:16:43 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 1667 уникальных статей)
+2026-06-01 00:16:43 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:16:43 - __main__ - INFO - ✅ Датасет успешно сохранён (1667 статей)
+2026-06-01 00:16:43 - __main__ - INFO - 📚 Сбор из ArXiv: cs.SE → Computer Science (макс. 200)
+2026-06-01 00:16:43 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.SE&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:16:44 - arxiv - INFO - Got first page: 100 of 26959 total results
+2026-06-01 00:16:44 - arxiv - INFO - Sleeping: 1.989189 seconds
+2026-06-01 00:16:46 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.SE&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:16:47 - arxiv - INFO - Sleeping: 1.986637 seconds
+2026-06-01 00:16:49 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.SE&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:16:50 - arxiv - INFO - Sleeping: 1.989591 seconds
+2026-06-01 00:16:52 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.SE&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:16:53 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:17:14 - __main__ - INFO - ✅ Собрано 373 статей из категории cs.SE
+2026-06-01 00:17:14 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:17:14 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 2040 уникальных статей)
+2026-06-01 00:17:14 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:17:14 - __main__ - INFO - ✅ Датасет успешно сохранён (2040 статей)
+2026-06-01 00:17:14 - __main__ - INFO - 📚 Сбор из ArXiv: cs.CR → Computer Science (макс. 200)
+2026-06-01 00:17:14 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:17:15 - arxiv - INFO - Got first page: 100 of 48691 total results
+2026-06-01 00:17:15 - arxiv - INFO - Sleeping: 1.987178 seconds
+2026-06-01 00:17:17 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CR&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:17:17 - arxiv - INFO - Sleeping: 1.991345 seconds
+2026-06-01 00:17:19 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CR&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:17:20 - arxiv - INFO - Sleeping: 1.990563 seconds
+2026-06-01 00:17:22 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CR&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:17:22 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:17:40 - __main__ - INFO - ✅ Собрано 320 статей из категории cs.CR
+2026-06-01 00:17:40 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:17:40 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 2360 уникальных статей)
+2026-06-01 00:17:40 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:17:40 - __main__ - INFO - ✅ Датасет успешно сохранён (2360 статей)
+2026-06-01 00:17:40 - __main__ - INFO - 📚 Сбор из ArXiv: cs.NE → Computer Science (макс. 200)
+2026-06-01 00:17:40 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.NE&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:17:41 - arxiv - INFO - Got first page: 100 of 17734 total results
+2026-06-01 00:17:41 - arxiv - INFO - Sleeping: 1.987938 seconds
+2026-06-01 00:17:43 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.NE&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:17:43 - arxiv - INFO - Sleeping: 1.991253 seconds
+2026-06-01 00:17:45 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.NE&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:17:46 - arxiv - INFO - Sleeping: 1.989968 seconds
+2026-06-01 00:17:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.NE&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:17:48 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:18:10 - __main__ - INFO - ✅ Собрано 387 статей из категории cs.NE
+2026-06-01 00:18:10 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:18:10 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 2747 уникальных статей)
+2026-06-01 00:18:10 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:18:10 - __main__ - INFO - ✅ Датасет успешно сохранён (2747 статей)
+2026-06-01 00:18:10 - __main__ - INFO - 📚 Сбор из ArXiv: physics → Physics (макс. 200)
+2026-06-01 00:18:10 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:18:10 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-01 00:18:10 - __main__ - WARNING - ⚠️  ArXiv вернул пустой результат для physics
+2026-06-01 00:18:10 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:18:10 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 2747 уникальных статей)
+2026-06-01 00:18:10 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:18:10 - __main__ - INFO - ✅ Датасет успешно сохранён (2747 статей)
+2026-06-01 00:18:10 - __main__ - INFO - 📚 Сбор из ArXiv: quant-ph → Physics (макс. 200)
+2026-06-01 00:18:10 - arxiv - INFO - Sleeping: 1.862479 seconds
+2026-06-01 00:18:12 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:18:12 - arxiv - INFO - Got first page: 100 of 180073 total results
+2026-06-01 00:18:12 - arxiv - INFO - Sleeping: 1.989237 seconds
+2026-06-01 00:18:14 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:18:17 - arxiv - INFO - Sleeping: 1.989602 seconds
+2026-06-01 00:18:19 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:18:20 - arxiv - INFO - Sleeping: 1.991147 seconds
+2026-06-01 00:18:22 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aquant-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:18:23 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:18:45 - __main__ - INFO - ✅ Собрано 392 статей из категории quant-ph
+2026-06-01 00:18:45 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:18:45 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 3139 уникальных статей)
+2026-06-01 00:18:45 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:18:45 - __main__ - INFO - ✅ Датасет успешно сохранён (3139 статей)
+2026-06-01 00:18:45 - __main__ - INFO - 📚 Сбор из ArXiv: hep-th → Physics (макс. 200)
+2026-06-01 00:18:45 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:18:46 - arxiv - INFO - Got first page: 100 of 182636 total results
+2026-06-01 00:18:46 - arxiv - INFO - Sleeping: 1.990387 seconds
+2026-06-01 00:18:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:18:49 - arxiv - INFO - Sleeping: 1.988129 seconds
+2026-06-01 00:18:51 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:18:52 - arxiv - INFO - Sleeping: 1.990787 seconds
+2026-06-01 00:18:54 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:18:55 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:19:15 - __main__ - INFO - ✅ Собрано 372 статей из категории hep-th
+2026-06-01 00:19:15 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:19:15 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 3511 уникальных статей)
+2026-06-01 00:19:15 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:19:15 - __main__ - INFO - ✅ Датасет успешно сохранён (3511 статей)
+2026-06-01 00:19:15 - __main__ - INFO - 📚 Сбор из ArXiv: hep-ph → Physics (макс. 200)
+2026-06-01 00:19:15 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:19:19 - arxiv - INFO - Got first page: 100 of 196332 total results
+2026-06-01 00:19:19 - arxiv - INFO - Sleeping: 1.990326 seconds
+2026-06-01 00:19:21 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:19:23 - arxiv - INFO - Sleeping: 1.984972 seconds
+2026-06-01 00:19:25 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:19:26 - arxiv - INFO - Sleeping: 1.990569 seconds
+2026-06-01 00:19:28 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:19:29 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:19:46 - __main__ - INFO - ✅ Собрано 314 статей из категории hep-ph
+2026-06-01 00:19:46 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:19:46 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 3825 уникальных статей)
+2026-06-01 00:19:46 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:19:46 - __main__ - INFO - ✅ Датасет успешно сохранён (3825 статей)
+2026-06-01 00:19:46 - __main__ - INFO - 📚 Сбор из ArXiv: hep-ex → Physics (макс. 200)
+2026-06-01 00:19:46 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-ex&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:19:48 - arxiv - INFO - Got first page: 100 of 60256 total results
+2026-06-01 00:19:48 - arxiv - INFO - Sleeping: 1.963569 seconds
+2026-06-01 00:19:50 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-ex&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:19:51 - arxiv - INFO - Sleeping: 1.941976 seconds
+2026-06-01 00:19:53 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-ex&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:19:55 - arxiv - INFO - Sleeping: 1.945880 seconds
+2026-06-01 00:19:57 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Ahep-ex&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:19:58 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:20:16 - __main__ - INFO - ✅ Собрано 321 статей из категории hep-ex
+2026-06-01 00:20:16 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:20:16 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 4146 уникальных статей)
+2026-06-01 00:20:16 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:20:16 - __main__ - INFO - ✅ Датасет успешно сохранён (4146 статей)
+2026-06-01 00:20:16 - __main__ - INFO - 📚 Сбор из ArXiv: cond-mat → Physics (макс. 200)
+2026-06-01 00:20:16 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:20:17 - arxiv - INFO - Got first page: 100 of 14215 total results
+2026-06-01 00:20:17 - arxiv - INFO - Sleeping: 1.988195 seconds
+2026-06-01 00:20:19 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:20:19 - arxiv - INFO - Sleeping: 1.990403 seconds
+2026-06-01 00:20:21 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:20:22 - arxiv - INFO - Sleeping: 1.991135 seconds
+2026-06-01 00:20:24 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:20:25 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:20:25 - __main__ - INFO - ✅ Собрано 0 статей из категории cond-mat
+2026-06-01 00:20:25 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:20:25 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 4146 уникальных статей)
+2026-06-01 00:20:25 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:20:25 - __main__ - INFO - ✅ Датасет успешно сохранён (4146 статей)
+2026-06-01 00:20:25 - __main__ - INFO - 📚 Сбор из ArXiv: astro-ph → Physics (макс. 200)
+2026-06-01 00:20:25 - arxiv - INFO - Sleeping: 1.796007 seconds
+2026-06-01 00:20:27 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:20:28 - arxiv - INFO - Got first page: 100 of 105380 total results
+2026-06-01 00:20:28 - arxiv - INFO - Sleeping: 1.988900 seconds
+2026-06-01 00:20:30 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:20:30 - arxiv - INFO - Sleeping: 1.941800 seconds
+2026-06-01 00:20:32 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:20:33 - arxiv - INFO - Sleeping: 1.987944 seconds
+2026-06-01 00:20:35 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:20:36 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:20:36 - __main__ - INFO - ✅ Собрано 1 статей из категории astro-ph
+2026-06-01 00:20:36 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:20:36 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 4147 уникальных статей)
+2026-06-01 00:20:36 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:20:36 - __main__ - INFO - ✅ Датасет успешно сохранён (4147 статей)
+2026-06-01 00:20:36 - __main__ - INFO - 📚 Сбор из ArXiv: gr-qc → Physics (макс. 200)
+2026-06-01 00:20:36 - arxiv - INFO - Sleeping: 1.739100 seconds
+2026-06-01 00:20:38 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Agr-qc&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:20:39 - arxiv - INFO - Got first page: 100 of 121927 total results
+2026-06-01 00:20:39 - arxiv - INFO - Sleeping: 1.975824 seconds
+2026-06-01 00:20:41 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Agr-qc&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:20:42 - arxiv - INFO - Sleeping: 1.990860 seconds
+2026-06-01 00:20:44 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Agr-qc&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:20:46 - arxiv - INFO - Sleeping: 1.990645 seconds
+2026-06-01 00:20:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Agr-qc&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:20:48 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:21:01 - __main__ - INFO - ✅ Собрано 228 статей из категории gr-qc
+2026-06-01 00:21:01 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:21:01 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 4375 уникальных статей)
+2026-06-01 00:21:01 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:21:01 - __main__ - INFO - ✅ Датасет успешно сохранён (4375 статей)
+2026-06-01 00:21:01 - __main__ - INFO - 📚 Сбор из ArXiv: nucl-th → Physics (макс. 200)
+2026-06-01 00:21:01 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anucl-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:21:02 - arxiv - INFO - Got first page: 100 of 62523 total results
+2026-06-01 00:21:02 - arxiv - INFO - Sleeping: 1.989158 seconds
+2026-06-01 00:21:04 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anucl-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:21:05 - arxiv - INFO - Sleeping: 1.989396 seconds
+2026-06-01 00:21:07 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anucl-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:21:08 - arxiv - INFO - Sleeping: 1.989782 seconds
+2026-06-01 00:21:10 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anucl-th&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:21:11 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:21:28 - __main__ - INFO - ✅ Собрано 313 статей из категории nucl-th
+2026-06-01 00:21:28 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:21:28 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 4688 уникальных статей)
+2026-06-01 00:21:28 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:21:29 - __main__ - INFO - ✅ Датасет успешно сохранён (4688 статей)
+2026-06-01 00:21:29 - __main__ - INFO - 📚 Сбор из ArXiv: nucl-ex → Physics (макс. 200)
+2026-06-01 00:21:29 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anucl-ex&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:21:30 - arxiv - INFO - Got first page: 100 of 28475 total results
+2026-06-01 00:21:30 - arxiv - INFO - Sleeping: 1.976596 seconds
+2026-06-01 00:21:32 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anucl-ex&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:21:33 - arxiv - INFO - Sleeping: 1.982994 seconds
+2026-06-01 00:21:35 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anucl-ex&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:21:36 - arxiv - INFO - Sleeping: 1.983352 seconds
+2026-06-01 00:21:38 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Anucl-ex&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:21:40 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:21:55 - __main__ - INFO - ✅ Собрано 282 статей из категории nucl-ex
+2026-06-01 00:21:55 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:21:55 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 4970 уникальных статей)
+2026-06-01 00:21:55 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:21:56 - __main__ - INFO - ✅ Датасет успешно сохранён (4970 статей)
+2026-06-01 00:21:56 - __main__ - INFO - 📚 Сбор из ArXiv: math → Mathematics (макс. 200)
+2026-06-01 00:21:56 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:21:56 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-01 00:21:56 - __main__ - WARNING - ⚠️  ArXiv вернул пустой результат для math
+2026-06-01 00:21:56 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:21:56 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 4970 уникальных статей)
+2026-06-01 00:21:56 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:21:56 - __main__ - INFO - ✅ Датасет успешно сохранён (4970 статей)
+2026-06-01 00:21:56 - __main__ - WARNING - ⚠️  Неизвестная ArXiv категория: math.ML (пропуск)
+2026-06-01 00:21:56 - __main__ - INFO - 📚 Сбор из ArXiv: math.ST → Mathematics (макс. 200)
+2026-06-01 00:21:56 - arxiv - INFO - Sleeping: 1.766069 seconds
+2026-06-01 00:21:58 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:21:59 - arxiv - INFO - Got first page: 100 of 27900 total results
+2026-06-01 00:21:59 - arxiv - INFO - Sleeping: 1.990827 seconds
+2026-06-01 00:22:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:22:02 - arxiv - INFO - Sleeping: 1.991040 seconds
+2026-06-01 00:22:04 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:22:05 - arxiv - INFO - Sleeping: 1.990453 seconds
+2026-06-01 00:22:07 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:22:08 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:22:29 - __main__ - INFO - ✅ Собрано 390 статей из категории math.ST
+2026-06-01 00:22:29 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:22:29 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 5360 уникальных статей)
+2026-06-01 00:22:29 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:22:30 - __main__ - INFO - ✅ Датасет успешно сохранён (5360 статей)
+2026-06-01 00:22:30 - __main__ - INFO - 📚 Сбор из ArXiv: math.NA → Mathematics (макс. 200)
+2026-06-01 00:22:30 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.NA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:22:30 - arxiv - INFO - Got first page: 100 of 49465 total results
+2026-06-01 00:22:30 - arxiv - INFO - Sleeping: 1.990795 seconds
+2026-06-01 00:22:32 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.NA&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:22:34 - arxiv - INFO - Sleeping: 1.990588 seconds
+2026-06-01 00:22:36 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.NA&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:22:37 - arxiv - INFO - Sleeping: 1.989871 seconds
+2026-06-01 00:22:39 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.NA&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:22:40 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:23:01 - __main__ - INFO - ✅ Собрано 377 статей из категории math.NA
+2026-06-01 00:23:01 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:23:01 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 5737 уникальных статей)
+2026-06-01 00:23:01 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:23:01 - __main__ - INFO - ✅ Датасет успешно сохранён (5737 статей)
+2026-06-01 00:23:01 - __main__ - INFO - 📚 Сбор из ArXiv: math.OC → Mathematics (макс. 200)
+2026-06-01 00:23:01 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.OC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:23:02 - arxiv - INFO - Got first page: 100 of 61719 total results
+2026-06-01 00:23:02 - arxiv - INFO - Sleeping: 1.989974 seconds
+2026-06-01 00:23:04 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.OC&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:23:05 - arxiv - INFO - Sleeping: 1.990949 seconds
+2026-06-01 00:23:07 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.OC&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:23:08 - arxiv - INFO - Sleeping: 1.991387 seconds
+2026-06-01 00:23:10 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.OC&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:23:10 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:23:30 - __main__ - INFO - ✅ Собрано 349 статей из категории math.OC
+2026-06-01 00:23:30 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:23:30 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 6086 уникальных статей)
+2026-06-01 00:23:30 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:23:30 - __main__ - INFO - ✅ Датасет успешно сохранён (6086 статей)
+2026-06-01 00:23:30 - __main__ - INFO - 📚 Сбор из ArXiv: q-bio → Biology (макс. 200)
+2026-06-01 00:23:30 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:23:31 - arxiv - INFO - Got first page: 100 of 1356 total results
+2026-06-01 00:23:31 - arxiv - INFO - Sleeping: 1.989963 seconds
+2026-06-01 00:23:33 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:23:34 - arxiv - INFO - Sleeping: 1.990376 seconds
+2026-06-01 00:23:36 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:23:37 - arxiv - INFO - Sleeping: 1.989144 seconds
+2026-06-01 00:23:39 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:23:40 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:23:40 - __main__ - INFO - ✅ Собрано 0 статей из категории q-bio
+2026-06-01 00:23:40 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:23:40 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 6086 уникальных статей)
+2026-06-01 00:23:40 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:23:40 - __main__ - INFO - ✅ Датасет успешно сохранён (6086 статей)
+2026-06-01 00:23:40 - __main__ - INFO - 📚 Сбор из ArXiv: q-bio.GN → Biology (макс. 200)
+2026-06-01 00:23:40 - arxiv - INFO - Sleeping: 1.732792 seconds
+2026-06-01 00:23:42 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:23:43 - arxiv - INFO - Got first page: 100 of 3826 total results
+2026-06-01 00:23:43 - arxiv - INFO - Sleeping: 1.989477 seconds
+2026-06-01 00:23:45 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:23:46 - arxiv - INFO - Sleeping: 1.988059 seconds
+2026-06-01 00:23:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:23:49 - arxiv - INFO - Sleeping: 1.990898 seconds
+2026-06-01 00:23:51 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:23:52 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:24:14 - __main__ - INFO - ✅ Собрано 396 статей из категории q-bio.GN
+2026-06-01 00:24:14 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:24:14 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 6482 уникальных статей)
+2026-06-01 00:24:14 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:24:14 - __main__ - INFO - ✅ Датасет успешно сохранён (6482 статей)
+2026-06-01 00:24:14 - __main__ - INFO - 📚 Сбор из ArXiv: q-bio.NC → Biology (макс. 200)
+2026-06-01 00:24:14 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:24:15 - arxiv - INFO - Got first page: 100 of 12091 total results
+2026-06-01 00:24:15 - arxiv - INFO - Sleeping: 1.989481 seconds
+2026-06-01 00:24:17 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:24:18 - arxiv - INFO - Sleeping: 1.989156 seconds
+2026-06-01 00:24:20 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:24:21 - arxiv - INFO - Sleeping: 1.990078 seconds
+2026-06-01 00:24:23 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:24:24 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:24:45 - __main__ - INFO - ✅ Собрано 368 статей из категории q-bio.NC
+2026-06-01 00:24:45 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:24:45 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 6850 уникальных статей)
+2026-06-01 00:24:45 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:24:45 - __main__ - INFO - ✅ Датасет успешно сохранён (6850 статей)
+2026-06-01 00:24:45 - __main__ - INFO - 📚 Сбор из ArXiv: q-bio.QM → Biology (макс. 200)
+2026-06-01 00:24:45 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.QM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:24:46 - arxiv - INFO - Got first page: 100 of 13154 total results
+2026-06-01 00:24:46 - arxiv - INFO - Sleeping: 1.989198 seconds
+2026-06-01 00:24:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.QM&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:24:48 - arxiv - INFO - Sleeping: 1.989318 seconds
+2026-06-01 00:24:50 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.QM&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:24:51 - arxiv - INFO - Sleeping: 1.989739 seconds
+2026-06-01 00:24:53 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.QM&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:24:54 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:25:14 - __main__ - INFO - ✅ Собрано 361 статей из категории q-bio.QM
+2026-06-01 00:25:14 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:25:14 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 7211 уникальных статей)
+2026-06-01 00:25:14 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:25:14 - __main__ - INFO - ✅ Датасет успешно сохранён (7211 статей)
+2026-06-01 00:25:14 - __main__ - INFO - 📚 Сбор из ArXiv: stat → Mathematics (макс. 200)
+2026-06-01 00:25:14 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:25:14 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-01 00:25:14 - __main__ - WARNING - ⚠️  ArXiv вернул пустой результат для stat
+2026-06-01 00:25:14 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:25:14 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 7211 уникальных статей)
+2026-06-01 00:25:14 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:25:15 - __main__ - INFO - ✅ Датасет успешно сохранён (7211 статей)
+2026-06-01 00:25:15 - __main__ - INFO - 📚 Сбор из ArXiv: stat.ML → Machine Learning (макс. 200)
+2026-06-01 00:25:15 - arxiv - INFO - Sleeping: 1.690425 seconds
+2026-06-01 00:25:16 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:25:17 - arxiv - INFO - Got first page: 100 of 77998 total results
+2026-06-01 00:25:17 - arxiv - INFO - Sleeping: 1.990510 seconds
+2026-06-01 00:25:19 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:25:19 - arxiv - INFO - Sleeping: 1.990413 seconds
+2026-06-01 00:25:21 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:25:22 - arxiv - INFO - Sleeping: 1.990859 seconds
+2026-06-01 00:25:24 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:25:25 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:25:39 - __main__ - INFO - ✅ Собрано 261 статей из категории stat.ML
+2026-06-01 00:25:39 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:25:39 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 7472 уникальных статей)
+2026-06-01 00:25:39 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:25:39 - __main__ - INFO - ✅ Датасет успешно сохранён (7472 статей)
+2026-06-01 00:25:39 - __main__ - INFO - 📚 Сбор из ArXiv: stat.AP → Mathematics (макс. 200)
+2026-06-01 00:25:39 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.AP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:25:41 - arxiv - INFO - Got first page: 100 of 23395 total results
+2026-06-01 00:25:41 - arxiv - INFO - Sleeping: 1.990055 seconds
+2026-06-01 00:25:42 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.AP&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:25:44 - arxiv - INFO - Sleeping: 1.991308 seconds
+2026-06-01 00:25:46 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.AP&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:25:47 - arxiv - INFO - Sleeping: 1.991157 seconds
+2026-06-01 00:25:49 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.AP&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:25:50 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:26:10 - __main__ - INFO - ✅ Собрано 353 статей из категории stat.AP
+2026-06-01 00:26:10 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:26:10 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 7825 уникальных статей)
+2026-06-01 00:26:10 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:26:10 - __main__ - INFO - ✅ Датасет успешно сохранён (7825 статей)
+2026-06-01 00:26:10 - __main__ - INFO - 📚 Сбор из ArXiv: econ → Economics (макс. 200)
+2026-06-01 00:26:10 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:26:10 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-01 00:26:10 - __main__ - WARNING - ⚠️  ArXiv вернул пустой результат для econ
+2026-06-01 00:26:10 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:26:10 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 7825 уникальных статей)
+2026-06-01 00:26:10 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:26:10 - __main__ - INFO - ✅ Датасет успешно сохранён (7825 статей)
+2026-06-01 00:26:10 - __main__ - INFO - 📚 Сбор из ArXiv: econ.EM → Economics (макс. 200)
+2026-06-01 00:26:10 - arxiv - INFO - Sleeping: 1.661469 seconds
+2026-06-01 00:26:12 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.EM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:26:13 - arxiv - INFO - Got first page: 100 of 5419 total results
+2026-06-01 00:26:13 - arxiv - INFO - Sleeping: 1.991214 seconds
+2026-06-01 00:26:15 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.EM&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:26:16 - arxiv - INFO - Sleeping: 1.990679 seconds
+2026-06-01 00:26:18 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.EM&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:26:19 - arxiv - INFO - Sleeping: 1.992073 seconds
+2026-06-01 00:26:21 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.EM&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:26:21 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:26:42 - __main__ - INFO - ✅ Собрано 372 статей из категории econ.EM
+2026-06-01 00:26:42 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:26:42 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 8197 уникальных статей)
+2026-06-01 00:26:42 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:26:43 - __main__ - INFO - ✅ Датасет успешно сохранён (8197 статей)
+2026-06-01 00:26:43 - __main__ - INFO - 📚 Сбор из ArXiv: q-fin → Economics (макс. 200)
+2026-06-01 00:26:43 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:26:43 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-01 00:26:43 - __main__ - WARNING - ⚠️  ArXiv вернул пустой результат для q-fin
+2026-06-01 00:26:44 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:26:44 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 8197 уникальных статей)
+2026-06-01 00:26:44 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:26:44 - __main__ - INFO - ✅ Датасет успешно сохранён (8197 статей)
+2026-06-01 00:26:44 - __main__ - INFO - 📚 Сбор из ArXiv: q-fin.ST → Economics (макс. 200)
+2026-06-01 00:26:44 - arxiv - INFO - Sleeping: 1.655035 seconds
+2026-06-01 00:26:45 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:26:47 - arxiv - INFO - Got first page: 100 of 4220 total results
+2026-06-01 00:26:47 - arxiv - INFO - Sleeping: 1.990928 seconds
+2026-06-01 00:26:49 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:26:50 - arxiv - INFO - Sleeping: 1.990672 seconds
+2026-06-01 00:26:52 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:26:52 - arxiv - INFO - Sleeping: 1.991133 seconds
+2026-06-01 00:26:54 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:26:55 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:27:16 - __main__ - INFO - ✅ Собрано 378 статей из категории q-fin.ST
+2026-06-01 00:27:16 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:27:16 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 8575 уникальных статей)
+2026-06-01 00:27:16 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:27:17 - __main__ - INFO - ✅ Датасет успешно сохранён (8575 статей)
+2026-06-01 00:27:17 - __main__ - INFO - 📚 Сбор из ArXiv: eess → Engineering (макс. 200)
+2026-06-01 00:27:17 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:27:17 - arxiv - INFO - Got empty first page; stopping generation
+2026-06-01 00:27:17 - __main__ - WARNING - ⚠️  ArXiv вернул пустой результат для eess
+2026-06-01 00:27:17 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:27:17 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 8575 уникальных статей)
+2026-06-01 00:27:17 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:27:17 - __main__ - INFO - ✅ Датасет успешно сохранён (8575 статей)
+2026-06-01 00:27:17 - __main__ - INFO - 📚 Сбор из ArXiv: eess.AS → Engineering (макс. 200)
+2026-06-01 00:27:17 - arxiv - INFO - Sleeping: 1.638467 seconds
+2026-06-01 00:27:19 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.AS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:27:20 - arxiv - INFO - Got first page: 100 of 21501 total results
+2026-06-01 00:27:20 - arxiv - INFO - Sleeping: 1.989262 seconds
+2026-06-01 00:27:22 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.AS&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:27:23 - arxiv - INFO - Sleeping: 1.989249 seconds
+2026-06-01 00:27:25 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.AS&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:27:26 - arxiv - INFO - Sleeping: 1.989791 seconds
+2026-06-01 00:27:28 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.AS&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:27:29 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:27:51 - __main__ - INFO - ✅ Собрано 386 статей из категории eess.AS
+2026-06-01 00:27:51 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:27:51 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 8961 уникальных статей)
+2026-06-01 00:27:51 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:27:51 - __main__ - INFO - ✅ Датасет успешно сохранён (8961 статей)
+2026-06-01 00:27:51 - __main__ - INFO - 📚 Сбор из ArXiv: eess.SP → Engineering (макс. 200)
+2026-06-01 00:27:51 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-06-01 00:27:52 - arxiv - INFO - Got first page: 100 of 40107 total results
+2026-06-01 00:27:52 - arxiv - INFO - Sleeping: 1.989891 seconds
+2026-06-01 00:27:54 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SP&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-06-01 00:27:57 - arxiv - INFO - Sleeping: 1.990341 seconds
+2026-06-01 00:27:59 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SP&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-06-01 00:27:59 - arxiv - INFO - Sleeping: 1.987863 seconds
+2026-06-01 00:28:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SP&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-06-01 00:28:02 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-06-01 00:28:22 - __main__ - INFO - ✅ Собрано 355 статей из категории eess.SP
+2026-06-01 00:28:22 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-06-01 00:28:22 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 9316 уникальных статей)
+2026-06-01 00:28:22 - __main__ - INFO - 💾 Сохранение датасета: data\arxiv_full.csv
+2026-06-01 00:28:22 - __main__ - INFO - ✅ Датасет успешно сохранён (9316 статей)
+2026-06-01 00:28:22 - __main__ - INFO - 
+2026-06-01 00:28:22 - __main__ - INFO - ================================================================================
+2026-06-01 00:28:22 - __main__ - INFO - 📊 СТАТИСТИКА СБОРА
+2026-06-01 00:28:22 - __main__ - INFO - ================================================================================
+2026-06-01 00:28:22 - __main__ - INFO - Всего статей: 9316
+2026-06-01 00:28:22 - __main__ - INFO - 
+2026-06-01 00:28:22 - __main__ - INFO - По источникам:
+2026-06-01 00:28:22 - __main__ - INFO -   arxiv: 9316
+2026-06-01 00:28:22 - __main__ - INFO - 
+2026-06-01 00:28:22 - __main__ - INFO - По категориям:
+2026-06-01 00:28:22 - __main__ - INFO -   Physics: 2296
+2026-06-01 00:28:22 - __main__ - INFO -   Computer Science: 2246
+2026-06-01 00:28:22 - __main__ - INFO -   Mathematics: 1278
+2026-06-01 00:28:22 - __main__ - INFO -   Machine Learning: 1144
+2026-06-01 00:28:22 - __main__ - INFO -   Biology: 713
+2026-06-01 00:28:22 - __main__ - INFO -   Engineering: 657
+2026-06-01 00:28:22 - __main__ - INFO -   Economics: 612
+2026-06-01 00:28:22 - __main__ - INFO -   Artificial Intelligence: 343
+2026-06-01 00:28:22 - __main__ - INFO -   Social Sciences: 17
+2026-06-01 00:28:22 - __main__ - INFO -   Chemistry: 5
+2026-06-01 00:28:22 - __main__ - INFO -   Medicine: 3
+2026-06-01 00:28:22 - __main__ - INFO -   Education: 2
+2026-06-01 00:28:22 - __main__ - INFO - 
+2026-06-01 00:28:22 - __main__ - INFO - По языкам:
+2026-06-01 00:28:22 - __main__ - INFO -   en: 9315
+2026-06-01 00:28:22 - __main__ - INFO -   unknown: 1
+2026-06-01 00:28:22 - __main__ - INFO - 
+2026-06-01 00:28:22 - __main__ - INFO - По годам (топ-10):
+2026-06-01 00:28:22 - __main__ - INFO -   2026: 8842
+2026-06-01 00:28:22 - __main__ - INFO -   2025: 473
+2026-06-01 00:28:22 - __main__ - INFO -   2019: 1
+2026-06-01 00:28:22 - __main__ - INFO - 
+2026-06-01 00:28:22 - __main__ - INFO - Время сбора: 13.9 минут
+2026-06-01 00:28:22 - __main__ - INFO - Скорость: 11.15 статей/секунду
+2026-06-01 00:28:22 - __main__ - INFO - 
+2026-06-01 00:28:22 - __main__ - INFO - Checkpoint статистика:
+2026-06-01 00:28:22 - __main__ - INFO -   IDs: 9316
+2026-06-01 00:28:22 - __main__ - INFO -   Text hashes: 9316
+2026-06-01 00:28:22 - __main__ - INFO -   Title hashes: 9316
+2026-06-01 00:28:22 - __main__ - INFO -   DOIs: 374
+2026-06-01 00:28:22 - __main__ - INFO - ================================================================================
+2026-06-01 00:28:22 - __main__ - INFO - 🔍 Валидация выходного файла...
+2026-06-01 00:28:22 - __main__ - INFO - ✅ Валидация пройдена: 9316 записей
+2026-06-01 00:28:22 - __main__ - INFO - ================================================================================
+2026-06-01 00:28:22 - __main__ - INFO - ✅ Сбор датасета завершён
+2026-06-01 00:28:22 - __main__ - INFO - ================================================================================

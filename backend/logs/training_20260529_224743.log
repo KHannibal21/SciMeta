@@ -1,0 +1,64 @@
+2026-05-29 22:47:43 - __main__ - INFO - ✅ Логирование настроено: logs\training_20260529_224743.log
+2026-05-29 22:47:43 - __main__ - INFO - ================================================================================
+2026-05-29 22:47:43 - __main__ - INFO - 🚀 Начало обучения модели / Модельді оқытуды бастау
+2026-05-29 22:47:43 - __main__ - INFO - ================================================================================
+2026-05-29 22:47:43 - __main__ - INFO - 📂 Загрузка датасета: data/arxiv_dataset.csv
+2026-05-29 22:47:43 - __main__ - INFO -    Начальное количество образцов: 450
+2026-05-29 22:47:43 - __main__ - INFO -    После удаления NaN: 450
+2026-05-29 22:47:43 - __main__ - INFO -    После фильтрации длины (50-10000): 450
+2026-05-29 22:47:43 - __main__ - INFO -    После дедупликации: 412
+2026-05-29 22:47:43 - __main__ - INFO -    После фильтрации labels: 412
+2026-05-29 22:47:43 - __main__ - INFO - 📊 Распределение labels:
+2026-05-29 22:47:43 - __main__ - INFO -    Artificial Intelligence: 150
+2026-05-29 22:47:43 - __main__ - INFO -    Biology: 150
+2026-05-29 22:47:43 - __main__ - INFO -    Machine Learning: 112
+2026-05-29 22:47:43 - __main__ - INFO - ✅ Финальный датасет: 412 образцов, 3 классов
+2026-05-29 22:47:43 - __main__ - INFO - 🚂 Train: 329, 🎯 Val: 83
+2026-05-29 22:47:43 - __main__ - INFO - 🤖 Загрузка модели: allenai/scibert_scivocab_uncased
+2026-05-29 22:47:43 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-29 22:47:44 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/config.json "HTTP/1.1 200 OK"
+2026-05-29 22:47:44 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-05-29 22:47:44 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/tokenizer_config.json "HTTP/1.1 404 Not Found"
+2026-05-29 22:47:44 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-05-29 22:47:44 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-05-29 22:47:44 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-05-29 22:47:45 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-05-29 22:47:45 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/vocab.txt "HTTP/1.1 200 OK"
+2026-05-29 22:47:45 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-05-29 22:47:45 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/allenai/scibert_scivocab_uncased/24f92d32b1bfb0bcaf9ab193ff3ad01e87732fc1/config.json "HTTP/1.1 200 OK"
+2026-05-29 22:47:45 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-05-29 22:47:46 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased "HTTP/1.1 200 OK"
+2026-05-29 22:47:46 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/commits/main "HTTP/1.1 200 OK"
+2026-05-29 22:47:46 - __main__ - INFO - 🔤 Токенизация датасетов...
+2026-05-29 22:47:46 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/discussions?p=0 "HTTP/1.1 200 OK"
+2026-05-29 22:47:46 - httpx - INFO - HTTP Request: GET https://huggingface.co/api/models/allenai/scibert_scivocab_uncased/commits/refs%2Fpr%2F7 "HTTP/1.1 200 OK"
+2026-05-29 22:47:47 - __main__ - INFO - 🎯 Начало обучения...
+2026-05-29 22:47:47 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/refs%2Fpr%2F7/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-05-29 22:47:47 - httpx - INFO - HTTP Request: HEAD https://huggingface.co/allenai/scibert_scivocab_uncased/resolve/refs%2Fpr%2F7/model.safetensors "HTTP/1.1 302 Found"
+2026-05-29 22:57:06 - __main__ - INFO - ⏱️  ETA: 49.4 минут (0.82 часов)
+2026-05-29 23:05:33 - __main__ - INFO - ⏱️  ETA: 38.2 минут (0.64 часов)
+2026-05-29 23:13:13 - __main__ - INFO - ⏱️  ETA: 28.0 минут (0.47 часов)
+2026-05-29 23:20:25 - __main__ - INFO - ⏱️  ETA: 18.8 минут (0.31 часов)
+2026-05-29 23:27:25 - __main__ - INFO - ⏱️  ETA: 10.3 минут (0.17 часов)
+2026-05-29 23:35:27 - __main__ - INFO - ⏱️  ETA: 2.4 минут (0.04 часов)
+2026-05-29 23:38:14 - __main__ - INFO - 💾 Сохранение модели: models/bert_classifier
+2026-05-29 23:38:15 - __main__ - INFO - 📊 Оценка на validation set...
+2026-05-29 23:39:03 - __main__ - INFO - 🔮 Получение предсказаний...
+2026-05-29 23:39:55 - __main__ - INFO - 📊 Confusion matrix сохранён: models\bert_classifier\confusion_matrix.png
+2026-05-29 23:39:55 - __main__ - INFO - 🔍 Анализ 27 ошибочно классифицированных примеров
+2026-05-29 23:39:55 - __main__ - WARNING - ⚠️  Не удалось проанализировать ошибочные примеры: 'text'
+2026-05-29 23:39:55 - __main__ - WARNING - ⚠️  Не удалось построить learning curves: x and y must have same first dimension, but have shapes (1,) and (3,)
+2026-05-29 23:39:55 - __main__ - INFO - 📝 Генерация Model Card...
+2026-05-29 23:39:55 - __main__ - INFO - 📝 Model Card сохранён: models\bert_classifier\README.md
+2026-05-29 23:39:55 - __main__ - INFO - 📊 Метрики сохранены: models\bert_classifier\metrics.json
+2026-05-29 23:39:55 - __main__ - INFO - ================================================================================
+2026-05-29 23:39:55 - __main__ - INFO - ✅ Обучение завершено / Оқыту аяқталды
+2026-05-29 23:39:55 - __main__ - INFO - ================================================================================
+2026-05-29 23:39:55 - __main__ - INFO - ⏱️  Время обучения: 52.21 минут
+2026-05-29 23:39:55 - __main__ - INFO - 📊 Финальные метрики:
+2026-05-29 23:39:55 - __main__ - INFO -    Accuracy: 0.6747
+2026-05-29 23:39:55 - __main__ - INFO -    F1: 0.6211
+2026-05-29 23:39:55 - __main__ - INFO -    Precision: 0.8293
+2026-05-29 23:39:55 - __main__ - INFO -    Recall: 0.6747
+2026-05-29 23:39:55 - __main__ - INFO - 💾 Модель сохранена: models/bert_classifier
+2026-05-29 23:39:55 - __main__ - INFO - ================================================================================

@@ -1,0 +1,44 @@
+2026-05-30 00:57:01 - __main__ - INFO - ✅ Логирование настроено: logs\collection_20260530_005701.log
+2026-05-30 00:57:01 - __main__ - INFO - 📂 Чекпоинт загружен: 1237 статей уже собрано
+2026-05-30 00:57:01 - __main__ - INFO - ================================================================================
+2026-05-30 00:57:01 - __main__ - INFO - 🚀 Начало сбора датасета
+2026-05-30 00:57:01 - __main__ - INFO - ================================================================================
+2026-05-30 00:57:01 - __main__ - INFO - ℹ️  Категория cs.AI уже собрана (200 статей)
+2026-05-30 00:57:01 - __main__ - INFO - ℹ️  Категория cs.LG уже собрана (244 статей)
+2026-05-30 00:57:01 - __main__ - INFO - 📚 Сбор из ArXiv: math → Mathematics
+2026-05-30 00:57:01 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-30 00:57:02 - arxiv - INFO - Got empty first page; stopping generation
+2026-05-30 00:57:02 - __main__ - WARNING - ⚠️  ArXiv вернул пустой результат для math
+2026-05-30 00:57:02 - __main__ - INFO - 📚 Сбор из ArXiv: physics → Physics
+2026-05-30 00:57:02 - arxiv - INFO - Sleeping: 2.995375 seconds
+2026-05-30 00:57:05 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-30 00:57:06 - arxiv - INFO - Got empty first page; stopping generation
+2026-05-30 00:57:06 - __main__ - WARNING - ⚠️  ArXiv вернул пустой результат для physics
+2026-05-30 00:57:06 - __main__ - INFO - 📚 Сбор из ArXiv: q-bio → Biology
+2026-05-30 00:57:06 - arxiv - INFO - Sleeping: 2.996472 seconds
+2026-05-30 00:57:09 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-05-30 00:57:10 - arxiv - INFO - Got first page: 100 of 1356 total results
+2026-05-30 00:57:10 - arxiv - INFO - Sleeping: 2.981994 seconds
+2026-05-30 00:57:13 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-05-30 00:57:14 - arxiv - INFO - Sleeping: 2.990645 seconds
+2026-05-30 00:57:17 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-05-30 00:57:17 - arxiv - INFO - Sleeping: 2.978189 seconds
+2026-05-30 00:57:20 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-05-30 00:57:21 - __main__ - INFO - 📥 Получено 400 статей из ArXiv
+2026-05-30 00:57:21 - __main__ - INFO - ✅ Собрано 0 статей из категории q-bio
+2026-05-30 00:57:21 - __main__ - INFO - 🔄 Дедупликация датасета...
+2026-05-30 00:57:21 - __main__ - INFO - ✅ Удалено 0 дубликатов (осталось 0 уникальных статей)
+2026-05-30 00:57:21 - __main__ - INFO - 💾 Сохранение датасета: data\scientific_papers_20260530_005721.csv
+2026-05-30 00:57:21 - __main__ - WARNING - ⚠️  Нет статей для сохранения
+2026-05-30 00:57:21 - __main__ - INFO - 
+2026-05-30 00:57:21 - __main__ - INFO - ================================================================================
+2026-05-30 00:57:21 - __main__ - INFO - 📊 СТАТИСТИКА СБОРА
+2026-05-30 00:57:21 - __main__ - INFO - ================================================================================
+2026-05-30 00:57:21 - __main__ - INFO - Всего статей: 0
+2026-05-30 00:57:21 - __main__ - INFO - 
+2026-05-30 00:57:21 - __main__ - INFO - Время: 0.3 минут
+2026-05-30 00:57:21 - __main__ - INFO - Скорость: 0.00 статей/секунду
+2026-05-30 00:57:21 - __main__ - INFO - ================================================================================
+2026-05-30 00:57:21 - __main__ - INFO - ================================================================================
+2026-05-30 00:57:21 - __main__ - INFO - ✅ Сбор датасета завершён
+2026-05-30 00:57:21 - __main__ - INFO - ================================================================================

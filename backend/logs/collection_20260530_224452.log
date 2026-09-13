@@ -1,0 +1,10 @@
+2026-05-30 22:44:52 - __main__ - INFO - ✅ Логирование настроено: logs\collection_20260530_224452.log
+2026-05-30 22:44:52 - __main__ - WARNING - ⚠️  Чекпоинт повреждён (нет required keys), создаём новый
+2026-05-30 22:44:52 - __main__ - INFO - ================================================================================
+2026-05-30 22:44:52 - __main__ - INFO - 🚀 Начало сбора датасета
+2026-05-30 22:44:52 - __main__ - INFO - ================================================================================
+2026-05-30 22:44:52 - __main__ - INFO -    Категории: ['cs.AI', 'cs.LG', 'cs.CL', 'cs.CV', 'cs.DB', 'cs.SE', 'cs.CR', 'cs.NE', 'physics', 'quant-ph', 'hep-th', 'hep-ph', 'hep-ex', 'cond-mat', 'cond-mat.dis-nn', 'cond-mat.mes-hall', 'cond-mat.mtrl-sci', 'astro-ph', 'astro-ph.CO', 'astro-ph.GA', 'astro-ph.HE', 'gr-qc', 'nucl-th', 'nucl-ex', 'q-bio', 'q-bio.BM', 'q-bio.GN', 'q-bio.NC', 'q-bio.PE', 'q-bio.QM', 'math', 'math.AG', 'math.AP', 'math.CO', 'math.DG', 'math.DS', 'math.NA', 'math.OC', 'math.PR', 'stat', 'stat.ML', 'stat.AP', 'stat.ME', 'eess', 'eess.AS', 'eess.IV', 'eess.SP', 'econ', 'econ.EM', 'econ.GN', 'econ.TH', 'q-fin', 'q-fin.CP', 'q-fin.MF', 'q-fin.PM']
+2026-05-30 22:44:52 - __main__ - INFO -    Макс. на категорию: 300
+2026-05-30 22:44:52 - __main__ - INFO -    Resume: False
+2026-05-30 22:44:52 - __main__ - INFO - ================================================================================
+2026-05-30 22:44:52 - __main__ - ERROR - ❌ Библиотека 'arxiv' не установлена. Установите: pip install arxiv

@@ -1,0 +1,13 @@
+2026-05-30 01:11:07 - __main__ - INFO - ✅ Логирование настроено: logs\training_20260530_011107.log
+2026-05-30 01:11:07 - __main__ - INFO - ================================================================================
+2026-05-30 01:11:07 - __main__ - INFO - 🚀 Начало обучения модели / Модельді оқытуды бастау
+2026-05-30 01:11:07 - __main__ - INFO - ================================================================================
+2026-05-30 01:11:07 - __main__ - INFO - 📂 Загрузка датасета: data/scientific_papers_*.csv
+2026-05-30 01:11:07 - __main__ - ERROR - ❌ Ошибка во время обучения: Датасет не найден: data/scientific_papers_*.csv
+Traceback (most recent call last):
+  File "C:\EXPO-Projects\SciMeta\backend\scripts\train_bert_classifier.py", line 654, in train_model
+    df, labels = load_and_validate_dataset(data_path, config)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\EXPO-Projects\SciMeta\backend\scripts\train_bert_classifier.py", line 227, in load_and_validate_dataset
+    raise FileNotFoundError(f"Датасет не найден: {csv_path}")
+FileNotFoundError: Датасет не найден: data/scientific_papers_*.csv
