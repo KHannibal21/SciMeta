@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}Система{% endblock %}
+{% block content %}
+<h1>Система</h1>
+<div class="grid two">
+  <div class="card">
+    <h2>База данных</h2>
+    <table class="kv">
+      <tr><td>Файл</td><td class="mono sm">{{ health.db_file }}</td></tr>
+      <tr><td>Размер</td><td>{{ health.size_mb }} MB</td></tr>
+      <tr><td>Journal</td><td>{{ health.journal_mode }}</td></tr>
+      <tr><td>Integrity</td><td><span class="pill {{ 'ok' if health.ok else 'err' }}">{{ health.integrity }}</span></td></tr>
+      <tr><td>Активных статей</td><td>{{ stats.total_publications }}</td></tr>
+      <tr><td>С эмбеддингами</td><td>{{ stats.with_embeddings }}</td></tr>
+      <tr><td>За 30 дней</td><td>{{ stats.recent_30d }}</td></tr>
+    </table>
+    <h2>Миграции</h2>
+    <table class="rows">
+      {% for v in versions %}
+      <tr><td class="mono">v{{ v.version }}</td><td class="sm">{{ v.description }}</td>
+          <td class="sm dim">{{ v.applied_at.strftime('%d.%m.%Y') }}</td></tr>
+      {% endfor %}
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Обслуживание</h2>
+    <div class="actions">
+      {% for act, label, style, confirm in [
+        ('backup','Создать бэкап','', 'Создать резервную копию БД?'),
+        ('integrity','Проверить целостность','ghost','Запустить integrity_check?'),
+        ('vacuum','VACUUM','warn','Сжать БД? Операция может занять время.'),
+        ('cache','Сбросить кэш','ghost','Очистить кэш анализа и эмбеддингов?'),
+        ('reload','Перезагрузить модели','warn','Перезагрузить ML модели?'),
+        ('cleanup_sessions','Убрать мёртвые сессии','ghost','Удалить истёкшие сессии?')
+      ] %}
+      <form method="post" action="/admin/system/{{ act }}" data-confirm="{{ confirm }}">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <button class="btn {{ style }}">{{ label }}</button>
+      </form>
+      {% endfor %}
+    </div>
+    <h2>ML</h2>
+    <pre class="preview">{{ ml | tojson(indent=2) }}</pre>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,6 @@
+2026-12-06 13:13:35 - train_bert - ERROR - ❌ Жетіспейтін тәуелділіктер:
+2026-12-06 13:13:35 - train_bert - ERROR -    • sklearn.model_selection (ImportError)
+2026-12-06 13:13:35 - train_bert - ERROR - 
+2026-12-06 13:13:35 - train_bert - ERROR - Орнату:
+2026-12-06 13:13:35 - train_bert - ERROR -   pip install torch --index-url https://download.pytorch.org/whl/cu121
+2026-12-06 13:13:35 - train_bert - ERROR -   pip install transformers datasets pandas numpy scikit-learn psutil

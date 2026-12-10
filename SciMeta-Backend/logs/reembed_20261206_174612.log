@@ -1,0 +1,17 @@
+2026-12-06 17:46:29 - reembed - INFO - 📥 Модельдер жүктелуде...
+2026-12-06 17:46:29 - app.nlp.registry - INFO - 🔄 ML модельдері инициализациялануда (device=cuda)...
+2026-12-06 17:46:30 - app.nlp.registry - INFO - ✅ spaCy жүктелді: en_core_web_sm (device=cuda)
+2026-12-06 17:46:31 - app.nlp.registry - INFO - ✅ spaCy жүктелді: ru_core_news_sm (device=cuda)
+2026-12-06 17:46:33 - app.nlp.registry - INFO - ✅ spaCy жүктелді: xx_ent_wiki_sm (device=cuda)
+2026-12-06 17:46:33 - sentence_transformers.base.model - INFO - Loading SentenceTransformer model from C:\Projects\SciMeta\backend\models\embedder.
+2026-12-06 17:46:38 - app.nlp.registry - INFO - ✅ Embedder жүктелді: C:\Projects\SciMeta\backend\models\embedder (dim=384, device=cuda)
+2026-12-06 17:46:38 - app.nlp.registry - INFO - 📋 labels.json: 12 категория
+2026-12-06 17:46:42 - app.nlp.registry - INFO - 🔥 BERT классификатор жүктелді (device=cuda, max_len=384)
+2026-12-06 17:46:42 - app.nlp.registry - INFO - ✅ TF-IDF классификатор жүктелді (12 класс)
+2026-12-06 17:46:42 - app.nlp.registry - INFO - ✅ KeyBERT жүктелді (ортақ embedder)
+2026-12-06 17:46:42 - app.nlp.registry - INFO - 📋 Қолжетімді label'дер: ['Artificial Intelligence', 'Biology', 'Chemistry', 'Computer Science', 'Economics', 'Education', 'Engineering', 'Machine Learning', 'Mathematics', 'Medicine', 'Physics', 'Social Sciences']
+2026-12-06 17:46:42 - app.nlp.registry - INFO - ✅ Модельдер инициализацияланды
+2026-12-06 17:46:42 - reembed - INFO - 🧠 Embedder: {'loaded': True, 'model': 'intfloat/multilingual-e5-small', 'dim': 384, 'normalized': True, 'prefix_required': True, 'device': 'cuda'}
+2026-12-06 17:46:42 - reembed - INFO - 📊 Барлығы: 1 | мәтіні бар: 1 | мәтінсіз: 0 | ескі векторы бар: 1
+2026-12-06 17:46:42 - reembed - INFO - 🔍 Dry run. Үлгі мәтін: Born in the Dark: The Catastrophic Collapse of Fuzzy Dark Matter Solitons as the Origin of Little Red Dots JWST surveys have uncovered a population of compact, red sources ("Little Red Dots," LRDs) at
+2026-12-06 17:46:42 - reembed - INFO -    Есептелетін векторлар: 1

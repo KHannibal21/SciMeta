@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="flt_title">Filters</string>
+    <string name="flt_shown">Showing %1$d of %2$d</string>
+    <string name="flt_selected">%d selected</string>
+    <string name="flt_all">All</string>
+    <string name="flt_categories">Categories</string>
+    <string name="flt_search_hint">Find a category</string>
+    <string name="flt_select_all">Select all</string>
+    <string name="flt_clear">Clear</string>
+    <string name="flt_favorites">Favorites only</string>
+    <string name="flt_favorites_sub">Starred papers</string>
+    <string name="flt_with_file">With document</string>
+    <string name="flt_with_file_sub">File available offline</string>
+    <string name="flt_reset_all">Reset all</string>
+    <string name="flt_done">Done · %d</string>
+    <string name="flt_no_match">No category matches</string>
+    <string name="flt_open">Filters</string>
+</resources>

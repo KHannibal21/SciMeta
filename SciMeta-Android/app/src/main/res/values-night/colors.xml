@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Түнгі палитра: тек рөлдік/акцент түстері қайта анықталады.
+    Ink және Paper ramp-тері ҚАЙТА АНЫҚТАЛМАЙДЫ — оларды
+    values-night/themes.xml тікелей қолданады (colorSurface = sm_ink_800 т.б.).
+    Мақсат: қараңғы фонда контраст ≥ 4.5:1 (мәтін) / ≥ 3:1 (индикатор).
+-->
+<resources>
+
+    <!-- ══════════ ДОМИНАНТА ══════════ -->
+    <color name="sm_violet_700">#8B5CF6</color>
+    <color name="sm_violet_600">#8B5CF6</color>
+    <color name="sm_violet_500">#A78BFA</color>
+    <color name="sm_violet_300">#DDD6FE</color>
+    <color name="sm_violet_100">#2E2352</color>
+
+    <!-- ══════════ АКЦЕНТЫ ══════════ -->
+    <color name="sm_blue_600">#60A5FA</color>
+    <color name="sm_blue_400">#93C5FD</color>
+    <color name="sm_sky_400">#7DD3FC</color>
+    <color name="sm_cyan_500">#22D3EE</color>
+    <color name="sm_teal_500">#2DD4BF</color>
+    <color name="sm_lime_600">#A3E635</color>
+    <color name="sm_lime_500">#BEF264</color>
+    <color name="sm_olive_600">#A3E635</color>
+    <color name="sm_gold_500">#FACC15</color>
+    <color name="sm_amber_500">#FBBF24</color>
+    <color name="sm_amber_300">#FCD34D</color>
+    <color name="sm_orange_500">#FB923C</color>
+    <color name="sm_magenta_500">#F472B6</color>
+    <color name="sm_pink_400">#F9A8D4</color>
+    <color name="sm_crimson_500">#F87171</color>
+    <color name="sm_green_500">#4ADE80</color>
+
+    <!-- ══════════ СЕМАНТИКА ══════════ -->
+    <color name="sm_success">#4ADE80</color>
+    <color name="sm_warning">#FBBF24</color>
+    <color name="sm_danger">#F87171</color>
+    <color name="sm_info">#60A5FA</color>
+
+    <!-- ══════════ НЕЙТРАЛЬНЫЕ ══════════ -->
+    <color name="sm_slate_300">#E2E8F0</color>
+    <color name="sm_slate_400">#A8B4C4</color>
+    <color name="sm_slate_500">#8494A8</color>
+    <color name="sm_slate_600">#64748B</color>
+    <color name="sm_slate_700">#475569</color>
+
+    <!-- ══════════ КАТЕГОРИЯЛАР (14 + unknown) ══════════ -->
+    <color name="cat_cs">#4F93FF</color>
+    <color name="cat_ai">#C4B5FD</color>
+    <color name="cat_ml">#D9F99D</color>
+    <color name="cat_bio">#4ADE80</color>
+    <color name="cat_med">#2DD4BF</color>
+    <color name="cat_phys">#8B5CF6</color>
+    <color name="cat_chem">#FACC15</color>
+    <color name="cat_eng">#F87171</color>
+    <color name="cat_math">#7DD3FC</color>
+    <color name="cat_soc">#F472B6</color>
+    <color name="cat_env">#84CC16</color>
+    <color name="cat_econ">#FB923C</color>
+    <color name="cat_psy">#F9A8D4</color>
+    <color name="cat_edu">#FDE68A</color>
+    <color name="cat_unknown">#A8B4C4</color>
+
+</resources>

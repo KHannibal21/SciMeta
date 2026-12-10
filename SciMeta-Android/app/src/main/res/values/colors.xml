@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Ink: холодная тёмная база «ночной лаборатории» -->
+    <color name="sm_ink_950">#05070F</color>
+    <color name="sm_ink_900">#080B18</color>
+    <color name="sm_ink_800">#0D1224</color>
+    <color name="sm_ink_700">#141A33</color>
+    <color name="sm_ink_600">#1C2444</color>
+    <color name="sm_ink_500">#27305A</color>
+
+    <!-- Paper: тёплая бумажная база дневного режима -->
+    <color name="sm_paper_50">#FBF9F5</color>
+    <color name="sm_paper_100">#F5F1E9</color>
+    <color name="sm_paper_200">#E9E3D8</color>
+    <color name="sm_paper_300">#D6CEC0</color>
+
+    <!-- Доминанта: фиолетово-индиговый -->
+    <color name="sm_violet_700">#5B34E8</color>
+    <color name="sm_violet_600">#6C4CF1</color>
+    <color name="sm_violet_500">#8B5CF6</color>
+    <color name="sm_violet_300">#C4B5FD</color>
+    <color name="sm_violet_100">#EDE7FE</color>
+
+    <!-- Акценты -->
+    <color name="sm_blue_600">#2D7FF9</color>
+    <color name="sm_blue_400">#60A5FA</color>
+    <color name="sm_sky_400">#38BDF8</color>
+    <color name="sm_cyan_500">#06B6D4</color>
+    <color name="sm_teal_500">#14B8A6</color>
+    <color name="sm_lime_600">#65A30D</color>
+    <color name="sm_lime_500">#A3E635</color>
+    <color name="sm_olive_600">#84CC16</color>
+    <color name="sm_gold_500">#EAB308</color>
+    <color name="sm_amber_500">#F59E0B</color>
+    <color name="sm_amber_300">#FBBF24</color>
+    <color name="sm_orange_500">#F97316</color>
+    <color name="sm_magenta_500">#EC4899</color>
+    <color name="sm_pink_400">#F472B6</color>
+    <color name="sm_crimson_500">#EF4444</color>
+    <color name="sm_green_500">#22C55E</color>
+
+    <!-- Семантика -->
+    <color name="sm_success">#22C55E</color>
+    <color name="sm_warning">#F59E0B</color>
+    <color name="sm_danger">#EF4444</color>
+    <color name="sm_info">#2D7FF9</color>
+
+    <!-- Нейтральные -->
+    <color name="sm_slate_300">#CBD5E1</color>
+    <color name="sm_slate_400">#94A3B8</color>
+    <color name="sm_slate_500">#64748B</color>
+    <color name="sm_slate_600">#475569</color>
+    <color name="sm_slate_700">#334155</color>
+
+    <color name="sm_white">#FFFFFF</color>
+    <color name="sm_black">#000000</color>
+    <color name="sm_transparent">#00000000</color>
+
+    <!-- Категории (14) -->
+    <color name="cat_cs">#2D7FF9</color>
+    <color name="cat_ai">#8B5CF6</color>
+    <color name="cat_ml">#A3E635</color>
+    <color name="cat_bio">#22C55E</color>
+    <color name="cat_med">#14B8A6</color>
+    <color name="cat_phys">#6C4CF1</color>
+    <color name="cat_chem">#EAB308</color>
+    <color name="cat_eng">#EF4444</color>
+    <color name="cat_math">#38BDF8</color>
+    <color name="cat_soc">#EC4899</color>
+    <color name="cat_env">#84CC16</color>
+    <color name="cat_econ">#F97316</color>
+    <color name="cat_psy">#F472B6</color>
+    <color name="cat_edu">#FBBF24</color>
+    <color name="cat_unknown">#94A3B8</color>
+</resources>

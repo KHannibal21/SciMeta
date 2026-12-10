@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}{{ u.email }}{% endblock %}
+{% block content %}
+<h1>{{ u.display_name or u.email }} <small>#{{ u.id }}</small></h1>
+<p class="sub">{{ u.email }} · создан {{ u.created_at.strftime('%d.%m.%Y %H:%M') }}
+  · вход {{ u.last_login_at.strftime('%d.%m.%Y %H:%M') if u.last_login_at else '—' }}</p>
+<p class="sub">Статей: <b>{{ pub_count }}</b> · исправлений: <b>{{ fb_count }}</b> · активных admin-сессий: <b>{{ sessions|length }}</b></p>
+
+<div class="grid two">
+  <div class="card">
+    <h2>Профиль и права</h2>
+    <form method="post" action="/admin/users/{{ u.id }}/update">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <label>Email<input name="email" type="email" value="{{ u.email }}" required></label>
+      <label>Имя<input name="display_name" value="{{ u.display_name or '' }}"></label>
+      <label class="chk"><input type="checkbox" name="is_active" {{ 'checked' if u.is_active }}> активен</label>
+      <label class="chk"><input type="checkbox" name="is_admin_flag" {{ 'checked' if u.is_admin }}> администратор</label>
+      <button class="btn">Сохранить</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>Сброс пароля</h2>
+    <form method="post" action="/admin/users/{{ u.id }}/password"
+          data-confirm="Сменить пароль и закрыть все сессии?">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <label>Новый пароль<input name="new_password" type="text" minlength="8" required
+             placeholder="минимум 8 символов"></label>
+      <button class="btn warn">Сменить пароль</button>
+      <p class="hint">Все Bearer-токены и admin-сессии пользователя будут отозваны.</p>
+    </form>
+
+    <h2>Сессии</h2>
+    <form method="post" action="/admin/users/{{ u.id }}/sessions"
+          data-confirm="Закрыть все сессии пользователя?">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <button class="btn ghost">Закрыть все сессии</button>
+    </form>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Статьи пользователя</h2>
+  <table class="rows hover">
+    <thead><tr><th>ID</th><th>Заголовок</th><th>Файл</th><th>Создана</th><th></th></tr></thead>
+    {% for p in pubs %}
+    <tr>
+      <td class="mono dim">{{ p.id }}</td>
+      <td><a href="/admin/publications/{{ p.id }}">{{ (p.title or '—')[:60] }}</a></td>
+      <td class="sm dim">{{ p.filename[:30] }}</td>
+      <td class="sm dim">{{ p.created_at.strftime('%d.%m.%Y') }}</td>
+      <td>{% if p.deleted_at %}<span class="pill err">deleted</span>{% endif %}</td>
+    </tr>
+    {% else %}<tr><td colspan="5" class="dim">Статей нет</td></tr>{% endfor %}
+  </table>
+</div>
+
+<div class="card danger">
+  <h2>Удаление аккаунта</h2>
+  <form method="post" action="/admin/users/{{ u.id }}/delete"
+        data-confirm="Удалить аккаунт {{ u.email }}? Действие необратимо.">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <label class="chk"><input type="radio" name="papers" value="delete" checked> удалить статьи вместе с аккаунтом</label>
+    <label class="chk"><input type="radio" name="papers" value="public"> сделать статьи публичными</label>
+    <button class="btn danger">Удалить аккаунт</button>
+  </form>
+</div>
+{% endblock %}

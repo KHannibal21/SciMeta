@@ -1,0 +1,79 @@
+2026-12-06 15:19:08 - train_bert - INFO - ✅ Канондық label тәртібі app/nlp/config.py-дан алынды
+2026-12-06 15:19:08 - train_bert - INFO - ========================================================================
+2026-12-06 15:19:08 - train_bert - INFO - 🖥️  Жүйе
+2026-12-06 15:19:08 - train_bert - INFO -    Python: 3.11.9
+2026-12-06 15:19:08 - train_bert - INFO -    RAM: 15.2 GB (қолжетімді 5.0 GB)
+2026-12-06 15:19:08 - train_bert - INFO -    PyTorch: 2.14.1+cu126
+2026-12-06 15:19:09 - train_bert - INFO -    GPU: NVIDIA GeForce RTX 3050 6GB Laptop GPU (6.0 GB VRAM, sm_86)
+2026-12-06 15:19:09 - train_bert - INFO -    CUDA: 12.6
+2026-12-06 15:19:09 - train_bert - INFO -    transformers: 5.24.0
+2026-12-06 15:19:09 - train_bert - INFO - ========================================================================
+2026-12-06 15:19:09 - train_bert - INFO - 🎲 Seed: 42
+2026-12-06 15:19:09 - train_bert - INFO - ⚙️  Авто-тюнинг:
+2026-12-06 15:19:09 - train_bert - INFO -    batch=2 × accum=16 (effective 32)
+2026-12-06 15:19:09 - train_bert - INFO -    max_length=256, precision=bf16, grad_checkpointing=True
+2026-12-06 15:19:09 - train_bert - INFO -    dataloader_workers=0
+2026-12-06 15:19:09 - train_bert - INFO - 📁 Шығыс директориясы: C:\Projects\SciMeta\backend\models\bert_classifier
+2026-12-06 15:19:09 - train_bert - INFO - 📂 Деректер жүктелуде: data\train_final.csv
+2026-12-06 15:19:10 - train_bert - INFO -    Жолдар: 21465, бағандар: ['text', 'label', 'title', 'abstract', 'authors', 'source', 'source_id', 'published', 'doi', 'url', 'keywords', 'language', 'primary_category', 'text_hash', 'title_hash']
+2026-12-06 15:19:10 - train_bert - INFO -    Ұзындық фильтрінен кейін: 21464
+2026-12-06 15:19:11 - train_bert - INFO -    Дедупликация: -0 → 21464
+2026-12-06 15:19:12 - train_bert - INFO -    Тіл бағаны 'language' қолданылды
+2026-12-06 15:19:12 - train_bert - INFO - 📊 Класс үлестірімі:
+2026-12-06 15:19:12 - train_bert - INFO -    Computer Science           1775
+2026-12-06 15:19:12 - train_bert - INFO -    Artificial Intelligence    1773
+2026-12-06 15:19:12 - train_bert - INFO -    Machine Learning           1791
+2026-12-06 15:19:12 - train_bert - INFO -    Biology                    1794
+2026-12-06 15:19:12 - train_bert - INFO -    Medicine                   1800
+2026-12-06 15:19:12 - train_bert - INFO -    Physics                    1800
+2026-12-06 15:19:12 - train_bert - INFO -    Chemistry                  1788
+2026-12-06 15:19:12 - train_bert - INFO -    Engineering                1755
+2026-12-06 15:19:12 - train_bert - INFO -    Mathematics                1794
+2026-12-06 15:19:12 - train_bert - INFO -    Social Sciences            1800
+2026-12-06 15:19:12 - train_bert - INFO -    Economics                  1800
+2026-12-06 15:19:12 - train_bert - INFO -    Education                  1794
+2026-12-06 15:19:12 - train_bert - INFO - 🌍 Тіл үлестірімі: {'en': 7155, 'ru': 7155, 'kk': 7154}
+2026-12-06 15:19:12 - train_bert - INFO - 🚂 Оқыту: 18244 | 🧪 Валидация: 3220
+2026-12-06 15:19:12 - train_bert - INFO - 🆕 Жаңа модель: xlm-roberta-base
+2026-12-06 15:19:12 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 15:19:12 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base "HTTP/1.1 200 OK"
+2026-12-06 15:19:13 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 15:19:13 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-06 15:19:13 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 15:19:13 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-06 15:19:16 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 15:19:16 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base "HTTP/1.1 200 OK"
+2026-12-06 15:19:17 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 15:19:17 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base "HTTP/1.1 200 OK"
+2026-12-06 15:19:18 - train_bert - INFO - ✅ Checkpointing қосылды=True (VRAM үнемдеу)
+2026-12-06 15:19:53 - train_bert - INFO - 🔥 warmup_steps=171 (6% барлық қадамнан)
+2026-12-06 15:19:53 - train_bert - INFO - ℹ️ transformers қолдамайтын параметрлер өткізілді: ['group_by_length', 'save_safetensors']
+2026-12-06 15:19:54 - train_bert - INFO - 📐 Қадам/эпоха: 570, барлығы: ~2850
+2026-12-06 15:19:55 - train_bert - INFO - 🎯 Оқыту басталды
+2026-12-06 15:19:58 - train_bert - ERROR - ❌ Қате: CUDA driver error: out of memory
+Traceback (most recent call last):
+  File "C:\Projects\SciMeta\backend\scripts\train_bert_classifier.py", line 1044, in main
+    result = train_model(
+             ^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\backend\scripts\train_bert_classifier.py", line 932, in train_model
+    trainer.train(resume_from_checkpoint=resume)
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\transformers\trainer.py", line 1576, in train
+    return inner_training_loop(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\transformers\trainer.py", line 1660, in _inner_training_loop
+    self._run_epoch(
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\transformers\trainer.py", line 1917, in _run_epoch
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\transformers\trainer.py", line 2126, in training_step
+    self.accelerator.backward(loss, **kwargs)
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\accelerate\accelerator.py", line 2767, in backward
+    loss.backward(**kwargs)
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\torch\_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\torch\autograd\__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\torch\autograd\graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: CUDA driver error: out of memory

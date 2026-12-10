@@ -1,0 +1,1 @@
+"""SciMeta админ-панель (server-rendered)."""

@@ -1,0 +1,4 @@
+2026-12-06 12:56:48 - train_tfidf - INFO - ✅ Канондық label тәртібі app/nlp/config.py-дан алынды
+2026-12-06 12:56:48 - train_tfidf - ERROR - ❌ Жетіспейтін тәуелділіктер:
+2026-12-06 12:56:48 - train_tfidf - ERROR -    • sklearn.model_selection (ImportError)
+2026-12-06 12:56:48 - train_tfidf - ERROR - Орнату: pip install numpy pandas scikit-learn joblib

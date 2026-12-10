@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-12-05T21:49:59+00:00",
+  "input": "C:\\Projects\\SciMeta\\backend\\data\\arxiv_dataset.csv",
+  "model": "facebook/nllb-200-distilled-1.3B",
+  "backend": "nllb_local",
+  "languages": {
+    "ru": {
+      "output": "C:\\Projects\\SciMeta\\backend\\data\\translated\\arxiv_dataset_ru.csv",
+      "rows_written": 7141,
+      "processed": 7141,
+      "status": {
+        "ok": 7102,
+        "partial": 39,
+        "fallback": 0
+      },
+      "chunks": 63160,
+      "elapsed_seconds": 13691.1,
+      "sec_per_row": 1.92,
+      "interrupted": false
+    },
+    "kk": {
+      "output": "C:\\Projects\\SciMeta\\backend\\data\\translated\\arxiv_dataset_kk.csv",
+      "rows_written": 7200,
+      "processed": 7200,
+      "status": {
+        "ok": 7157,
+        "partial": 42,
+        "fallback": 1
+      },
+      "chunks": 63747,
+      "elapsed_seconds": 11974.5,
+      "sec_per_row": 1.66,
+      "interrupted": false
+    }
+  }
+}

@@ -1,0 +1,31 @@
+2026-11-29 22:12:52 - translate_local - INFO - 🎮 VRAM: бос 5.04 GB / 6.00 GB
+2026-11-29 22:12:52 - translate_local - INFO - 📥 Модель жүктелуде: facebook/nllb-200-distilled-1.3B (cuda, fp16)
+2026-11-29 22:12:53 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B "HTTP/1.1 200 OK"
+2026-11-29 22:12:53 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-29 22:12:53 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-29 22:12:55 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B "HTTP/1.1 200 OK"
+2026-11-29 22:12:55 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B "HTTP/1.1 200 OK"
+2026-11-29 22:12:59 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-1.3B/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-11-29 22:12:59 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-29 22:12:59 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B "HTTP/1.1 200 OK"
+2026-11-29 22:12:59 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B/commits/main "HTTP/1.1 200 OK"
+2026-11-29 22:13:00 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B/discussions?p=0 "HTTP/1.1 200 OK"
+2026-11-29 22:13:00 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B/commits/refs%2Fpr%2F5 "HTTP/1.1 200 OK"
+2026-11-29 22:13:00 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-1.3B/resolve/refs%2Fpr%2F5/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-11-29 22:13:00 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-1.3B/resolve/refs%2Fpr%2F5/model.safetensors "HTTP/1.1 302 Found"
+2026-11-29 22:13:09 - translate_local - INFO - 💾 Модель VRAM: 2.56 GB
+2026-11-29 22:13:09 - translate_local - INFO - ✅ Модель дайын (17.3 с)
+2026-11-29 22:13:09 - translate_local - INFO - ============================================================================
+2026-11-29 22:13:09 - translate_local - INFO - 🌍 RU (rus_Cyrl)
+2026-11-29 22:13:09 - translate_local - INFO - ============================================================================
+2026-11-29 22:13:09 - translate_local - INFO - 📂 Бар шығыс: ok=0
+2026-11-29 22:13:09 - translate_local - INFO - 📋 [ru] Жоспар: 100 жол
+2026-11-29 22:14:00 - translate_local - INFO - ⏱️ 3.14 с/жол → қалғаны ~4 мин
+2026-11-29 22:17:57 - translate_local - INFO - ✅ [ru] 100 жол, 4.8 мин, статус: {'ok': 100, 'partial': 0, 'fallback': 0}
+2026-11-29 22:17:57 - translate_local - INFO - ============================================================================
+2026-11-29 22:17:57 - translate_local - INFO - 🌍 KK (kaz_Cyrl)
+2026-11-29 22:17:57 - translate_local - INFO - ============================================================================
+2026-11-29 22:17:57 - translate_local - INFO - 📂 Бар шығыс: ok=0
+2026-11-29 22:17:57 - translate_local - INFO - 📋 [kk] Жоспар: 100 жол
+2026-11-29 22:18:21 - translate_local - WARNING - ⚠️ SIGINT — ағымдағы батч аяқталып тоқтайды
+2026-11-29 22:18:22 - translate_local - ERROR - ❌ Мәжбүрлі шығу

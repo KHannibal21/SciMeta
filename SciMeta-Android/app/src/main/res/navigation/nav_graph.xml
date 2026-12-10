@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/publicationsFragment">
+
+    <fragment
+        android:id="@+id/publicationsFragment"
+        android:name="com.scimeta.app.ui.publications.PublicationsFragment"
+        android:label="@string/nav_publications" />
+
+    <fragment
+        android:id="@+id/uploadFragment"
+        android:name="com.scimeta.app.ui.upload.UploadFragment"
+        android:label="@string/nav_upload" />
+
+    <fragment
+        android:id="@+id/statsFragment"
+        android:name="com.scimeta.app.ui.stats.StatsFragment"
+        android:label="@string/nav_stats" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.scimeta.app.ui.settings.SettingsFragment"
+        android:label="@string/nav_settings" />
+</navigation>

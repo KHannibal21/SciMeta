@@ -1,0 +1,46 @@
+2026-12-06 12:49:44 - merge_multilingual - INFO - ✅ Канондық label тәртібі app/nlp/config.py-дан алынды
+2026-12-06 12:49:44 - merge_multilingual - INFO - 📂 Жүктеу: C:\Projects\SciMeta\backend\data\arxiv_dataset.csv (en)
+2026-12-06 12:49:44 - merge_multilingual - INFO -    en: 12060 жарамды жол
+2026-12-06 12:49:44 - merge_multilingual - INFO - 📂 Жүктеу: C:\Projects\SciMeta\backend\data\translated\arxiv_dataset_ru.csv (ru)
+2026-12-06 12:49:44 - merge_multilingual - WARNING - ⚠️ ru: 39 жол аударма статусы бойынша алынып тасталды
+2026-12-06 12:49:45 - merge_multilingual - INFO -    ru: эталоннан 6593 мән толтырылды
+2026-12-06 12:49:45 - merge_multilingual - INFO -    ru: 7202 жарамды жол
+2026-12-06 12:49:45 - merge_multilingual - INFO - 📂 Жүктеу: C:\Projects\SciMeta\backend\data\translated\arxiv_dataset_kk.csv (kk)
+2026-12-06 12:49:45 - merge_multilingual - WARNING - ⚠️ kk: 43 жол аударма статусы бойынша алынып тасталды
+2026-12-06 12:49:45 - merge_multilingual - INFO -    kk: эталоннан 6551 мән толтырылды
+2026-12-06 12:49:45 - merge_multilingual - INFO -    kk: 7157 жарамды жол
+2026-12-06 12:49:45 - merge_multilingual - INFO - 🔗 Біріктірілді: 26419 жол (en, ru, kk)
+2026-12-06 12:49:45 - merge_multilingual - INFO - 🔍 Тіл тексеруі (аударылмаған жолдарды іздеу)...
+2026-12-06 12:49:49 - merge_multilingual - INFO -    Тіл тексеруінен кейін: 26419 жол
+2026-12-06 12:49:49 - merge_multilingual - INFO - 🔄 Дедупликация: doi_title_text (тіл бойынша), 26419 жол
+2026-12-06 12:49:51 - merge_multilingual - INFO -    Жойылды: 0, қалды: 26419
+2026-12-06 12:49:53 - merge_multilingual - INFO - 🔧 Wide құрастыру ('source_id' кілті бойынша)
+2026-12-06 12:49:54 - merge_multilingual - INFO -    Wide: 12060 жол, 7140 толық параллель
+2026-12-06 12:49:54 - merge_multilingual - INFO -    Параллель парлар: {'en-ru': 7202, 'en-kk': 7157}
+2026-12-06 12:49:54 - merge_multilingual - INFO - ⚖️ Теңгерім: әр (label, language) ≤ 600
+2026-12-06 12:49:54 - merge_multilingual - INFO - ⚖️ Тілдерді теңестіру (әр класта минимумға дейін)
+2026-12-06 12:49:55 - merge_multilingual - INFO - ========================================================================
+2026-12-06 12:49:55 - merge_multilingual - INFO - 📊 ҚОРЫТЫНДЫ
+2026-12-06 12:49:55 - merge_multilingual - INFO -    Тілдер: {'en': 7155, 'kk': 7155, 'ru': 7155}
+2026-12-06 12:49:55 - merge_multilingual - INFO -    Аударылмаған (алынды): {'en': 0, 'ru': 0, 'kk': 0}
+2026-12-06 12:49:55 - merge_multilingual - INFO -    Дубликаттар жойылды: 0
+2026-12-06 12:49:55 - merge_multilingual - INFO -    Long: 21465 жол
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Computer Science            1776  (en=592 ru=592 kk=592)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Artificial Intelligence     1773  (en=591 ru=591 kk=591)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Machine Learning            1791  (en=597 ru=597 kk=597)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Biology                     1794  (en=598 ru=598 kk=598)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Medicine                    1800  (en=600 ru=600 kk=600)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Physics                     1800  (en=600 ru=600 kk=600)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Chemistry                   1788  (en=596 ru=596 kk=596)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Engineering                 1755  (en=585 ru=585 kk=585)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Mathematics                 1794  (en=598 ru=598 kk=598)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Social Sciences             1800  (en=600 ru=600 kk=600)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Economics                   1800  (en=600 ru=600 kk=600)
+2026-12-06 12:49:55 - merge_multilingual - INFO -       Education                   1794  (en=598 ru=598 kk=598)
+2026-12-06 12:49:55 - merge_multilingual - INFO -    Wide: 12060 жол, 7140 толық параллель
+2026-12-06 12:49:55 - merge_multilingual - INFO -    Парлар: {'en-ru': 7202, 'en-kk': 7157}
+2026-12-06 12:49:55 - merge_multilingual - INFO - ========================================================================
+2026-12-06 12:49:55 - merge_multilingual - WARNING - ⚠️ Датасетте жоқ кластар: ['Environmental Science', 'Psychology']
+2026-12-06 12:49:57 - merge_multilingual - INFO - ✅ Long сақталды: C:\Projects\SciMeta\backend\data\train_final.csv (21465 жол)
+2026-12-06 12:49:59 - merge_multilingual - INFO - ✅ Wide сақталды: C:\Projects\SciMeta\backend\data\train_final_wide.csv (12060 жол)
+2026-12-06 12:49:59 - merge_multilingual - INFO - 📋 Манифест: C:\Projects\SciMeta\backend\data\train_final.manifest.json

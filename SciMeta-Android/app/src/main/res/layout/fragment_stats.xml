@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbarSize="@dimen/scrollbar_w"
+    android:scrollbarThumbVertical="@drawable/scrollbar_thumb"
+    android:scrollbarTrackVertical="@drawable/scrollbar_track"
+    android:scrollbars="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="@dimen/sp_32">
+
+        <include android:id="@+id/header" layout="@layout/view_header" />
+
+        <GridLayout
+            android:id="@+id/kpi_grid"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/sp_16"
+            android:layout_marginEnd="@dimen/sp_16"
+            android:columnCount="2"
+            android:useDefaultMargins="true" />
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.SciMeta.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/sp_16">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/sp_16">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/chart_title"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/st_by_category"
+                        android:textAppearance="@style/TextAppearance.SciMeta.Title" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_replay"
+                        style="@style/Widget.SciMeta.IconButton"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:contentDescription="@string/st_replay"
+                        app:icon="@drawable/ic_replay"
+                        app:iconSize="20dp" />
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButtonToggleGroup
+                    android:id="@+id/metric_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/sp_12"
+                    app:selectionRequired="true"
+                    app:singleSelection="true">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/metric_category"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/st_by_category"
+                        android:textAllCaps="false" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/metric_year"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/st_by_year"
+                        android:textAllCaps="false" />
+                </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                <com.google.android.material.materialswitch.MaterialSwitch
+                    android:id="@+id/switch_labels"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/sp_8"
+                    android:checked="true"
+                    android:text="@string/st_labels"
+                    android:textAppearance="@style/TextAppearance.SciMeta.Body" />
+
+                <com.scimeta.app.ui.widget.DonutChartView
+                    android:id="@+id/donut"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/chart_donut"
+                    android:layout_marginTop="@dimen/sp_12" />
+
+                <com.scimeta.app.ui.widget.BarChartView
+                    android:id="@+id/bars"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/chart_bars"
+                    android:layout_marginTop="@dimen/sp_12"
+                    android:visibility="gone" />
+
+                <LinearLayout
+                    android:id="@+id/legend"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/sp_12"
+                    android:orientation="vertical" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.SciMeta.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/sp_16"
+            android:layout_marginEnd="@dimen/sp_16">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/sp_16">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/st_keywords"
+                    android:textAppearance="@style/TextAppearance.SciMeta.Title" />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/keywords"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/sp_12"
+                    app:chipSpacingVertical="4dp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            style="@style/Widget.SciMeta.Card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/sp_16">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/sp_16">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/st_server"
+                    android:textAppearance="@style/TextAppearance.SciMeta.Label" />
+
+                <TextView
+                    android:id="@+id/server_stats"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/sp_8"
+                    android:textAppearance="@style/TextAppearance.SciMeta.Mono" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_server_stats"
+                    style="@style/Widget.SciMeta.Button.Ghost"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/sp_12"
+                    android:text="@string/st_refresh"
+                    app:icon="@drawable/ic_replay" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/stats_empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="@dimen/sp_24"
+            android:gravity="center"
+            android:text="@string/st_empty"
+            android:textAppearance="@style/TextAppearance.SciMeta.Body"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

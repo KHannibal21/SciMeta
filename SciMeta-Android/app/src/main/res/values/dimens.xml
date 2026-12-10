@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="sp_2">2dp</dimen>
+    <dimen name="sp_4">4dp</dimen>
+    <dimen name="sp_6">6dp</dimen>
+    <dimen name="sp_8">8dp</dimen>
+    <dimen name="sp_12">12dp</dimen>
+    <dimen name="sp_16">16dp</dimen>
+    <dimen name="sp_20">20dp</dimen>
+    <dimen name="sp_24">24dp</dimen>
+    <dimen name="sp_28">28dp</dimen>
+    <dimen name="sp_32">32dp</dimen>
+    <dimen name="sp_40">40dp</dimen>
+    <dimen name="sp_56">56dp</dimen>
+    <dimen name="sp_72">72dp</dimen>
+
+    <dimen name="radius_s">10dp</dimen>
+    <dimen name="radius_m">16dp</dimen>
+    <dimen name="radius_l">22dp</dimen>
+    <dimen name="radius_xl">28dp</dimen>
+
+    <dimen name="stroke_hair">1dp</dimen>
+    <dimen name="monogram">44dp</dimen>
+    <dimen name="chart_donut">196dp</dimen>
+    <dimen name="chart_bars">168dp</dimen>
+    <dimen name="scrollbar_w">4dp</dimen>
+    <dimen name="bottom_nav_h">68dp</dimen>
+
+    <dimen name="ts_display">30sp</dimen>
+    <dimen name="ts_headline">22sp</dimen>
+    <dimen name="ts_title">17sp</dimen>
+    <dimen name="ts_body">14sp</dimen>
+    <dimen name="ts_label">12sp</dimen>
+    <dimen name="ts_micro">11sp</dimen>
+</resources>

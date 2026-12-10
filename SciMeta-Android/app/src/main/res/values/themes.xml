@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.SciMeta" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sm_violet_600</item>
+        <item name="colorOnPrimary">@color/sm_white</item>
+        <item name="colorPrimaryContainer">@color/sm_violet_100</item>
+        <item name="colorOnPrimaryContainer">@color/sm_violet_700</item>
+
+        <item name="colorSecondary">@color/sm_blue_600</item>
+        <item name="colorOnSecondary">@color/sm_white</item>
+        <item name="colorSecondaryContainer">#DCE9FE</item>
+        <item name="colorOnSecondaryContainer">#0B3E86</item>
+
+        <item name="colorTertiary">@color/sm_magenta_500</item>
+        <item name="colorOnTertiary">@color/sm_white</item>
+
+        <item name="android:colorBackground">@color/sm_paper_50</item>
+        <item name="colorOnBackground">@color/sm_ink_800</item>
+        <item name="colorSurface">@color/sm_white</item>
+        <item name="colorOnSurface">@color/sm_ink_800</item>
+        <item name="colorSurfaceVariant">@color/sm_paper_100</item>
+        <item name="colorOnSurfaceVariant">@color/sm_slate_600</item>
+        <item name="colorSurfaceContainer">@color/sm_white</item>
+        <item name="colorSurfaceContainerHigh">@color/sm_paper_100</item>
+        <item name="colorOutline">@color/sm_paper_300</item>
+        <item name="colorOutlineVariant">@color/sm_paper_200</item>
+
+        <item name="colorError">@color/sm_danger</item>
+        <item name="colorOnError">@color/sm_white</item>
+
+        <item name="android:statusBarColor">@color/sm_transparent</item>
+        <item name="android:navigationBarColor">@color/sm_transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActivityTransitions">true</item>
+
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.SciMeta.Dialog</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.SciMeta.Sheet</item>
+        <item name="textInputStyle">@style/Widget.SciMeta.Field</item>
+        <item name="materialButtonStyle">@style/Widget.SciMeta.Button</item>
+        <item name="chipStyle">@style/Widget.SciMeta.Chip</item>
+
+        <item name="android:textViewStyle">@style/Widget.SciMeta.Text</item>
+
+        <item name="android:windowAnimationStyle">@style/WindowAnimation.SciMeta</item>
+        <item name="android:windowBackground">@color/sm_window_bg</item>
+        <item name="android:windowSplashScreenBackground">@color/sm_window_bg</item>
+        <item name="android:colorBackgroundCacheHint">@color/sm_window_bg</item>
+        <item name="android:windowContentTransitions">false</item>
+    </style>
+
+    <style name="ThemeOverlay.SciMeta.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/sm_white</item>
+        <item name="colorOnSurface">@color/sm_ink_800</item>
+        <item name="shapeAppearanceOverlay">@style/Shape.SciMeta.Dialog</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.SciMeta.Button.Text</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.SciMeta.Button.Text</item>
+    </style>
+
+    <style name="ThemeOverlay.SciMeta.Sheet" parent="ThemeOverlay.Material3.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.SciMeta.Sheet</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowSoftInputMode">adjustResize</item>
+    </style>
+
+    <style name="Shape.SciMeta.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">24dp</item>
+    </style>
+</resources>

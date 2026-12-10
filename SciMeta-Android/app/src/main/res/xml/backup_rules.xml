@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+
+    <!-- Құрылғыға тән: онбординг, first_run -->
+    <exclude domain="sharedpref" path="scimeta.device.xml" />
+    <exclude domain="sharedpref" path="scimeta.device" />
+
+    <!-- Токен Keystore-ге байланған — қалпына келтіру мағынасыз -->
+    <exclude domain="sharedpref" path="scimeta.auth.xml" />
+    <exclude domain="sharedpref" path="scimeta.auth" />
+
+    <exclude domain="file" path="documents/" />
+    <exclude domain="file" path="uploads/" />
+    <exclude domain="cache" path="." />
+    <exclude domain="external" path="." />
+</full-backup-content>

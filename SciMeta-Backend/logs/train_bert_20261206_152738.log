@@ -1,0 +1,114 @@
+2026-12-06 15:27:51 - train_bert - INFO - ✅ Канондық label тәртібі app/nlp/config.py-дан алынды
+2026-12-06 15:27:51 - train_bert - INFO - ========================================================================
+2026-12-06 15:27:51 - train_bert - INFO - 🖥️  Жүйе
+2026-12-06 15:27:51 - train_bert - INFO -    Python: 3.11.9
+2026-12-06 15:27:51 - train_bert - INFO -    RAM: 15.2 GB (қолжетімді 4.9 GB)
+2026-12-06 15:27:51 - train_bert - INFO -    PyTorch: 2.14.1+cu126
+2026-12-06 15:27:53 - train_bert - INFO -    GPU: NVIDIA GeForce RTX 3050 6GB Laptop GPU (6.0 GB VRAM, sm_86)
+2026-12-06 15:27:53 - train_bert - INFO -    CUDA: 12.6
+2026-12-06 15:27:53 - train_bert - INFO -    transformers: 5.24.0
+2026-12-06 15:27:53 - train_bert - INFO - ========================================================================
+2026-12-06 15:27:53 - train_bert - INFO - 🎲 Seed: 42
+2026-12-06 15:27:53 - train_bert - INFO - ⚙️  Авто-тюнинг:
+2026-12-06 15:27:53 - train_bert - INFO -    batch=8 × accum=4 (effective 32)
+2026-12-06 15:27:53 - train_bert - INFO -    max_length=384, precision=bf16, grad_checkpointing=True
+2026-12-06 15:27:53 - train_bert - INFO -    dataloader_workers=0
+2026-12-06 15:27:53 - train_bert - INFO - 📁 Шығыс директориясы: C:\Projects\SciMeta\backend\models\bert_classifier
+2026-12-06 15:27:53 - train_bert - INFO - 📂 Деректер жүктелуде: data\train_final.csv
+2026-12-06 15:27:53 - train_bert - INFO -    Жолдар: 21465, бағандар: ['text', 'label', 'title', 'abstract', 'authors', 'source', 'source_id', 'published', 'doi', 'url', 'keywords', 'language', 'primary_category', 'text_hash', 'title_hash']
+2026-12-06 15:27:53 - train_bert - INFO -    Ұзындық фильтрінен кейін: 21464
+2026-12-06 15:27:54 - train_bert - INFO -    Дедупликация: -0 → 21464
+2026-12-06 15:27:55 - train_bert - INFO -    Тіл бағаны 'language' қолданылды
+2026-12-06 15:27:55 - train_bert - INFO - 📊 Класс үлестірімі:
+2026-12-06 15:27:55 - train_bert - INFO -    Computer Science           1775
+2026-12-06 15:27:55 - train_bert - INFO -    Artificial Intelligence    1773
+2026-12-06 15:27:55 - train_bert - INFO -    Machine Learning           1791
+2026-12-06 15:27:55 - train_bert - INFO -    Biology                    1794
+2026-12-06 15:27:55 - train_bert - INFO -    Medicine                   1800
+2026-12-06 15:27:55 - train_bert - INFO -    Physics                    1800
+2026-12-06 15:27:55 - train_bert - INFO -    Chemistry                  1788
+2026-12-06 15:27:55 - train_bert - INFO -    Engineering                1755
+2026-12-06 15:27:55 - train_bert - INFO -    Mathematics                1794
+2026-12-06 15:27:55 - train_bert - INFO -    Social Sciences            1800
+2026-12-06 15:27:55 - train_bert - INFO -    Economics                  1800
+2026-12-06 15:27:55 - train_bert - INFO -    Education                  1794
+2026-12-06 15:27:55 - train_bert - INFO - 🌍 Тіл үлестірімі: {'en': 7155, 'ru': 7155, 'kk': 7154}
+2026-12-06 15:27:56 - train_bert - INFO - 🚂 Оқыту: 18244 | 🧪 Валидация: 3220
+2026-12-06 15:27:56 - train_bert - INFO - 🆕 Жаңа модель: xlm-roberta-base
+2026-12-06 15:27:56 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 15:27:56 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base "HTTP/1.1 200 OK"
+2026-12-06 15:27:57 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 15:27:57 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-06 15:27:57 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 15:27:57 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-06 15:28:00 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 15:28:00 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base "HTTP/1.1 200 OK"
+2026-12-06 15:28:00 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 15:28:01 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base "HTTP/1.1 200 OK"
+2026-12-06 15:28:01 - train_bert - INFO - 🧊 Embeddings қатырылды: 192.4M → оқытылатын 85.7M параметр
+2026-12-06 15:28:01 - train_bert - INFO - ✅ Checkpointing қосылды=True (VRAM үнемдеу)
+2026-12-06 15:28:47 - train_bert - INFO - 🔥 warmup_steps=205 (6% барлық қадамнан)
+2026-12-06 15:28:47 - train_bert - INFO - ℹ️ transformers қолдамайтын параметрлер өткізілді: ['group_by_length', 'save_safetensors']
+2026-12-06 15:28:49 - train_bert - INFO - 📐 Қадам/эпоха: 570, барлығы: ~3420
+2026-12-06 15:28:49 - train_bert - INFO - 🎯 Оқыту басталды
+2026-12-06 16:54:31 - train_bert - INFO - 📊 Валидация:
+2026-12-06 16:54:31 - train_bert - INFO -    epoch                        6.0000
+2026-12-06 16:54:31 - train_bert - INFO -    eval_acc_en                  0.7210
+2026-12-06 16:54:31 - train_bert - INFO -    eval_acc_kk                  0.7382
+2026-12-06 16:54:31 - train_bert - INFO -    eval_acc_ru                  0.7596
+2026-12-06 16:54:31 - train_bert - INFO -    eval_accuracy                0.7398
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_artificial_intelligence 0.6038
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_biology              0.7348
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_chemistry            0.8152
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_computer_science     0.5143
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_economics            0.8427
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_education            0.9181
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_engineering          0.7286
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_machine_learning     0.6716
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_macro                0.7371
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_macro_en             0.7207
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_macro_kk             0.7325
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_macro_ru             0.7577
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_mathematics          0.7992
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_medicine             0.8163
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_physics              0.6113
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_social_sciences      0.7894
+2026-12-06 16:54:31 - train_bert - INFO -    eval_f1_weighted             0.7374
+2026-12-06 16:54:31 - train_bert - INFO -    eval_loss                    1.1882
+2026-12-06 16:54:31 - train_bert - INFO -    eval_n_en                    1043.0000
+2026-12-06 16:54:31 - train_bert - INFO -    eval_n_kk                    1104.0000
+2026-12-06 16:54:31 - train_bert - INFO -    eval_n_ru                    1073.0000
+2026-12-06 16:54:31 - train_bert - INFO -    eval_runtime                 30.3826
+2026-12-06 16:54:31 - train_bert - INFO -    eval_samples_per_second      105.9820
+2026-12-06 16:54:31 - train_bert - INFO -    eval_steps_per_second        13.2640
+2026-12-06 16:54:31 - train_bert - INFO - 📋 Толық есеп:
+2026-12-06 16:55:01 - train_bert - INFO - 
+                         precision    recall  f1-score   support
+
+       Computer Science       0.52      0.51      0.51       267
+Artificial Intelligence       0.61      0.60      0.60       266
+       Machine Learning       0.67      0.67      0.67       269
+                Biology       0.75      0.72      0.73       269
+               Medicine       0.78      0.86      0.82       270
+                Physics       0.67      0.56      0.61       270
+              Chemistry       0.76      0.88      0.82       268
+            Engineering       0.71      0.75      0.73       263
+            Mathematics       0.83      0.77      0.80       269
+        Social Sciences       0.81      0.77      0.79       270
+              Economics       0.85      0.83      0.84       270
+              Education       0.88      0.96      0.92       269
+
+               accuracy                           0.74      3220
+              macro avg       0.74      0.74      0.74      3220
+           weighted avg       0.74      0.74      0.74      3220
+
+2026-12-06 16:55:07 - train_bert - INFO - 💾 labels.json / metrics.json / training_config.json сақталды
+2026-12-06 16:55:07 - train_bert - INFO - ========================================================================
+2026-12-06 16:55:07 - train_bert - INFO - ✅ Оқыту аяқталды: 87.2 мин
+2026-12-06 16:55:07 - train_bert - INFO -    f1_macro=0.7371  accuracy=0.7398
+2026-12-06 16:55:07 - train_bert - INFO -    en: f1_macro=0.7207 (n=1043)
+2026-12-06 16:55:07 - train_bert - INFO -    ru: f1_macro=0.7577 (n=1073)
+2026-12-06 16:55:07 - train_bert - INFO -    kk: f1_macro=0.7325 (n=1104)
+2026-12-06 16:55:07 - train_bert - INFO -    reload_ok=True  cyrillic=True
+2026-12-06 16:55:07 - train_bert - INFO - 📁 C:\Projects\SciMeta\backend\models\bert_classifier
+2026-12-06 16:55:07 - train_bert - INFO - ========================================================================

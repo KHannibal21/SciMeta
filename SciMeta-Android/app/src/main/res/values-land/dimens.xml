@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="chart_donut">150dp</dimen>
+    <dimen name="chart_bars">130dp</dimen>
+    <dimen name="bottom_nav_h">60dp</dimen>
+    <dimen name="ts_display">26sp</dimen>
+</resources>

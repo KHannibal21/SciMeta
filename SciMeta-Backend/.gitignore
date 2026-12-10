@@ -1,0 +1,9 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+_archive/
+models/
+*.db
+AI_CONTEXT_REPORT.md
+data/

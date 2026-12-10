@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SciMeta</string>
+
+    <string name="nav_publications">Кітапхана</string>
+    <string name="nav_search">Іздеу</string>
+    <string name="nav_upload">Жүктеу</string>
+    <string name="nav_stats">Атлас</string>
+    <string name="nav_settings">Баптаулар</string>
+
+    <string name="lib_title">Ғылыми кітапхана</string>
+    <string name="lib_subtitle">Ғылыми мақалалардың автоматты метадеректері</string>
+    <string name="lib_empty_title">Ештеңе табылмады</string>
+    <string name="lib_empty_body">Сүзгілерді өзгертіңіз немесе жаңа құжат жүктеңіз.</string>
+    <string name="lib_selected">Таңдалды: %1$d</string>
+    <string name="lib_drag_hint">Қолмен реттеу — жолдарды сүйреңіз</string>
+
+    <string name="action_search">Іздеу</string>
+    <string name="action_sort">Сұрыптау</string>
+    <string name="action_filter">Сүзгі</string>
+    <string name="action_save">Сақтау</string>
+    <string name="action_cancel">Бас тарту</string>
+    <string name="action_delete">Жою</string>
+    <string name="action_undo">Қайтару</string>
+    <string name="action_share">Бөлісу</string>
+    <string name="action_edit">Өңдеу</string>
+    <string name="action_apply">Қолдану</string>
+    <string name="action_reset">Тазалау</string>
+    <string name="action_close">Жабу</string>
+    <string name="action_clear">Тазарту</string>
+
+    <string name="sort_manual">Қолмен реттеу</string>
+    <string name="sort_date">Қосылған күні</string>
+    <string name="sort_title">Тақырып</string>
+    <string name="sort_year">Жыл</string>
+    <string name="sort_category">Категория</string>
+    <string name="sort_confidence">Сенімділік</string>
+    <string name="sort_desc">Кему ретімен</string>
+
+    <string name="filter_title">Іріктеуді нақтылау</string>
+    <string name="filter_categories">Категориялар</string>
+    <string name="filter_year_from">Жылдан бастап</string>
+    <string name="filter_year_to">Жылға дейін</string>
+    <string name="filter_favorites">Тек таңдаулылар</string>
+    <string name="filter_type">Файл түрі</string>
+    <string name="filter_any">Кез келген</string>
+    <string name="filter_active">Белсенді сүзгілер: %1$d</string>
+
+    <string name="detail_abstract">Аңдатпа</string>
+    <string name="detail_keywords">Кілт сөздер</string>
+    <string name="detail_authors">Авторлар</string>
+    <string name="detail_meta">Метадеректер</string>
+    <string name="detail_confidence">Модель сенімділігі</string>
+    <string name="detail_doi">DOI</string>
+    <string name="detail_year">Жыл</string>
+    <string name="detail_language">Тіл</string>
+    <string name="detail_refs">Сілтемелер</string>
+    <string name="detail_added">Қосылды</string>
+    <string name="detail_pages">Беттер</string>
+    <string name="detail_domain">Сала</string>
+    <string name="detail_category">Категория</string>
+    <string name="detail_correct">Категорияны түзету</string>
+    <string name="detail_corrected">Пайдаланушы түзетті</string>
+    <string name="detail_title_hint">Тақырып</string>
+    <string name="detail_authors_hint">Авторлар үтір арқылы</string>
+    <string name="detail_abstract_hint">Аңдатпа</string>
+    <string name="detail_year_hint">Жыл</string>
+    <string name="detail_no_abstract">Бұл құжат үшін аңдатпа шығарылмады.</string>
+    <string name="detail_reanalyze">Серверде қайта талдау</string>
+    <string name="detail_needs_server">Мақала әлі серверде емес</string>
+    <string name="detail_pending_upload">Жүктеуді күтуде</string>
+    <string name="detail_server_id">Сервер №%1$d</string>
+
+    <string name="up_title">Құжатты жүктеу</string>
+    <string name="up_subtitle">PDF, DOCX немесе TXT · 100 МБ дейін</string>
+    <string name="up_pick">Файл таңдау</string>
+    <string name="up_replace">Басқа файл таңдау</string>
+    <string name="up_name">Тақырып</string>
+    <string name="up_authors">Авторлар</string>
+    <string name="up_abstract">Аңдатпа</string>
+    <string name="up_year">Жыл</string>
+    <string name="up_run">Талдау және сақтау</string>
+    <string name="up_running">Жүктелуде…</string>
+    <string name="up_pages">Беттер: %1$d</string>
+    <string name="up_size">%1$s КБ</string>
+    <string name="up_percent">%1$d%%</string>
+    <string name="up_saved">Мақала кітапханаға сақталды</string>
+    <string name="up_saved_server">Серверде талданып сақталды</string>
+    <string name="up_saved_offline">Жергілікті сақталды — желі қосылғанда жүктеледі</string>
+    <string name="up_local_journal">Жергілікті жүктеу</string>
+    <string name="up_prediction_hint">Офлайн баға — жүктеуден кейін сервер моделі нақтылайды.</string>
+    <string name="up_err_type">Қолдау көрсетілмейтін файл түрі</string>
+    <string name="up_err_size">Файл 100 МБ-тан үлкен</string>
+    <string name="up_err_read">Файлды оқу мүмкін болмады</string>
+    <string name="up_err_title">Алдымен тақырыпты енгізіңіз</string>
+    <string name="up_hint">Мәтіндік файлдар тікелей оқылады. PDF үшін бет саны анықталып, енгізілген аңдатпа жіктеледі.</string>
+
+    <string name="sr_hint">Тақырып, автор, кілт сөз, DOI…</string>
+    <string name="sr_empty_title">Ештеңе табылмады</string>
+    <string name="sr_empty_body">Қысқарақ сұраныс көріңіз.</string>
+    <string name="sr_start_title">Кітапханадан іздеу</string>
+    <string name="sr_start_body">Сәйкестіктер тақырып, аңдатпа, автор және кілт сөздерден ізделеді.</string>
+    <string name="sr_results">Нәтижелер: %1$d</string>
+    <string name="sr_semantic">Серверде семантикалық іздеу</string>
+    <string name="sr_semantic_results">Сервер сәйкестіктері</string>
+
+    <string name="st_title">Ғылыми атлас</string>
+    <string name="st_subtitle">Кітапхана бойынша үлестірім</string>
+    <string name="st_total">Мақалалар</string>
+    <string name="st_favorites">Таңдаулылар</string>
+    <string name="st_conf">Орт. сенімділік</string>
+    <string name="st_refs">Сілтемелер</string>
+    <string name="st_by_category">Категориялар бойынша</string>
+    <string name="st_by_year">Жылдар бойынша</string>
+    <string name="st_keywords">Жиі кілт сөздер</string>
+    <string name="st_labels">Жазулар</string>
+    <string name="st_replay">Қайталау</string>
+    <string name="st_empty">Атлас құру үшін мақала жүктеңіз</string>
+    <string name="st_server">Сервер санақтары</string>
+    <string name="st_refresh">Санақтарды жаңарту</string>
+    <string name="st_loading">Санақтар жүктелуде…</string>
+    <string name="st_server_unavailable">Сервер санақтары қолжетімсіз</string>
+    <string name="st_server_line">%1$d мақала · %2$d эмбеддинг · %3$d түзету · 30 күнде %4$d</string>
+
+    <string name="se_title">Баптаулар</string>
+    <string name="se_appearance">Көрініс</string>
+    <string name="se_theme">Тема</string>
+    <string name="se_theme_system">Жүйелік</string>
+    <string name="se_theme_light">Ашық</string>
+    <string name="se_theme_dark">Қараңғы</string>
+    <string name="se_language">Тіл</string>
+    <string name="se_server">Сервер мекенжайы</string>
+    <string name="se_server_hint">http://192.168.0.103:8000</string>
+    <string name="se_server_saved">Мекенжай сақталды</string>
+    <string name="se_server_invalid">Дұрыс http(s) URL енгізіңіз</string>
+    <string name="se_test">Тексеру</string>
+    <string name="se_testing">Мекенжай тексерілуде…</string>
+    <string name="se_defaults">Әдепкі мәндер</string>
+    <string name="se_default_sort">Әдепкі сұрыптау</string>
+    <string name="se_sync">Синхрондау</string>
+    <string name="se_auto_sync">Автоматты синхрондау</string>
+    <string name="se_sync_now">Қазір синхрондау</string>
+    <string name="se_syncing">Синхрондалуда…</string>
+    <string name="se_sync_result">Жүктелді %1$d · жіберілді %2$d · %3$s</string>
+    <string name="se_sync_error">Синхрондау қатесі: %1$s</string>
+    <string name="se_sync_offline">Офлайн — өзгерістер кезекте сақталды</string>
+    <string name="se_never_synced">Синхрондау болған жоқ</string>
+    <string name="se_last_sync">Соңғы: %1$s</string>
+    <string name="se_pending">Кезекте: %1$d</string>
+    <string name="se_data">Деректер</string>
+    <string name="se_export">Кітапхананы JSON-ға экспорттау</string>
+    <string name="se_export_done">Кітапхана экспортталды</string>
+    <string name="se_export_fail">Экспорт сәтсіз</string>
+    <string name="se_clear">Барлық жергілікті деректі өшіру</string>
+    <string name="se_clear_title">Кітапхана өшірілсін бе?</string>
+    <string name="se_clear_body">Барлық жергілікті мақалалар мен баптаулар қайтарылмайтындай жойылады.</string>
+    <string name="se_clear_done">Жергілікті деректер өшірілді</string>
+    <string name="se_about">Қосымша туралы</string>
+    <string name="se_version">Нұсқа %1$s</string>
+    <string name="se_about_body">SciMeta ғылыми құжаттардан библиографиялық метадеректерді шығарып, оларды он төрт сала бойынша жіктейді.</string>
+
+    <string name="toast_deleted">Жойылды</string>
+    <string name="toast_restored">Қалпына келтірілді</string>
+    <string name="toast_saved">Сақталды</string>
+    <string name="toast_saved_offline">Жергілікті сақталды — сервер кезегінде</string>
+    <string name="toast_fav_on">Таңдаулыларға қосылды</string>
+    <string name="toast_fav_off">Таңдаулылардан алынды</string>
+    <string name="toast_copied">Көшірілді</string>
+    <string name="toast_feedback_sent">Түзету оқыту кезегіне жіберілді</string>
+    <string name="toast_feedback_queued">Түзету сақталды — желі қосылғанда жіберіледі</string>
+    <string name="toast_reanalyzed">Серверде қайта талданды</string>
+    <string name="toast_sync_done">Синхрондау · жаңа %1$d · жіберілді %2$d</string>
+    <string name="toast_sync_offline">Байланыс жоқ — өзгерістер кезекте</string>
+
+    <string name="error_network">Сервермен байланыс жоқ</string>
+    <string name="error_timeout">Сервер уақытында жауап бермеді</string>
+    <string name="error_unknown">Күтпеген қате</string>
+
+    <string name="cd_favorite">Таңдаулы</string>
+    <string name="cd_drag">Жылжыту</string>
+    <string name="cd_logo">SciMeta</string>
+
+    <string name="cat_cs">Информатика</string>
+    <string name="cat_ai">Жасанды интеллект</string>
+    <string name="cat_ml">Машиналық оқыту</string>
+    <string name="cat_bio">Биология</string>
+    <string name="cat_med">Медицина</string>
+    <string name="cat_phys">Физика</string>
+    <string name="cat_chem">Химия</string>
+    <string name="cat_eng">Инженерия</string>
+    <string name="cat_math">Математика</string>
+    <string name="cat_soc">Әлеуметтік ғылымдар</string>
+    <string name="cat_env">Экология</string>
+    <string name="cat_econ">Экономика</string>
+    <string name="cat_psy">Психология</string>
+    <string name="cat_edu">Білім беру</string>
+    <string name="cat_unknown">Санатсыз</string>
+    <string name="detail_tab_overview">Шолу</string>
+    <string name="detail_tab_structure">Құрылым</string>
+    <string name="detail_tab_document">Құжат</string>
+    <string name="detail_sections">Бөлімдер</string>
+    <string name="detail_entities">Нысандар</string>
+    <string name="detail_journal">Басылым</string>
+    <string name="detail_views">Қаралым</string>
+    <string name="detail_server">Сервер</string>
+    <string name="detail_scores">Категория бағалары</string>
+    <string name="detail_field_confidence">Өріс сенімділігі</string>
+    <string name="detail_edit_block">Метадеректерді өңдеу</string>
+    <string name="detail_structure_empty">Бұл мақала үшін құрылым әлі шығарылмады.</string>
+    <string name="detail_no_document">Құжаттың жергілікті көшірмесі жоқ. Қарау үшін файл тіркеңіз.</string>
+    <string name="detail_attach_document">Құжат тіркеу</string>
+    <string name="detail_replace_document">Құжатты ауыстыру</string>
+    <string name="detail_document_attached">Құжат тіркелді</string>
+    <string name="detail_preview_unsupported">Бұл формат үшін кірістірілген қарау қолжетімсіз.</string>
+    <string name="detail_pdf_failed">PDF бетін көрсету мүмкін болмады</string>
+    <string name="detail_page_of">%1$d / %2$d бет</string>
+    <string name="detail_prev_page">Алдыңғы бет</string>
+    <string name="detail_next_page">Келесі бет</string>
+    <string name="detail_delete_title">Бұл мақала жойылсын ба?</string>
+    <string name="detail_delete_body">Жергілікті жазба мен тіркелген құжат жойылады.</string>
+    <string name="categories_title">Категориялар</string>
+    <string name="categories_empty">Әзірге категория жоқ — алдымен мақала жүктеңіз.</string>
+    <string name="categories_show_all">Барлық мақалаларды көрсету</string>
+    <string name="categories_summary_fmt">%1$d категория · %2$d мақала · %3$d автор</string>
+    <string name="category_subtitle_fmt">%1$d таңдаулы · орт. %2$s</string>
+
+    <string name="edit_title">Метадеректерді өңдеу</string>
+    <string name="edit_saved">Метадеректер жаңартылды</string>
+    <string name="edit_hint_fmt">%1$s · қосылған %2$s</string>
+
+    <string name="action_open_doi">DOI-ды браузерде ашу</string>
+    <string name="action_open_scholar">Google Scholar-дан іздеу</string>
+    <string name="action_export_bibtex">BibTeX файлын экспорттау</string>
+    <string name="action_email_citation">Цитатаны поштамен жіберу</string>
+
+    <string name="validation_title_required">Тақырыпты енгізіңіз</string>
+    <string name="validation_title_short">Тақырып тым қысқа</string>
+    <string name="validation_title_long">Тақырып тым ұзын</string>
+    <string name="validation_year_invalid">Дұрыс жыл енгізіңіз (1900 – ағымдағы)</string>
+    <string name="validation_abstract_long">Аңдатпа тым ұзын</string>
+
+    <string name="external_no_browser">Құрылғыда браузер жоқ</string>
+    <string name="external_no_email">Құрылғыда пошта қосымшасы жоқ</string>
+    <string name="external_no_share">Бөлісу қосымшасы жоқ</string>
+
+    <string name="detail_pane_placeholder_title">Мақала таңдаңыз</string>
+    <string name="detail_pane_placeholder_body">Метадеректерді, құрылымды және құжатты осы жерден көру үшін сол жақтан жазба таңдаңыз.</string>
+    <string name="detail_notes">Жазбалар</string>
+    <string name="detail_references">Әдебиеттер</string>
+    <string name="detail_open_full">Толық экранда ашу</string>
+    <string name="detail_close">Панельді жабу</string>
+    <string name="detail_back">Артқа</string>
+    <string name="detail_notes_hint">Бұл мақала туралы жазбаларыңыз</string>
+    <string name="detail_notes_saved">Жазбалар сақталды</string>
+    <string name="detail_notes_counter_fmt">%1$d / %2$d таңба</string>
+    <string name="detail_notes_too_long">Жазбалар тым ұзын</string>
+    <string name="detail_references_search">Әдебиеттерден сүзу…</string>
+    <string name="detail_references_empty">Әдебиеттерде сәйкестік жоқ</string>
+    <string name="detail_references_count_fmt">%2$d ішінен %1$d</string>
+
+    <string name="lib_search_hint">Іздеу: тақырып, автор, сөз…</string>
+    <string name="lib_semantic">Серверде семантикалық іздеу</string>
+    <string name="lib_semantic_results">Сервер сәйкестіктері</string>
+    <string name="lib_view_list">Тізімге ауысу</string>
+    <string name="lib_view_grid">Торға ауысу</string>
+    <string name="lib_empty_query_title">Ештеңе табылмады</string>
+    <string name="lib_empty_query_body">Сұранысты өзгертіңіз немесе сүзгіні тазалаңыз.</string>
+    <string name="lib_empty_lib_title">Кітапхана бос</string>
+    <string name="lib_empty_lib_body">Құжат жүктеңіз немесе сервермен синхрондаңыз.</string>
+    <string name="se_language_system">Жүйе</string>
+
+    <string name="lib_favorites_on">Тек таңдаулыларды көрсету</string>
+    <string name="lib_favorites_off">Барлық мақалаларды көрсету</string>
+    <string name="toast_favorites_filter_on">Тек таңдаулылар көрсетілуде</string>
+    <string name="toast_favorites_filter_off">Барлық мақалалар көрсетілуде</string>
+    <string name="lib_empty_favorites_title">Таңдаулылар әзірге жоқ</string>
+    <string name="lib_empty_favorites_body">Мақаладағы жұлдызшаны басыңыз, сонда ол осында пайда болады.</string>
+
+    <string name="onb_skip">Өткізіп жіберу</string>
+    <string name="onb_next">Келесі</string>
+    <string name="onb_back">Артқа</string>
+    <string name="onb_start">Бастау</string>
+    <string name="onb_1_title">Мақаланы жүктеңіз</string>
+    <string name="onb_1_body">PDF, DOCX немесе TXT. SciMeta құжатты оқып, тақырып, авторлар, аңдатпа, сілтемелер мен DOI-ды өзі шығарады.</string>
+    <string name="onb_2_title">Сала автоматты анықталады</string>
+    <string name="onb_2_body">Қосымша оқытылған трансформер мақаланы он төрт саланың біріне жатқызып, сенімділігін көрсетеді.</string>
+    <string name="onb_3_title">Үш тіл — бір кітапхана</string>
+    <string name="onb_3_body">Ағылшын, орыс және қазақ. Мағына бойынша іздеу тілдер арасында жұмыс істейді, тек дәл сөздермен емес.</string>
+    <string name="onb_4_title">Барлығы өзіңізде қалады</string>
+    <string name="onb_4_body">Маңыздысын жұлдызшамен белгілеңіз, жазба қосыңыз, BibTeX экспорттаңыз. Барлығы офлайн қолжетімді.</string>
+
+    <string name="se_endpoint">Сервер</string>
+    <string name="se_endpoint_auto">Желіде автоматты анықталады. Қолмен баптау қажет емес.</string>
+    <string name="se_check">Тексеру</string>
+    <string name="se_rescan">Қайта сканерлеу</string>
+    <string name="se_checking">Байланыс тексерілуде…</string>
+    <string name="se_rescanning">Желі сканерленуде…</string>
+    <string name="se_endpoint_resolved">Сервер табылды: %1$s</string>
+    <string name="se_server_ok">Онлайн · v%1$s · модельдер: %2$d</string>
+    <string name="se_server_fail">Қолжетімсіз: %1$s</string>
+    <string name="se_server_not_found">Бұл желіде сервер табылмады</string>
+
+    <string name="se_backend">Сервер</string>
+    <string name="se_status_connected">Қосылған</string>
+    <string name="se_status_offline">Байланыс жоқ</string>
+    <string name="se_status_checking">Тексерілуде…</string>
+    <string name="se_check_connection">Байланысты тексеру</string>
+
+    <string name="auth_title">Қош келдіңіз</string>
+    <string name="auth_subtitle">Мақалаларыңыз жеке болуы үшін кіріңіз.</string>
+    <string name="auth_tab_login">Кіру</string>
+    <string name="auth_tab_register">Тіркелу</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Құпиясөз</string>
+    <string name="auth_name">Аты (міндетті емес)</string>
+    <string name="auth_login_action">Кіру</string>
+    <string name="auth_register_action">Аккаунт құру</string>
+    <string name="auth_working">Күте тұрыңыз…</string>
+    <string name="auth_error_email">Дұрыс email енгізіңіз</string>
+    <string name="auth_error_password">Құпиясөз кемінде 8 таңба</string>
+    <string name="auth_account">Аккаунт</string>
+    <string name="auth_logout">Шығу</string>
+    <string name="auth_logout_confirm_title">Аккаунттан шығу?</string>
+    <string name="auth_logout_confirm_body">Бұл аккаунттың жергілікті мақалалары құрылғыдан жойылады. Серверде қалады.</string>
+    <string name="auth_change_password">Құпиясөзді өзгерту</string>
+    <string name="auth_old_password">Ағымдағы құпиясөз</string>
+    <string name="auth_new_password">Жаңа құпиясөз</string>
+    <string name="auth_password_changed">Құпиясөз өзгертілді. Қайта кіріңіз.</string>
+
+    <string name="auth_confirm_password">Құпиясөзді қайталаңыз</string>
+    <string name="auth_error_confirm_required">Құпиясөзді қайталаңыз</string>
+    <string name="auth_error_confirm_mismatch">Құпиясөздер сәйкес емес</string>
+    <string name="auth_show_intro">Қалай жұмыс істейді</string>
+    <string name="se_show_intro">Таныстыруды қайта көрсету</string>
+
+    <string name="splash_tagline">Ғылыми метадеректер автоматты түрде</string>
+
+    <string name="offline_mode_banner">Офлайн — сақталған мақалалар көрсетілді</string>
+    <string name="session_restore_pending">Сессия қалпына келтірілуде…</string>
+
+    <string name="profile_change">Профильді өзгерту</string>
+    <string name="profile_name_hint">Көрсетілетін ат</string>
+    <string name="profile_email_hint">Email</string>
+    <string name="profile_current_password">Ағымдағы құпиясөз (email үшін қажет)</string>
+    <string name="profile_password_required">Email өзгерту үшін ағымдағы құпиясөзді енгізіңіз</string>
+    <string name="profile_updated">Профиль жаңартылды</string>
+    <string name="profile_no_change">Ештеңе өзгермеді</string>
+
+    <string name="detail_downloading">Жүктелуде…</string>
+
+    <string name="lib_categories_n">%d санат</string>
+    <string name="lib_category_already">Таңдалған</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp"
+    android:height="160dp"
+    android:viewportWidth="160"
+    android:viewportHeight="160">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#222D7FF9"
+        android:pathData="M80,8a72,72 0,1 0,0 144a72,72 0,1 0,0 -144z"/>
+
+    <!-- Outer ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#6C4CF1"
+        android:strokeWidth="2.5"
+        android:pathData="M80,20a60,60 0,1 0,0 120a60,60 0,1 0,0 -120z"/>
+
+    <!-- Globe structure -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B9BFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M24,80h112M80,20c-22,18 -22,102 0,120M80,20c22,18 22,102 0,120"/>
+
+    <!-- Network connections -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#EC4899"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M52,55L108,72L76,110"/>
+
+    <!-- Network nodes -->
+    <path
+        android:fillColor="#A3E635"
+        android:pathData="M52,47a8,8 0,1 0,0 16a8,8 0,1 0,0 -16zM108,64a8,8 0,1 0,0 16a8,8 0,1 0,0 -16zM76,102a8,8 0,1 0,0 16a8,8 0,1 0,0 -16z"/>
+
+</vector>

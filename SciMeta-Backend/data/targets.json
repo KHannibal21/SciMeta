@@ -1,0 +1,22 @@
+{
+  "adap-org": 0,
+  "alg-geom": 0,
+  "ao-sci": 0,
+  "atom-ph": 0,
+  "bayes-an": 0,
+  "chao-dyn": 0,
+  "chem-ph": 0,
+  "cmp-lg": 0,
+  "comp-gas": 0,
+  "funct-an": 0,
+  "mtrl-th": 0,
+  "patt-sol": 0,
+  "plasm-ph": 0,
+  "solv-int": 0,
+  "supr-con": 0,
+
+  "math.IT": 0,
+  "math.NA": 0,
+  "stat.TH": 0,
+  "cs.SY": 0
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="sharedpref" path="." />
+        <exclude domain="sharedpref" path="scimeta.device.xml" />
+        <exclude domain="sharedpref" path="scimeta.device" />
+        <exclude domain="sharedpref" path="scimeta.auth.xml" />
+        <exclude domain="sharedpref" path="scimeta.auth" />
+        <exclude domain="file" path="documents/" />
+        <exclude domain="file" path="uploads/" />
+        <exclude domain="cache" path="." />
+        <exclude domain="external" path="." />
+    </cloud-backup>
+
+    <device-transfer>
+        <include domain="sharedpref" path="." />
+        <exclude domain="sharedpref" path="scimeta.device.xml" />
+        <exclude domain="sharedpref" path="scimeta.device" />
+        <exclude domain="sharedpref" path="scimeta.auth.xml" />
+        <exclude domain="sharedpref" path="scimeta.auth" />
+        <exclude domain="file" path="documents/" />
+        <exclude domain="file" path="uploads/" />
+    </device-transfer>
+</data-extraction-rules>

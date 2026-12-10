@@ -1,0 +1,27 @@
+2026-12-06 12:47:30 - merge_multilingual - INFO - ✅ Канондық label тәртібі app/nlp/config.py-дан алынды
+2026-12-06 12:47:30 - merge_multilingual - INFO - 📂 Жүктеу: C:\Projects\SciMeta\backend\data\arxiv_dataset.csv (en)
+2026-12-06 12:47:30 - merge_multilingual - INFO -    en: 12060 жарамды жол
+2026-12-06 12:47:30 - merge_multilingual - INFO - 📂 Жүктеу: C:\Projects\SciMeta\backend\data\translated\arxiv_dataset_ru.csv (ru)
+2026-12-06 12:47:30 - merge_multilingual - WARNING - ⚠️ ru: 39 жол аударма статусы бойынша алынып тасталды
+2026-12-06 12:47:30 - merge_multilingual - ERROR - ❌ Қате: "['source_id'] not in index"
+Traceback (most recent call last):
+  File "C:\Projects\SciMeta\backend\scripts\merge_multilingual.py", line 844, in main
+    result = merge_datasets(
+             ^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\backend\scripts\merge_multilingual.py", line 714, in merge_datasets
+    loaded = load_language_frame(resolve(explicit), lang, en_df, min_length, stats)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\backend\scripts\merge_multilingual.py", line 348, in load_language_frame
+    df = _backfill_from_reference(df, reference, lang, key_col)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\backend\scripts\merge_multilingual.py", line 275, in _backfill_from_reference
+    lookup = ref.set_index(key_col)[fill_cols].to_dict(orient="index")
+             ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\pandas\core\frame.py", line 4336, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6557, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\pandas\core\indexes\base.py", line 6609, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['source_id'] not in index"

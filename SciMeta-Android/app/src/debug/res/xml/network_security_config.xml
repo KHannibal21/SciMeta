@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Debug: кез келген жергілікті адреске HTTP рұқсат.
+  EndpointResolver DHCP-тен өзгеретін IP-ді автоматты табады,
+  сондықтан нақты IP whitelist мүмкін емес (Android CIDR/wildcard
+  қолдамайды).
+
+  Бұл файл ТЕК debug вариантқа түседі — release-ке әсер етпейді.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

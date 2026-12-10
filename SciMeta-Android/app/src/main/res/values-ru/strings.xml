@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SciMeta</string>
+
+    <string name="nav_publications">Библиотека</string>
+    <string name="nav_search">Поиск</string>
+    <string name="nav_upload">Загрузка</string>
+    <string name="nav_stats">Атлас</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="lib_title">Научная библиотека</string>
+    <string name="lib_subtitle">Автоматические метаданные научных статей</string>
+    <string name="lib_empty_title">Ничего не найдено</string>
+    <string name="lib_empty_body">Измените фильтры или загрузите новый документ.</string>
+    <string name="lib_selected">Выбрано: %1$d</string>
+    <string name="lib_drag_hint">Ручной порядок — перетаскивайте строки</string>
+
+    <string name="action_search">Поиск</string>
+    <string name="action_sort">Сортировка</string>
+    <string name="action_filter">Фильтр</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_undo">Отменить</string>
+    <string name="action_share">Поделиться</string>
+    <string name="action_edit">Изменить</string>
+    <string name="action_apply">Применить</string>
+    <string name="action_reset">Сбросить</string>
+    <string name="action_close">Закрыть</string>
+    <string name="action_clear">Очистить</string>
+
+    <string name="sort_manual">Ручной порядок</string>
+    <string name="sort_date">Дата добавления</string>
+    <string name="sort_title">Заголовок</string>
+    <string name="sort_year">Год</string>
+    <string name="sort_category">Категория</string>
+    <string name="sort_confidence">Уверенность</string>
+    <string name="sort_desc">По убыванию</string>
+
+    <string name="filter_title">Уточнить выборку</string>
+    <string name="filter_categories">Категории</string>
+    <string name="filter_year_from">Год от</string>
+    <string name="filter_year_to">Год до</string>
+    <string name="filter_favorites">Только избранное</string>
+    <string name="filter_type">Тип файла</string>
+    <string name="filter_any">Любой</string>
+    <string name="filter_active">Активных фильтров: %1$d</string>
+
+    <string name="detail_abstract">Аннотация</string>
+    <string name="detail_keywords">Ключевые слова</string>
+    <string name="detail_authors">Авторы</string>
+    <string name="detail_meta">Метаданные</string>
+    <string name="detail_confidence">Уверенность модели</string>
+    <string name="detail_doi">DOI</string>
+    <string name="detail_year">Год</string>
+    <string name="detail_language">Язык</string>
+    <string name="detail_refs">Ссылки</string>
+    <string name="detail_added">Добавлено</string>
+    <string name="detail_pages">Страниц</string>
+    <string name="detail_domain">Область</string>
+    <string name="detail_category">Категория</string>
+    <string name="detail_correct">Исправить категорию</string>
+    <string name="detail_corrected">Исправлено пользователем</string>
+    <string name="detail_title_hint">Заголовок</string>
+    <string name="detail_authors_hint">Авторы через запятую</string>
+    <string name="detail_abstract_hint">Аннотация</string>
+    <string name="detail_year_hint">Год</string>
+    <string name="detail_no_abstract">Аннотация для документа не извлечена.</string>
+    <string name="detail_reanalyze">Пересчитать на сервере</string>
+    <string name="detail_needs_server">Статья ещё не на сервере</string>
+    <string name="detail_pending_upload">Ожидает загрузки</string>
+    <string name="detail_server_id">Сервер №%1$d</string>
+
+    <string name="up_title">Загрузка документа</string>
+    <string name="up_subtitle">PDF, DOCX или TXT · до 100 МБ</string>
+    <string name="up_pick">Выбрать файл</string>
+    <string name="up_replace">Выбрать другой файл</string>
+    <string name="up_name">Заголовок</string>
+    <string name="up_authors">Авторы</string>
+    <string name="up_abstract">Аннотация</string>
+    <string name="up_year">Год</string>
+    <string name="up_run">Проанализировать и сохранить</string>
+    <string name="up_running">Загрузка…</string>
+    <string name="up_pages">Страниц: %1$d</string>
+    <string name="up_size">%1$s КБ</string>
+    <string name="up_percent">%1$d%%</string>
+    <string name="up_saved">Статья сохранена в библиотеку</string>
+    <string name="up_saved_server">Проанализировано на сервере и сохранено</string>
+    <string name="up_saved_offline">Сохранено локально — загрузится при сети</string>
+    <string name="up_local_journal">Локальная загрузка</string>
+    <string name="up_prediction_hint">Офлайн-оценка — серверная модель уточнит после загрузки.</string>
+    <string name="up_err_type">Неподдерживаемый тип файла</string>
+    <string name="up_err_size">Файл больше 100 МБ</string>
+    <string name="up_err_read">Не удалось прочитать файл</string>
+    <string name="up_err_title">Сначала укажите заголовок</string>
+    <string name="up_hint">Текстовые файлы читаются напрямую. Для PDF определяется число страниц, а введённая аннотация классифицируется.</string>
+
+    <string name="sr_hint">Заголовок, автор, ключевое слово, DOI…</string>
+    <string name="sr_empty_title">Ничего не найдено</string>
+    <string name="sr_empty_body">Попробуйте более короткий запрос.</string>
+    <string name="sr_start_title">Поиск по библиотеке</string>
+    <string name="sr_start_body">Совпадения ищутся в заголовках, аннотациях, авторах и ключевых словах.</string>
+    <string name="sr_results">Результатов: %1$d</string>
+    <string name="sr_semantic">Семантический поиск на сервере</string>
+    <string name="sr_semantic_results">Совпадения сервера</string>
+
+    <string name="st_title">Научный атлас</string>
+    <string name="st_subtitle">Распределение по библиотеке</string>
+    <string name="st_total">Статей</string>
+    <string name="st_favorites">Избранное</string>
+    <string name="st_conf">Ср. уверенность</string>
+    <string name="st_refs">Ссылок</string>
+    <string name="st_by_category">По категориям</string>
+    <string name="st_by_year">По годам</string>
+    <string name="st_keywords">Частые ключевые слова</string>
+    <string name="st_labels">Подписи</string>
+    <string name="st_replay">Повторить</string>
+    <string name="st_empty">Загрузите статью, чтобы построить атлас</string>
+    <string name="st_server">Счётчики сервера</string>
+    <string name="st_refresh">Обновить счётчики</string>
+    <string name="st_loading">Загружаем счётчики…</string>
+    <string name="st_server_unavailable">Счётчики сервера недоступны</string>
+    <string name="st_server_line">%1$d статей · %2$d эмбеддингов · %3$d исправлений · %4$d за 30 дней</string>
+
+    <string name="se_title">Настройки</string>
+    <string name="se_appearance">Оформление</string>
+    <string name="se_theme">Тема</string>
+    <string name="se_theme_system">Системная</string>
+    <string name="se_theme_light">Светлая</string>
+    <string name="se_theme_dark">Тёмная</string>
+    <string name="se_language">Язык</string>
+    <string name="se_server">Адрес сервера</string>
+    <string name="se_server_hint">http://192.168.0.103:8000</string>
+    <string name="se_server_saved">Адрес сохранён</string>
+    <string name="se_server_invalid">Введите корректный http(s) URL</string>
+    <string name="se_test">Проверить</string>
+    <string name="se_testing">Проверяем адрес…</string>
+    <string name="se_defaults">Значения по умолчанию</string>
+    <string name="se_default_sort">Сортировка по умолчанию</string>
+    <string name="se_sync">Синхронизация</string>
+    <string name="se_auto_sync">Синхронизировать автоматически</string>
+    <string name="se_sync_now">Синхронизировать</string>
+    <string name="se_syncing">Синхронизация…</string>
+    <string name="se_sync_result">Загружено %1$d · отправлено %2$d · %3$s</string>
+    <string name="se_sync_error">Сбой синхронизации: %1$s</string>
+    <string name="se_sync_offline">Офлайн — изменения сохранены в очереди</string>
+    <string name="se_never_synced">Синхронизации не было</string>
+    <string name="se_last_sync">Последняя: %1$s</string>
+    <string name="se_pending">В очереди: %1$d</string>
+    <string name="se_data">Данные</string>
+    <string name="se_export">Экспорт библиотеки в JSON</string>
+    <string name="se_export_done">Библиотека экспортирована</string>
+    <string name="se_export_fail">Экспорт не удался</string>
+    <string name="se_clear">Стереть все локальные данные</string>
+    <string name="se_clear_title">Стереть библиотеку?</string>
+    <string name="se_clear_body">Все локальные статьи и настройки будут удалены без возможности восстановления.</string>
+    <string name="se_clear_done">Локальные данные удалены</string>
+    <string name="se_about">О приложении</string>
+    <string name="se_version">Версия %1$s</string>
+    <string name="se_about_body">SciMeta извлекает библиографические метаданные из научных документов и классифицирует их по четырнадцати областям.</string>
+
+    <string name="toast_deleted">Удалено</string>
+    <string name="toast_restored">Восстановлено</string>
+    <string name="toast_saved">Сохранено</string>
+    <string name="toast_saved_offline">Сохранено локально — в очереди на сервер</string>
+    <string name="toast_fav_on">Добавлено в избранное</string>
+    <string name="toast_fav_off">Убрано из избранного</string>
+    <string name="toast_copied">Скопировано</string>
+    <string name="toast_feedback_sent">Исправление отправлено в очередь обучения</string>
+    <string name="toast_feedback_queued">Исправление сохранено — отправится при сети</string>
+    <string name="toast_reanalyzed">Пересчитано на сервере</string>
+    <string name="toast_sync_done">Синхронизация · новых %1$d · отправлено %2$d</string>
+    <string name="toast_sync_offline">Нет связи — изменения в очереди</string>
+
+    <string name="error_network">Нет соединения с сервером</string>
+    <string name="error_timeout">Сервер не ответил вовремя</string>
+    <string name="error_unknown">Непредвиденная ошибка</string>
+
+    <string name="cd_favorite">Избранное</string>
+    <string name="cd_drag">Переместить</string>
+    <string name="cd_logo">SciMeta</string>
+
+    <string name="cat_cs">Информатика</string>
+    <string name="cat_ai">Искусственный интеллект</string>
+    <string name="cat_ml">Машинное обучение</string>
+    <string name="cat_bio">Биология</string>
+    <string name="cat_med">Медицина</string>
+    <string name="cat_phys">Физика</string>
+    <string name="cat_chem">Химия</string>
+    <string name="cat_eng">Инженерия</string>
+    <string name="cat_math">Математика</string>
+    <string name="cat_soc">Социальные науки</string>
+    <string name="cat_env">Экология</string>
+    <string name="cat_econ">Экономика</string>
+    <string name="cat_psy">Психология</string>
+    <string name="cat_edu">Образование</string>
+    <string name="cat_unknown">Без категории</string>
+    <string name="detail_tab_overview">Обзор</string>
+    <string name="detail_tab_structure">Структура</string>
+    <string name="detail_tab_document">Документ</string>
+    <string name="detail_sections">Разделы</string>
+    <string name="detail_entities">Сущности</string>
+    <string name="detail_journal">Издание</string>
+    <string name="detail_views">Просмотров</string>
+    <string name="detail_server">Сервер</string>
+    <string name="detail_scores">Оценки по категориям</string>
+    <string name="detail_field_confidence">Уверенность по полям</string>
+    <string name="detail_edit_block">Редактирование метаданных</string>
+    <string name="detail_structure_empty">Структура для этой статьи пока не извлечена.</string>
+    <string name="detail_no_document">Локальной копии документа нет. Прикрепите файл для просмотра.</string>
+    <string name="detail_attach_document">Прикрепить документ</string>
+    <string name="detail_replace_document">Заменить документ</string>
+    <string name="detail_document_attached">Документ прикреплён</string>
+    <string name="detail_preview_unsupported">Встроенный просмотр для этого формата недоступен.</string>
+    <string name="detail_pdf_failed">Не удалось отобразить страницу PDF</string>
+    <string name="detail_page_of">Страница %1$d из %2$d</string>
+    <string name="detail_prev_page">Предыдущая страница</string>
+    <string name="detail_next_page">Следующая страница</string>
+    <string name="detail_delete_title">Удалить эту статью?</string>
+    <string name="detail_delete_body">Локальная запись и прикреплённый документ будут удалены.</string>
+    <string name="categories_title">Категории</string>
+    <string name="categories_empty">Категорий пока нет — сначала загрузите статью.</string>
+    <string name="categories_show_all">Показать все статьи</string>
+    <string name="categories_summary_fmt">%1$d категорий · %2$d статей · %3$d авторов</string>
+    <string name="category_subtitle_fmt">%1$d в избранном · ср. %2$s</string>
+
+    <string name="edit_title">Редактирование метаданных</string>
+    <string name="edit_saved">Метаданные обновлены</string>
+    <string name="edit_hint_fmt">%1$s · добавлено %2$s</string>
+
+    <string name="action_open_doi">Открыть DOI в браузере</string>
+    <string name="action_open_scholar">Искать в Google Scholar</string>
+    <string name="action_export_bibtex">Экспорт файла BibTeX</string>
+    <string name="action_email_citation">Отправить цитату по почте</string>
+
+    <string name="validation_title_required">Укажите заголовок</string>
+    <string name="validation_title_short">Заголовок слишком короткий</string>
+    <string name="validation_title_long">Заголовок слишком длинный</string>
+    <string name="validation_year_invalid">Введите корректный год (1900 – текущий)</string>
+    <string name="validation_abstract_long">Аннотация слишком длинная</string>
+
+    <string name="external_no_browser">На устройстве нет браузера</string>
+    <string name="external_no_email">На устройстве нет почтового приложения</string>
+    <string name="external_no_share">Нет приложения для отправки</string>
+
+    <string name="detail_pane_placeholder_title">Выберите статью</string>
+    <string name="detail_pane_placeholder_body">Выберите запись слева, чтобы увидеть здесь метаданные, структуру и документ.</string>
+    <string name="detail_notes">Заметки</string>
+    <string name="detail_references">Литература</string>
+    <string name="detail_open_full">Открыть на весь экран</string>
+    <string name="detail_close">Закрыть панель</string>
+    <string name="detail_back">Назад</string>
+    <string name="detail_notes_hint">Ваши заметки об этой статье</string>
+    <string name="detail_notes_saved">Заметки сохранены</string>
+    <string name="detail_notes_counter_fmt">%1$d / %2$d символов</string>
+    <string name="detail_notes_too_long">Заметки слишком длинные</string>
+    <string name="detail_references_search">Фильтр по литературе…</string>
+    <string name="detail_references_empty">Совпадений в литературе нет</string>
+    <string name="detail_references_count_fmt">%1$d из %2$d записей</string>
+
+    <string name="lib_search_hint">Поиск: заголовок, автор, слово…</string>
+    <string name="lib_semantic">Семантический поиск на сервере</string>
+    <string name="lib_semantic_results">Совпадения сервера</string>
+    <string name="lib_view_list">Переключить на список</string>
+    <string name="lib_view_grid">Переключить на сетку</string>
+    <string name="lib_empty_query_title">Ничего не найдено</string>
+    <string name="lib_empty_query_body">Измените запрос или сбросьте фильтры.</string>
+    <string name="lib_empty_lib_title">Библиотека пуста</string>
+    <string name="lib_empty_lib_body">Загрузите документ или синхронизируйтесь с сервером.</string>
+    <string name="se_language_system">Система</string>
+
+    <string name="lib_favorites_on">Показать только избранные</string>
+    <string name="lib_favorites_off">Показать все статьи</string>
+    <string name="toast_favorites_filter_on">Показаны только избранные</string>
+    <string name="toast_favorites_filter_off">Показаны все статьи</string>
+    <string name="lib_empty_favorites_title">Избранного пока нет</string>
+    <string name="lib_empty_favorites_body">Нажмите звёздочку на статье, чтобы она появилась здесь.</string>
+
+    <string name="onb_skip">Пропустить</string>
+    <string name="onb_next">Далее</string>
+    <string name="onb_back">Назад</string>
+    <string name="onb_start">Начать</string>
+    <string name="onb_1_title">Загрузите статью</string>
+    <string name="onb_1_body">PDF, DOCX или TXT. SciMeta прочитает документ и сам достанет заголовок, авторов, аннотацию, ссылки и DOI.</string>
+    <string name="onb_2_title">Область определяется автоматически</string>
+    <string name="onb_2_body">Дообученный трансформер относит статью к одной из четырнадцати областей и показывает свою уверенность.</string>
+    <string name="onb_3_title">Три языка — одна библиотека</string>
+    <string name="onb_3_body">Английский, русский и казахский. Поиск по смыслу работает между языками, а не только по точным словам.</string>
+    <string name="onb_4_title">Всё остаётся у вас</string>
+    <string name="onb_4_body">Отмечайте важное звёздочкой, добавляйте заметки, экспортируйте BibTeX. Всё доступно офлайн.</string>
+
+    <string name="se_endpoint">Сервер</string>
+    <string name="se_endpoint_auto">Определяется автоматически в вашей сети. Ручная настройка не нужна.</string>
+    <string name="se_check">Проверить</string>
+    <string name="se_rescan">Пересканировать</string>
+    <string name="se_checking">Проверяем соединение…</string>
+    <string name="se_rescanning">Сканируем сеть…</string>
+    <string name="se_endpoint_resolved">Сервер найден: %1$s</string>
+    <string name="se_server_ok">Онлайн · v%1$s · моделей: %2$d</string>
+    <string name="se_server_fail">Недоступен: %1$s</string>
+    <string name="se_server_not_found">Сервер не найден в этой сети</string>
+
+    <string name="se_backend">Сервер</string>
+    <string name="se_status_connected">Подключено</string>
+    <string name="se_status_offline">Нет подключения</string>
+    <string name="se_status_checking">Проверка…</string>
+    <string name="se_check_connection">Проверить подключение</string>
+
+    <string name="auth_title">Добро пожаловать</string>
+    <string name="auth_subtitle">Войдите, чтобы статьи были приватными и синхронизировались.</string>
+    <string name="auth_tab_login">Вход</string>
+    <string name="auth_tab_register">Регистрация</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Пароль</string>
+    <string name="auth_name">Имя (необязательно)</string>
+    <string name="auth_login_action">Войти</string>
+    <string name="auth_register_action">Создать аккаунт</string>
+    <string name="auth_working">Подождите…</string>
+    <string name="auth_error_email">Введите корректный email</string>
+    <string name="auth_error_password">Пароль минимум 8 символов</string>
+    <string name="auth_account">Аккаунт</string>
+    <string name="auth_logout">Выйти</string>
+    <string name="auth_logout_confirm_title">Выйти из аккаунта?</string>
+    <string name="auth_logout_confirm_body">Локальные статьи этого аккаунта будут удалены с устройства. На сервере они останутся.</string>
+    <string name="auth_change_password">Изменить пароль</string>
+    <string name="auth_old_password">Текущий пароль</string>
+    <string name="auth_new_password">Новый пароль</string>
+    <string name="auth_password_changed">Пароль изменён. Войдите заново.</string>
+
+    <string name="auth_confirm_password">Повторите пароль</string>
+    <string name="auth_error_confirm_required">Повторите пароль</string>
+    <string name="auth_error_confirm_mismatch">Пароли не совпадают</string>
+    <string name="auth_show_intro">Как это работает</string>
+    <string name="se_show_intro">Показать введение снова</string>
+
+    <string name="splash_tagline">Научные метаданные автоматически</string>
+
+    <string name="offline_mode_banner">Офлайн — показаны сохранённые статьи</string>
+    <string name="session_restore_pending">Восстанавливаем сессию…</string>
+
+    <string name="profile_change">Изменить профиль</string>
+    <string name="profile_name_hint">Отображаемое имя</string>
+    <string name="profile_email_hint">Email</string>
+    <string name="profile_current_password">Текущий пароль (нужен для смены email)</string>
+    <string name="profile_password_required">Введите текущий пароль для смены email</string>
+    <string name="profile_updated">Профиль обновлён</string>
+    <string name="profile_no_change">Ничего не изменилось</string>
+
+    <string name="detail_downloading">Загрузка…</string>
+
+    <string name="lib_categories_n">%d категории</string>
+    <string name="lib_category_already">Уже выбрана</string>
+</resources>

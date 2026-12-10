@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="flt_title">Фильтры</string>
+    <string name="flt_shown">Показано %1$d из %2$d</string>
+    <string name="flt_selected">%d выбрано</string>
+    <string name="flt_all">Все</string>
+    <string name="flt_categories">Категории</string>
+    <string name="flt_search_hint">Найти категорию</string>
+    <string name="flt_select_all">Выбрать все</string>
+    <string name="flt_clear">Очистить</string>
+    <string name="flt_favorites">Только избранное</string>
+    <string name="flt_favorites_sub">Отмеченные статьи</string>
+    <string name="flt_with_file">С документом</string>
+    <string name="flt_with_file_sub">Файл доступен офлайн</string>
+    <string name="flt_reset_all">Сбросить всё</string>
+    <string name="flt_done">Готово · %d</string>
+    <string name="flt_no_match">Ничего не найдено</string>
+    <string name="flt_open">Фильтры</string>
+</resources>

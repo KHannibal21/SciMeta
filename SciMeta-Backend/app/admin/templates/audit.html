@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Журнал{% endblock %}
+{% block content %}
+<h1>Журнал действий <small>{{ total }}</small></h1>
+<div class="card">
+<table class="rows">
+  <thead><tr><th>Дата</th><th>Админ</th><th>Действие</th><th>Объект</th><th>IP</th><th>Детали</th></tr></thead>
+  {% for a in rows %}
+  <tr>
+    <td class="sm dim">{{ a.created_at.strftime('%d.%m %H:%M:%S') }}</td>
+    <td class="sm">{{ a.actor_email or '—' }}</td>
+    <td class="mono sm">{{ a.action }}</td>
+    <td class="sm">{{ a.target_type or '' }} {{ a.target_id or '' }}</td>
+    <td class="mono sm dim">{{ a.ip or '—' }}</td>
+    <td class="mono xs dim">{{ (a.details or '')[:90] }}</td>
+  </tr>
+  {% else %}<tr><td colspan="6" class="dim">Пусто</td></tr>{% endfor %}
+</table>
+</div>
+{% if pages > 1 %}
+<div class="pager">
+  {% if page > 1 %}<a href="?page={{ page-1 }}">← назад</a>{% endif %}
+  <span>{{ page }} / {{ pages }}</span>
+  {% if page < pages %}<a href="?page={{ page+1 }}">вперёд →</a>{% endif %}
+</div>
+{% endif %}
+{% endblock %}

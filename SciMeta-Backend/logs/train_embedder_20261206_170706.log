@@ -1,0 +1,8 @@
+2026-12-06 17:07:18 - train_embedder - INFO - 🎮 NVIDIA GeForce RTX 3050 6GB Laptop GPU (6.0 GB)
+2026-12-06 17:07:18 - train_embedder - INFO - 📂 train_final_wide.csv: 12060 жол, 24 баған
+2026-12-06 17:07:18 - train_embedder - INFO -    Бағандар: {'en': 'text', 'ru': 'text_ru', 'kk': 'text_kk'}
+2026-12-06 17:07:19 - train_embedder - INFO - ✅ Толық параллель: 7140 мақала
+2026-12-06 17:07:19 - train_embedder - INFO - 🚂 Train: 6426 мақала | 🧪 Val: 714
+2026-12-06 17:07:19 - train_embedder - INFO - 🔗 Жұптар: 38556 (6 бағыт × мақала)
+2026-12-06 17:07:19 - train_embedder - INFO - 🔍 Dry run:anchor=query: Физикалық сәйкестікті шешу: аспаптың испан тіліндегі нұсқасы және оның STEM жетісті
+2026-12-06 17:07:19 - train_embedder - INFO -             positive=passage: Decoding physics identity: A Spanish-language adaptation on an instrument and its

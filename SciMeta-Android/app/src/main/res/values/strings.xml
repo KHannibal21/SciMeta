@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SciMeta</string>
+
+    <string name="nav_publications">Library</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_upload">Ingest</string>
+    <string name="nav_stats">Atlas</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="lib_title">Research library</string>
+    <string name="lib_subtitle">Automatic metadata for scientific papers</string>
+    <string name="lib_empty_title">No papers match</string>
+    <string name="lib_empty_body">Adjust the filters or ingest a new document.</string>
+    <string name="lib_selected">%1$d selected</string>
+    <string name="lib_drag_hint">Manual order — drag rows to rearrange</string>
+
+    <string name="action_search">Search</string>
+    <string name="action_sort">Sort</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_share">Share</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_apply">Apply</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_close">Close</string>
+    <string name="action_clear">Clear</string>
+
+    <string name="sort_manual">Manual order</string>
+    <string name="sort_date">Date added</string>
+    <string name="sort_title">Title</string>
+    <string name="sort_year">Year</string>
+    <string name="sort_category">Category</string>
+    <string name="sort_confidence">Confidence</string>
+    <string name="sort_desc">Descending</string>
+
+    <string name="filter_title">Refine library</string>
+    <string name="filter_categories">Categories</string>
+    <string name="filter_year_from">Year from</string>
+    <string name="filter_year_to">Year to</string>
+    <string name="filter_favorites">Favorites only</string>
+    <string name="filter_type">File type</string>
+    <string name="filter_any">Any</string>
+    <string name="filter_active">%1$d filters active</string>
+
+    <string name="detail_abstract">Abstract</string>
+    <string name="detail_keywords">Keywords</string>
+    <string name="detail_authors">Authors</string>
+    <string name="detail_meta">Metadata</string>
+    <string name="detail_confidence">Model confidence</string>
+    <string name="detail_doi">DOI</string>
+    <string name="detail_year">Year</string>
+    <string name="detail_language">Language</string>
+    <string name="detail_refs">References</string>
+    <string name="detail_added">Added</string>
+    <string name="detail_pages">Pages</string>
+    <string name="detail_domain">Domain</string>
+    <string name="detail_category">Category</string>
+    <string name="detail_correct">Correct category</string>
+    <string name="detail_corrected">Corrected by user</string>
+    <string name="detail_title_hint">Title</string>
+    <string name="detail_authors_hint">Authors, comma separated</string>
+    <string name="detail_abstract_hint">Abstract</string>
+    <string name="detail_year_hint">Year</string>
+    <string name="detail_no_abstract">No abstract extracted for this document.</string>
+    <string name="detail_reanalyze">Reanalyze on server</string>
+    <string name="detail_needs_server">This paper is not on the server yet</string>
+    <string name="detail_pending_upload">Waiting to upload</string>
+    <string name="detail_server_id">Server #%1$d</string>
+
+    <string name="up_title">Ingest document</string>
+    <string name="up_subtitle">PDF, DOCX or TXT · up to 100 MB</string>
+    <string name="up_pick">Choose file</string>
+    <string name="up_replace">Choose another file</string>
+    <string name="up_name">Title</string>
+    <string name="up_authors">Authors</string>
+    <string name="up_abstract">Abstract</string>
+    <string name="up_year">Year</string>
+    <string name="up_run">Analyze and save</string>
+    <string name="up_running">Uploading…</string>
+    <string name="up_pages">%1$d pages</string>
+    <string name="up_size">%1$s KB</string>
+    <string name="up_percent">%1$d%%</string>
+    <string name="up_saved">Paper saved to library</string>
+    <string name="up_saved_server">Analyzed on server and saved</string>
+    <string name="up_saved_offline">Saved locally — will upload when online</string>
+    <string name="up_local_journal">Local ingest</string>
+    <string name="up_prediction_hint">Offline estimate — the server model refines it after upload.</string>
+    <string name="up_err_type">Unsupported file type</string>
+    <string name="up_err_size">File exceeds 100 MB</string>
+    <string name="up_err_read">Could not read the file</string>
+    <string name="up_err_title">Enter a title first</string>
+    <string name="up_hint">Text files are read directly. For PDF the page count is detected and the abstract you paste is classified.</string>
+
+    <string name="sr_hint">Title, author, keyword, DOI…</string>
+    <string name="sr_empty_title">Nothing found</string>
+    <string name="sr_empty_body">Try a shorter query or a different keyword.</string>
+    <string name="sr_start_title">Search the library</string>
+    <string name="sr_start_body">Matches run across titles, abstracts, authors and keywords.</string>
+    <string name="sr_results">%1$d results</string>
+    <string name="sr_semantic">Semantic search on server</string>
+    <string name="sr_semantic_results">Server matches</string>
+
+    <string name="st_title">Research atlas</string>
+    <string name="st_subtitle">Distribution across the library</string>
+    <string name="st_total">Papers</string>
+    <string name="st_favorites">Favorites</string>
+    <string name="st_conf">Avg. confidence</string>
+    <string name="st_refs">References</string>
+    <string name="st_by_category">By category</string>
+    <string name="st_by_year">By year</string>
+    <string name="st_keywords">Top keywords</string>
+    <string name="st_labels">Labels</string>
+    <string name="st_replay">Replay</string>
+    <string name="st_empty">Ingest a paper to build the atlas</string>
+    <string name="st_server">Server counters</string>
+    <string name="st_refresh">Refresh counters</string>
+    <string name="st_loading">Loading counters…</string>
+    <string name="st_server_unavailable">Server counters unavailable</string>
+    <string name="st_server_line">%1$d papers · %2$d embeddings · %3$d corrections · %4$d in 30 days</string>
+
+    <string name="se_title">Settings</string>
+    <string name="se_appearance">Appearance</string>
+    <string name="se_theme">Theme</string>
+    <string name="se_theme_system">System</string>
+    <string name="se_theme_light">Light</string>
+    <string name="se_theme_dark">Dark</string>
+    <string name="se_language">Language</string>
+    <string name="se_server">Server endpoint</string>
+    <string name="se_server_hint">http://192.168.0.103:8000</string>
+    <string name="se_server_saved">Endpoint saved</string>
+    <string name="se_server_invalid">Enter a valid http(s) URL</string>
+    <string name="se_test">Test</string>
+    <string name="se_testing">Checking endpoint…</string>
+    <string name="se_defaults">Defaults</string>
+    <string name="se_default_sort">Default sorting</string>
+    <string name="se_sync">Synchronization</string>
+    <string name="se_auto_sync">Sync automatically</string>
+    <string name="se_sync_now">Sync now</string>
+    <string name="se_syncing">Synchronizing…</string>
+    <string name="se_sync_result">Imported %1$d · pushed %2$d · %3$s</string>
+    <string name="se_sync_error">Sync failed: %1$s</string>
+    <string name="se_sync_offline">Offline — queued changes are kept</string>
+    <string name="se_never_synced">Never synchronized</string>
+    <string name="se_last_sync">Last sync: %1$s</string>
+    <string name="se_pending">%1$d queued</string>
+    <string name="se_data">Data</string>
+    <string name="se_export">Export library as JSON</string>
+    <string name="se_export_done">Library exported</string>
+    <string name="se_export_fail">Export failed</string>
+    <string name="se_clear">Erase all local data</string>
+    <string name="se_clear_title">Erase library?</string>
+    <string name="se_clear_body">All local papers and settings will be removed. This cannot be undone.</string>
+    <string name="se_clear_done">Local data erased</string>
+    <string name="se_about">About</string>
+    <string name="se_version">Version %1$s</string>
+    <string name="se_about_body">SciMeta extracts bibliographic metadata from scientific documents and classifies them across fourteen research domains.</string>
+
+    <string name="toast_deleted">Deleted</string>
+    <string name="toast_restored">Restored</string>
+    <string name="toast_saved">Saved</string>
+    <string name="toast_saved_offline">Saved locally — queued for server</string>
+    <string name="toast_fav_on">Added to favorites</string>
+    <string name="toast_fav_off">Removed from favorites</string>
+    <string name="toast_copied">Copied</string>
+    <string name="toast_feedback_sent">Correction sent to training queue</string>
+    <string name="toast_feedback_queued">Correction stored — will send when online</string>
+    <string name="toast_reanalyzed">Reanalyzed on server</string>
+    <string name="toast_sync_done">Sync complete · %1$d new · %2$d pushed</string>
+    <string name="toast_sync_offline">No connection — changes stay queued</string>
+
+    <string name="error_network">No connection to the server</string>
+    <string name="error_timeout">The server did not respond in time</string>
+    <string name="error_unknown">Unexpected error</string>
+
+    <string name="cd_favorite">Toggle favorite</string>
+    <string name="cd_drag">Reorder</string>
+    <string name="cd_logo">SciMeta</string>
+
+    <string name="cat_cs">Computer Science</string>
+    <string name="cat_ai">Artificial Intelligence</string>
+    <string name="cat_ml">Machine Learning</string>
+    <string name="cat_bio">Biology</string>
+    <string name="cat_med">Medicine</string>
+    <string name="cat_phys">Physics</string>
+    <string name="cat_chem">Chemistry</string>
+    <string name="cat_eng">Engineering</string>
+    <string name="cat_math">Mathematics</string>
+    <string name="cat_soc">Social Sciences</string>
+    <string name="cat_env">Environmental Science</string>
+    <string name="cat_econ">Economics</string>
+    <string name="cat_psy">Psychology</string>
+    <string name="cat_edu">Education</string>
+    <string name="cat_unknown">Unclassified</string>
+    <string name="detail_tab_overview">Overview</string>
+    <string name="detail_tab_structure">Structure</string>
+    <string name="detail_tab_document">Document</string>
+    <string name="detail_sections">Sections</string>
+    <string name="detail_entities">Entities</string>
+    <string name="detail_journal">Venue</string>
+    <string name="detail_views">Views</string>
+    <string name="detail_server">Server</string>
+    <string name="detail_scores">Category scores</string>
+    <string name="detail_field_confidence">Field confidence</string>
+    <string name="detail_edit_block">Edit metadata</string>
+    <string name="detail_structure_empty">No structure extracted for this paper yet.</string>
+    <string name="detail_no_document">No local copy of the document. Attach the file to preview it here.</string>
+    <string name="detail_attach_document">Attach document</string>
+    <string name="detail_replace_document">Replace document</string>
+    <string name="detail_document_attached">Document attached</string>
+    <string name="detail_preview_unsupported">Inline preview is not available for this format.</string>
+    <string name="detail_pdf_failed">Could not render this PDF page</string>
+    <string name="detail_page_of">Page %1$d of %2$d</string>
+    <string name="detail_prev_page">Previous page</string>
+    <string name="detail_next_page">Next page</string>
+    <string name="detail_delete_title">Delete this paper?</string>
+    <string name="detail_delete_body">The local record and its attached document will be removed.</string>
+    <string name="categories_title">Categories</string>
+    <string name="categories_empty">No categories yet — ingest a paper first.</string>
+    <string name="categories_show_all">Show all papers</string>
+    <string name="categories_summary_fmt">%1$d categories · %2$d papers · %3$d authors</string>
+    <string name="category_subtitle_fmt">%1$d favorite · avg %2$s</string>
+
+    <string name="edit_title">Edit metadata</string>
+    <string name="edit_saved">Metadata updated</string>
+    <string name="edit_hint_fmt">%1$s · added %2$s</string>
+
+    <string name="action_open_doi">Open DOI in browser</string>
+    <string name="action_open_scholar">Search on Google Scholar</string>
+    <string name="action_export_bibtex">Export BibTeX file</string>
+    <string name="action_email_citation">Send citation by email</string>
+
+    <string name="validation_title_required">Title is required</string>
+    <string name="validation_title_short">Title is too short</string>
+    <string name="validation_title_long">Title is too long</string>
+    <string name="validation_year_invalid">Enter a valid year (1900 – current)</string>
+    <string name="validation_abstract_long">Abstract is too long</string>
+
+    <string name="external_no_browser">No browser available on this device</string>
+    <string name="external_no_email">No email app available on this device</string>
+    <string name="external_no_share">No app available to share with</string>
+
+    <string name="detail_pane_placeholder_title">Select a paper</string>
+    <string name="detail_pane_placeholder_body">Choose an entry on the left to see its metadata, structure and document here.</string>
+    <string name="detail_notes">Notes</string>
+    <string name="detail_references">References</string>
+    <string name="detail_open_full">Open full screen</string>
+    <string name="detail_close">Close panel</string>
+    <string name="detail_back">Back</string>
+    <string name="detail_notes_hint">Your notes about this paper</string>
+    <string name="detail_notes_saved">Notes saved</string>
+    <string name="detail_notes_counter_fmt">%1$d / %2$d characters</string>
+    <string name="detail_notes_too_long">Notes are too long</string>
+    <string name="detail_references_search">Filter references…</string>
+    <string name="detail_references_empty">No references match</string>
+    <string name="detail_references_count_fmt">%1$d of %2$d references</string>
+
+    <string name="lib_search_hint">Search title, author, keyword…</string>
+    <string name="lib_semantic">Semantic search on server</string>
+    <string name="lib_semantic_results">Server matches</string>
+    <string name="lib_view_list">Switch to list</string>
+    <string name="lib_view_grid">Switch to grid</string>
+    <string name="lib_empty_query_title">Nothing matches</string>
+    <string name="lib_empty_query_body">Change the query or reset the filters.</string>
+    <string name="lib_empty_lib_title">Library is empty</string>
+    <string name="lib_empty_lib_body">Ingest a document or sync with the server.</string>
+    <string name="se_language_system">System</string>
+
+    <string name="lib_favorites_on">Show favorites only</string>
+    <string name="lib_favorites_off">Show all papers</string>
+    <string name="toast_favorites_filter_on">Showing favorites only</string>
+    <string name="toast_favorites_filter_off">Showing all papers</string>
+    <string name="lib_empty_favorites_title">No favorites yet</string>
+    <string name="lib_empty_favorites_body">Tap the star on a paper to keep it here.</string>
+
+    <string name="onb_skip">Skip</string>
+    <string name="onb_next">Next</string>
+    <string name="onb_back">Back</string>
+    <string name="onb_start">Get started</string>
+    <string name="onb_1_title">Drop in a paper</string>
+    <string name="onb_1_body">PDF, DOCX or TXT. SciMeta reads the document and pulls out the title, authors, abstract, references and DOI on its own.</string>
+    <string name="onb_2_title">Sorted by research field</string>
+    <string name="onb_2_body">A fine-tuned transformer places every paper into one of fourteen domains and shows how confident it is.</string>
+    <string name="onb_3_title">Three languages, one library</string>
+    <string name="onb_3_body">English, Russian and Kazakh. Search by meaning works across languages, not just by exact words.</string>
+    <string name="onb_4_title">Yours to keep</string>
+    <string name="onb_4_body">Star what matters, add notes, export BibTeX. Everything stays available offline.</string>
+
+    <string name="se_endpoint">Server</string>
+    <string name="se_endpoint_auto">Detected automatically on your network. No manual setup needed.</string>
+    <string name="se_check">Check</string>
+    <string name="se_rescan">Re-scan</string>
+    <string name="se_checking">Checking connection…</string>
+    <string name="se_rescanning">Scanning network…</string>
+    <string name="se_endpoint_resolved">Server found: %1$s</string>
+    <string name="se_server_ok">Online · v%1$s · %2$d models loaded</string>
+    <string name="se_server_fail">Unreachable: %1$s</string>
+    <string name="se_server_not_found">Server not found on this network</string>
+
+    <string name="se_backend">Server</string>
+    <string name="se_status_connected">Connected</string>
+    <string name="se_status_offline">No connection</string>
+    <string name="se_status_checking">Checking…</string>
+    <string name="se_check_connection">Check connection</string>
+
+    <string name="auth_title">Welcome</string>
+    <string name="auth_subtitle">Sign in to keep your papers private and synced.</string>
+    <string name="auth_tab_login">Sign in</string>
+    <string name="auth_tab_register">Register</string>
+    <string name="auth_email">Email</string>
+    <string name="auth_password">Password</string>
+    <string name="auth_name">Name (optional)</string>
+    <string name="auth_login_action">Sign in</string>
+    <string name="auth_register_action">Create account</string>
+    <string name="auth_working">Please wait…</string>
+    <string name="auth_error_email">Enter a valid email</string>
+    <string name="auth_error_password">Password must be at least 8 characters</string>
+    <string name="auth_account">Account</string>
+    <string name="auth_logout">Sign out</string>
+    <string name="auth_logout_confirm_title">Sign out?</string>
+    <string name="auth_logout_confirm_body">Local papers of this account will be removed from the device. They stay on the server.</string>
+    <string name="auth_change_password">Change password</string>
+    <string name="auth_old_password">Current password</string>
+    <string name="auth_new_password">New password</string>
+    <string name="auth_password_changed">Password changed. Sign in again.</string>
+
+    <string name="auth_confirm_password">Repeat password</string>
+    <string name="auth_error_confirm_required">Repeat the password</string>
+    <string name="auth_error_confirm_mismatch">Passwords do not match</string>
+    <string name="auth_show_intro">How it works</string>
+    <string name="se_show_intro">Show introduction again</string>
+
+    <string name="splash_tagline">Scientific metadata, automatically</string>
+
+    <string name="offline_mode_banner">Offline — showing saved papers</string>
+    <string name="session_restore_pending">Restoring session…</string>
+
+    <string name="profile_change">Edit profile</string>
+    <string name="profile_name_hint">Display name</string>
+    <string name="profile_email_hint">Email</string>
+    <string name="profile_current_password">Current password (needed for email)</string>
+    <string name="profile_password_required">Enter current password to change email</string>
+    <string name="profile_updated">Profile updated</string>
+    <string name="profile_no_change">Nothing changed</string>
+
+    <string name="detail_downloading">Downloading…</string>
+
+    <string name="lib_categories_n">%d categories</string>
+    <string name="lib_category_already">Already selected</string>
+</resources>

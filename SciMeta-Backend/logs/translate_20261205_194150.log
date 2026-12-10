@@ -1,0 +1,45 @@
+2026-12-05 19:41:55 - translate_local - INFO -    Artificial Intelligence=600/626
+2026-12-05 19:41:55 - translate_local - INFO -    Biology=600/835
+2026-12-05 19:41:55 - translate_local - INFO -    Chemistry=600/785
+2026-12-05 19:41:55 - translate_local - INFO -    Computer Science=600/1251
+2026-12-05 19:41:55 - translate_local - INFO -    Economics=600/842
+2026-12-05 19:41:55 - translate_local - INFO -    Education=600/1009
+2026-12-05 19:41:55 - translate_local - INFO -    Engineering=600/1173
+2026-12-05 19:41:55 - translate_local - INFO -    Machine Learning=600/1249
+2026-12-05 19:41:55 - translate_local - INFO -    Mathematics=600/1249
+2026-12-05 19:41:55 - translate_local - INFO -    Medicine=600/873
+2026-12-05 19:41:55 - translate_local - INFO -    Physics=600/1249
+2026-12-05 19:41:55 - translate_local - INFO -    Social Sciences=600/919
+2026-12-05 19:41:55 - translate_local - INFO - 🎲 Стратифицированная: 7200 жол
+2026-12-05 19:41:57 - translate_local - INFO - 🎮 VRAM: бос 5.04 GB / 6.00 GB
+2026-12-05 19:41:57 - translate_local - INFO - 📥 Модель жүктелуде: facebook/nllb-200-distilled-1.3B (cuda, fp16)
+2026-12-05 19:41:58 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B "HTTP/1.1 200 OK"
+2026-12-05 19:41:58 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-05 19:41:58 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-05 19:42:00 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B "HTTP/1.1 200 OK"
+2026-12-05 19:42:00 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B "HTTP/1.1 200 OK"
+2026-12-05 19:42:03 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-1.3B/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-12-05 19:42:03 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-05 19:42:04 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B "HTTP/1.1 200 OK"
+2026-12-05 19:42:04 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B/commits/main "HTTP/1.1 200 OK"
+2026-12-05 19:42:04 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B/discussions?p=0 "HTTP/1.1 200 OK"
+2026-12-05 19:42:05 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-1.3B/commits/refs%2Fpr%2F5 "HTTP/1.1 200 OK"
+2026-12-05 19:42:05 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-1.3B/resolve/refs%2Fpr%2F5/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-12-05 19:42:05 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-1.3B/resolve/refs%2Fpr%2F5/model.safetensors "HTTP/1.1 302 Found"
+2026-12-05 19:42:13 - translate_local - INFO - 💾 Модель VRAM: 2.56 GB
+2026-12-05 19:42:13 - translate_local - INFO - ✅ Модель дайын (15.8 с)
+2026-12-05 19:42:13 - translate_local - INFO - ============================================================================
+2026-12-05 19:42:13 - translate_local - INFO - 🌍 RU (rus_Cyrl)
+2026-12-05 19:42:13 - translate_local - INFO - ============================================================================
+2026-12-05 19:42:13 - translate_local - INFO - 📂 Бар шығыс: ok=100
+2026-12-05 19:42:13 - translate_local - INFO - 📋 [ru] Жоспар: 7141 жол
+2026-12-05 19:43:17 - translate_local - INFO - ⏱️ 1.99 с/жол → қалғаны ~236 мин
+2026-12-05 23:30:24 - translate_local - INFO - ✅ [ru] 7141 жол, 228.2 мин, статус: {'ok': 7102, 'partial': 39, 'fallback': 0}
+2026-12-05 23:30:24 - translate_local - INFO - ============================================================================
+2026-12-05 23:30:24 - translate_local - INFO - 🌍 KK (kaz_Cyrl)
+2026-12-05 23:30:24 - translate_local - INFO - ============================================================================
+2026-12-05 23:30:24 - translate_local - INFO - 📂 Бар шығыс: ok=0
+2026-12-05 23:30:24 - translate_local - INFO - 📋 [kk] Жоспар: 7200 жол
+2026-12-05 23:31:21 - translate_local - INFO - ⏱️ 1.79 с/жол → қалғаны ~214 мин
+2026-12-06 02:49:59 - translate_local - INFO - ✅ [kk] 7200 жол, 199.6 мин, статус: {'ok': 7157, 'partial': 42, 'fallback': 1}
+2026-12-06 02:49:59 - translate_local - INFO - 📋 Манифест: C:\Projects\SciMeta\backend\data\translated\arxiv_dataset_local.manifest.json

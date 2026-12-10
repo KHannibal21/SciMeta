@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Вход{% endblock %}
+{% block anon %}
+<div class="login-wrap">
+  <form method="post" action="/admin/login" class="card login">
+    <div class="brand big">Sci<span>Meta</span><small>admin panel</small></div>
+    {% if error %}<div class="flash err">{{ error }}</div>{% endif %}
+    <label>Email<input name="email" type="email" value="{{ email or '' }}" required autofocus></label>
+    <label>Пароль<input name="password" type="password" required></label>
+    <button class="btn">Войти</button>
+    <p class="hint">Доступ только для аккаунтов с флагом <code>is_admin</code>.</p>
+  </form>
+</div>
+{% endblock %}

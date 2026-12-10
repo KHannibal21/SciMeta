@@ -1,0 +1,26 @@
+2026-12-06 17:47:11 - reembed - INFO - 📥 Модельдер жүктелуде...
+2026-12-06 17:47:11 - app.nlp.registry - INFO - 🔄 ML модельдері инициализациялануда (device=cuda)...
+2026-12-06 17:47:12 - app.nlp.registry - INFO - ✅ spaCy жүктелді: en_core_web_sm (device=cuda)
+2026-12-06 17:47:13 - app.nlp.registry - INFO - ✅ spaCy жүктелді: ru_core_news_sm (device=cuda)
+2026-12-06 17:47:14 - app.nlp.registry - INFO - ✅ spaCy жүктелді: xx_ent_wiki_sm (device=cuda)
+2026-12-06 17:47:14 - sentence_transformers.base.model - INFO - Loading SentenceTransformer model from C:\Projects\SciMeta\backend\models\embedder.
+2026-12-06 17:47:19 - app.nlp.registry - INFO - ✅ Embedder жүктелді: C:\Projects\SciMeta\backend\models\embedder (dim=384, device=cuda)
+2026-12-06 17:47:19 - app.nlp.registry - INFO - 📋 labels.json: 12 категория
+2026-12-06 17:47:23 - app.nlp.registry - INFO - 🔥 BERT классификатор жүктелді (device=cuda, max_len=384)
+2026-12-06 17:47:23 - app.nlp.registry - INFO - ✅ TF-IDF классификатор жүктелді (12 класс)
+2026-12-06 17:47:23 - app.nlp.registry - INFO - ✅ KeyBERT жүктелді (ортақ embedder)
+2026-12-06 17:47:23 - app.nlp.registry - INFO - 📋 Қолжетімді label'дер: ['Artificial Intelligence', 'Biology', 'Chemistry', 'Computer Science', 'Economics', 'Education', 'Engineering', 'Machine Learning', 'Mathematics', 'Medicine', 'Physics', 'Social Sciences']
+2026-12-06 17:47:23 - app.nlp.registry - INFO - ✅ Модельдер инициализацияланды
+2026-12-06 17:47:23 - reembed - INFO - 🧠 Embedder: {'loaded': True, 'model': 'intfloat/multilingual-e5-small', 'dim': 384, 'normalized': True, 'prefix_required': True, 'device': 'cuda'}
+2026-12-06 17:47:23 - reembed - INFO - 📊 Барлығы: 65 | мәтіні бар: 65 | мәтінсіз: 0 | ескі векторы бар: 65
+2026-12-06 17:47:23 - app.database - INFO - 💾 Қорға көшірме: C:\Projects\SciMeta\backend\data\backups\backup_20261206_124723.sqlite (2.77 MB)
+2026-12-06 17:47:23 - reembed - INFO - 💾 Бэкап: backup_20261206_124723.sqlite
+2026-12-06 17:47:24 - reembed - INFO -    32/65 (жаңартылды 32, қате 0)
+2026-12-06 17:47:24 - reembed - INFO -    64/65 (жаңартылды 64, қате 0)
+2026-12-06 17:47:24 - reembed - INFO -    65/65 (жаңартылды 65, қате 0)
+2026-12-06 17:47:24 - reembed - INFO - ========================================================================
+2026-12-06 17:47:24 - reembed - INFO - ✅ Аяқталды: 12.7 сек
+2026-12-06 17:47:24 - reembed - INFO -    Жаңартылды: 65 | Қате: 0 | Мәтінсіз: 0
+2026-12-06 17:47:24 - reembed - INFO -    Өлшемдер: {384: 65}
+2026-12-06 17:47:24 - reembed - INFO - ⚠️  Backend-ті қайта іске қосыңыз немесе /ml/reload шақырыңыз
+2026-12-06 17:47:24 - reembed - INFO - ========================================================================

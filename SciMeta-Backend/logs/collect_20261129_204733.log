@@ -1,0 +1,649 @@
+2026-11-29 20:47:33 - collect_arxiv - INFO - ==============================================================================
+2026-11-29 20:47:33 - collect_arxiv - INFO - Датасет жинау басталды → C:\Projects\SciMeta\backend\data\arxiv_dataset.csv
+2026-11-29 20:47:33 - collect_arxiv - INFO - ==============================================================================
+2026-11-29 20:47:33 - collect_arxiv - WARNING - Мақсат ескертуі: labels_without_categories:['Environmental Science', 'Psychology']
+2026-11-29 20:47:33 - collect_arxiv - INFO - Мақсаттар (санат): {'astro-ph.CO': 30, 'astro-ph.EP': 30, 'astro-ph.GA': 29, 'astro-ph.HE': 29, 'astro-ph.IM': 29, 'astro-ph.SR': 29, 'cond-mat.dis-nn': 29, 'cond-mat.mes-hall': 29, 'cond-mat.mtrl-sci': 29, 'cond-mat.other': 29, 'cond-mat.quant-gas': 29, 'cond-mat.soft': 29, 'cond-mat.stat-mech': 29, 'cond-mat.str-el': 29, 'cond-mat.supr-con': 29, 'gr-qc': 29, 'hep-ex': 29, 'hep-lat': 29, 'hep-ph': 29, 'hep-th': 29, 'nlin.AO': 29, 'nlin.CD': 29, 'nlin.CG': 29, 'nlin.PS': 29, 'nlin.SI': 29, 'nucl-ex': 29, 'nucl-th': 29, 'physics.acc-ph': 29, 'physics.ao-ph': 29, 'physics.app-ph': 29, 'physics.atom-ph': 29, 'physics.class-ph': 29, 'physics.comp-ph': 29, 'physics.data-an': 29, 'physics.flu-dyn': 29, 'physics.gen-ph': 29, 'physics.geo-ph': 29, 'physics.ins-det': 29, 'physics.optics': 29, 'physics.plasm-ph': 29, 'physics.pop-ph': 29, 'physics.space-ph': 29, 'quant-ph': 29, 'math.AC': 37, 'math.AG': 37, 'math.AP': 37, 'math.AT': 37, 'math.CA': 37, 'math.CO': 37, 'math.CT': 37, 'math.CV': 37, 'math.DG': 37, 'math.DS': 37, 'math.FA': 37, 'math.GM': 37, 'math.GN': 37, 'math.GR': 37, 'math.GT': 37, 'math.HO': 37, 'math.KT': 37, 'math.LO': 37, 'math.MG': 37, 'math.MP': 37, 'math.NT': 37, 'math.OA': 37, 'math.OC': 37, 'math.PR': 37, 'math.QA': 37, 'math.RA': 36, 'math.RT': 36, 'math.SG': 36, 'math.SP': 36, 'math.ST': 36, 'stat.AP': 36, 'stat.CO': 36, 'stat.ME': 36, 'stat.OT': 36, 'physics.chem-ph': 1251, 'cs.AR': 35, 'cs.CC': 35, 'cs.CE': 35, 'cs.CG': 35, 'cs.CL': 35, 'cs.CR': 35, 'cs.CV': 35, 'cs.CY': 35, 'cs.DB': 35, 'cs.DC': 35, 'cs.DL': 35, 'cs.DM': 35, 'cs.DS': 35, 'cs.ET': 35, 'cs.FL': 35, 'cs.GL': 35, 'cs.GR': 35, 'cs.GT': 35, 'cs.HC': 35, 'cs.IR': 35, 'cs.IT': 35, 'cs.LO': 35, 'cs.MA': 35, 'cs.MM': 35, 'cs.MS': 35, 'cs.NA': 35, 'cs.NE': 35, 'cs.NI': 34, 'cs.OH': 34, 'cs.OS': 34, 'cs.PF': 34, 'cs.PL': 34, 'cs.SC': 34, 'cs.SD': 34, 'cs.SE': 34, 'cs.SI': 34, 'cs.AI': 1251, 'cs.LG': 625, 'stat.ML': 624, 'cs.RO': 250, 'eess.AS': 250, 'eess.IV': 250, 'eess.SP': 250, 'eess.SY': 249, 'econ.EM': 105, 'econ.GN': 105, 'econ.TH': 105, 'q-fin.CP': 104, 'q-fin.EC': 104, 'q-fin.GN': 104, 'q-fin.MF': 104, 'q-fin.PM': 104, 'q-fin.PR': 104, 'q-fin.RM': 104, 'q-fin.ST': 104, 'q-fin.TR': 104, 'physics.bio-ph': 114, 'q-bio.BM': 114, 'q-bio.CB': 114, 'q-bio.GN': 114, 'q-bio.MN': 114, 'q-bio.NC': 114, 'q-bio.OT': 114, 'q-bio.PE': 114, 'q-bio.QM': 113, 'q-bio.SC': 113, 'q-bio.TO': 113, 'physics.ed-ph': 1251, 'physics.hist-ph': 625, 'physics.soc-ph': 624, 'physics.med-ph': 1249}
+2026-11-29 20:47:33 - collect_arxiv - INFO - Мақсаттар (белгі): {'Artificial Intelligence': 1251, 'Biology': 1251, 'Chemistry': 1251, 'Computer Science': 1251, 'Economics': 1251, 'Education': 1251, 'Engineering': 1249, 'Machine Learning': 1249, 'Mathematics': 1249, 'Medicine': 1249, 'Physics': 1249, 'Social Sciences': 1249}
+2026-11-29 20:47:33 - collect_arxiv - INFO - 📚 cs.AI → Artificial Intelligence (мақсат 1251, fetch 1877)
+2026-11-29 20:47:33 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:47:35 - arxiv - INFO - Got first page: 100 of 215310 total results
+2026-11-29 20:47:36 - arxiv - INFO - Sleeping: 1.865831 seconds
+2026-11-29 20:47:38 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:47:38 - arxiv - INFO - Sleeping: 2.623046 seconds
+2026-11-29 20:47:41 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:47:42 - arxiv - INFO - Sleeping: 2.626192 seconds
+2026-11-29 20:47:45 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-11-29 20:47:45 - arxiv - INFO - Sleeping: 2.628468 seconds
+2026-11-29 20:47:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-11-29 20:47:48 - arxiv - INFO - Sleeping: 2.651912 seconds
+2026-11-29 20:47:51 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-11-29 20:47:52 - arxiv - INFO - Sleeping: 2.263809 seconds
+2026-11-29 20:47:54 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-11-29 20:47:55 - arxiv - INFO - Sleeping: 2.274835 seconds
+2026-11-29 20:47:58 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-11-29 20:47:58 - arxiv - INFO - Sleeping: 2.630906 seconds
+2026-11-29 20:48:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-11-29 20:48:03 - arxiv - INFO - Sleeping: 2.663514 seconds
+2026-11-29 20:48:06 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=900&max_results=100
+2026-11-29 20:48:06 - arxiv - INFO - Sleeping: 2.644377 seconds
+2026-11-29 20:48:09 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=1000&max_results=100
+2026-11-29 20:48:10 - arxiv - INFO - Sleeping: 2.595723 seconds
+2026-11-29 20:48:12 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=1100&max_results=100
+2026-11-29 20:48:15 - arxiv - INFO - Sleeping: 2.654853 seconds
+2026-11-29 20:48:17 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AI&id_list=&sortBy=submittedDate&sortOrder=descending&start=1200&max_results=100
+2026-11-29 20:48:19 - collect_arxiv - INFO - ✅ cs.AI: 1251 мақала қабылданды
+2026-11-29 20:48:20 - collect_arxiv - INFO - 📚 physics.bio-ph → Biology (мақсат 114, fetch 171)
+2026-11-29 20:48:20 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.bio-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:48:21 - arxiv - INFO - Got first page: 100 of 18349 total results
+2026-11-29 20:48:21 - arxiv - INFO - Sleeping: 2.576180 seconds
+2026-11-29 20:48:24 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.bio-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:48:25 - collect_arxiv - INFO - ✅ physics.bio-ph: 114 мақала қабылданды
+2026-11-29 20:48:25 - collect_arxiv - INFO - 📚 q-bio.BM → Biology (мақсат 114, fetch 171)
+2026-11-29 20:48:25 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.BM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:48:26 - arxiv - INFO - Got first page: 100 of 7015 total results
+2026-11-29 20:48:26 - arxiv - INFO - Sleeping: 2.680773 seconds
+2026-11-29 20:48:29 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.BM&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:48:29 - collect_arxiv - INFO - ✅ q-bio.BM: 114 мақала қабылданды
+2026-11-29 20:48:29 - collect_arxiv - INFO - 📚 q-bio.CB → Biology (мақсат 114, fetch 171)
+2026-11-29 20:48:29 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.CB&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:48:31 - arxiv - INFO - Got first page: 100 of 2514 total results
+2026-11-29 20:48:31 - arxiv - INFO - Sleeping: 2.681233 seconds
+2026-11-29 20:48:34 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.CB&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:48:34 - collect_arxiv - INFO - ✅ q-bio.CB: 114 мақала қабылданды
+2026-11-29 20:48:35 - collect_arxiv - INFO - 📚 q-bio.GN → Biology (мақсат 114, fetch 171)
+2026-11-29 20:48:35 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:48:36 - arxiv - INFO - Got first page: 100 of 4067 total results
+2026-11-29 20:48:37 - arxiv - INFO - Sleeping: 2.580964 seconds
+2026-11-29 20:48:39 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:48:41 - collect_arxiv - INFO - ✅ q-bio.GN: 114 мақала қабылданды
+2026-11-29 20:48:41 - collect_arxiv - INFO - 📚 q-bio.MN → Biology (мақсат 114, fetch 171)
+2026-11-29 20:48:41 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.MN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:48:42 - arxiv - INFO - Got first page: 100 of 4292 total results
+2026-11-29 20:48:42 - arxiv - INFO - Sleeping: 2.583361 seconds
+2026-11-29 20:48:45 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.MN&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:48:45 - collect_arxiv - INFO - ✅ q-bio.MN: 114 мақала қабылданды
+2026-11-29 20:48:45 - collect_arxiv - INFO - 📚 q-bio.NC → Biology (мақсат 114, fetch 171)
+2026-11-29 20:48:45 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:48:47 - arxiv - INFO - Got first page: 100 of 12880 total results
+2026-11-29 20:48:47 - arxiv - INFO - Sleeping: 2.626617 seconds
+2026-11-29 20:48:50 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.NC&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:48:52 - collect_arxiv - INFO - ✅ q-bio.NC: 114 мақала қабылданды
+2026-11-29 20:48:52 - collect_arxiv - INFO - 📚 q-bio.OT → Biology (мақсат 114, fetch 171)
+2026-11-29 20:48:52 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.OT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:48:53 - arxiv - INFO - Got first page: 100 of 1650 total results
+2026-11-29 20:48:54 - arxiv - INFO - Sleeping: 2.580609 seconds
+2026-11-29 20:48:56 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.OT&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:48:57 - collect_arxiv - INFO - ✅ q-bio.OT: 114 мақала қабылданды
+2026-11-29 20:48:57 - collect_arxiv - INFO - 📚 q-bio.PE → Biology (мақсат 114, fetch 171)
+2026-11-29 20:48:57 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.PE&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:48:58 - arxiv - INFO - Got first page: 100 of 13437 total results
+2026-11-29 20:48:59 - arxiv - INFO - Sleeping: 2.708755 seconds
+2026-11-29 20:49:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.PE&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:49:02 - collect_arxiv - INFO - ✅ q-bio.PE: 114 мақала қабылданды
+2026-11-29 20:49:03 - collect_arxiv - INFO - 📚 q-bio.QM → Biology (мақсат 113, fetch 170)
+2026-11-29 20:49:03 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.QM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:49:04 - arxiv - INFO - Got first page: 100 of 13944 total results
+2026-11-29 20:49:04 - arxiv - INFO - Sleeping: 2.739465 seconds
+2026-11-29 20:49:07 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.QM&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:49:08 - collect_arxiv - INFO - ✅ q-bio.QM: 113 мақала қабылданды
+2026-11-29 20:49:08 - collect_arxiv - INFO - 📚 q-bio.SC → Biology (мақсат 113, fetch 170)
+2026-11-29 20:49:08 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.SC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:49:09 - arxiv - INFO - Got first page: 100 of 1837 total results
+2026-11-29 20:49:10 - arxiv - INFO - Sleeping: 2.687780 seconds
+2026-11-29 20:49:12 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.SC&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:49:13 - collect_arxiv - INFO - ✅ q-bio.SC: 113 мақала қабылданды
+2026-11-29 20:49:13 - collect_arxiv - INFO - 📚 q-bio.TO → Biology (мақсат 113, fetch 170)
+2026-11-29 20:49:13 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.TO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:49:15 - arxiv - INFO - Got first page: 100 of 2687 total results
+2026-11-29 20:49:16 - arxiv - INFO - Sleeping: 2.361958 seconds
+2026-11-29 20:49:18 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-bio.TO&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:49:19 - collect_arxiv - INFO - ✅ q-bio.TO: 113 мақала қабылданды
+2026-11-29 20:49:20 - collect_arxiv - INFO - 📚 physics.chem-ph → Chemistry (мақсат 1251, fetch 1877)
+2026-11-29 20:49:20 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:49:21 - arxiv - INFO - Got first page: 100 of 28988 total results
+2026-11-29 20:49:21 - arxiv - INFO - Sleeping: 2.451773 seconds
+2026-11-29 20:49:24 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:49:25 - arxiv - INFO - Sleeping: 2.371616 seconds
+2026-11-29 20:49:27 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:49:28 - arxiv - INFO - Sleeping: 2.669033 seconds
+2026-11-29 20:49:31 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-11-29 20:49:32 - arxiv - INFO - Sleeping: 2.657610 seconds
+2026-11-29 20:49:35 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-11-29 20:49:37 - arxiv - INFO - Sleeping: 2.658116 seconds
+2026-11-29 20:49:40 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-11-29 20:49:41 - arxiv - INFO - Sleeping: 2.661925 seconds
+2026-11-29 20:49:44 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-11-29 20:49:45 - arxiv - INFO - Sleeping: 2.660376 seconds
+2026-11-29 20:49:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-11-29 20:49:49 - arxiv - INFO - Sleeping: 2.635263 seconds
+2026-11-29 20:49:52 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-11-29 20:49:54 - arxiv - INFO - Sleeping: 2.662952 seconds
+2026-11-29 20:49:56 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=900&max_results=100
+2026-11-29 20:49:58 - arxiv - INFO - Sleeping: 2.660201 seconds
+2026-11-29 20:50:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1000&max_results=100
+2026-11-29 20:50:02 - arxiv - INFO - Sleeping: 2.673218 seconds
+2026-11-29 20:50:05 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1100&max_results=100
+2026-11-29 20:50:06 - arxiv - INFO - Sleeping: 2.655829 seconds
+2026-11-29 20:50:09 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.chem-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1200&max_results=100
+2026-11-29 20:50:10 - collect_arxiv - INFO - ✅ physics.chem-ph: 1251 мақала қабылданды
+2026-11-29 20:50:10 - collect_arxiv - INFO - 📚 cs.AR → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:10 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.AR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:11 - arxiv - INFO - Got first page: 100 of 9775 total results
+2026-11-29 20:50:12 - collect_arxiv - INFO - ✅ cs.AR: 35 мақала қабылданды
+2026-11-29 20:50:12 - collect_arxiv - INFO - 📚 cs.CC → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:12 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:13 - arxiv - INFO - Got first page: 100 of 14111 total results
+2026-11-29 20:50:13 - collect_arxiv - INFO - ✅ cs.CC: 35 мақала қабылданды
+2026-11-29 20:50:13 - collect_arxiv - INFO - 📚 cs.CE → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:13 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CE&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:14 - arxiv - INFO - Got first page: 100 of 11859 total results
+2026-11-29 20:50:15 - collect_arxiv - INFO - ✅ cs.CE: 35 мақала қабылданды
+2026-11-29 20:50:15 - collect_arxiv - INFO - 📚 cs.CG → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:15 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:16 - arxiv - INFO - Got first page: 100 of 8594 total results
+2026-11-29 20:50:16 - collect_arxiv - INFO - ✅ cs.CG: 35 мақала қабылданды
+2026-11-29 20:50:16 - collect_arxiv - INFO - 📚 cs.CL → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:16 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:17 - arxiv - INFO - Got first page: 100 of 126426 total results
+2026-11-29 20:50:17 - collect_arxiv - INFO - ✅ cs.CL: 32 мақала қабылданды
+2026-11-29 20:50:17 - collect_arxiv - INFO - 📚 cs.CR → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:17 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:18 - arxiv - INFO - Got first page: 100 of 54934 total results
+2026-11-29 20:50:18 - collect_arxiv - INFO - ✅ cs.CR: 29 мақала қабылданды
+2026-11-29 20:50:18 - collect_arxiv - INFO - 📚 cs.CV → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:18 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CV&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:20 - arxiv - INFO - Got first page: 100 of 215589 total results
+2026-11-29 20:50:20 - collect_arxiv - INFO - ✅ cs.CV: 35 мақала қабылданды
+2026-11-29 20:50:20 - collect_arxiv - INFO - 📚 cs.CY → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:20 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.CY&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:21 - arxiv - INFO - Got first page: 100 of 31534 total results
+2026-11-29 20:50:21 - collect_arxiv - INFO - ✅ cs.CY: 35 мақала қабылданды
+2026-11-29 20:50:21 - collect_arxiv - INFO - 📚 cs.DB → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:21 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DB&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:23 - arxiv - INFO - Got first page: 100 of 12829 total results
+2026-11-29 20:50:23 - collect_arxiv - INFO - ✅ cs.DB: 35 мақала қабылданды
+2026-11-29 20:50:23 - collect_arxiv - INFO - 📚 cs.DC → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:23 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:24 - arxiv - INFO - Got first page: 100 of 31426 total results
+2026-11-29 20:50:25 - collect_arxiv - INFO - ✅ cs.DC: 35 мақала қабылданды
+2026-11-29 20:50:25 - collect_arxiv - INFO - 📚 cs.DL → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:25 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:26 - arxiv - INFO - Got first page: 100 of 6506 total results
+2026-11-29 20:50:26 - collect_arxiv - INFO - ✅ cs.DL: 35 мақала қабылданды
+2026-11-29 20:50:26 - collect_arxiv - INFO - 📚 cs.DM → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:26 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:27 - arxiv - INFO - Got first page: 100 of 16616 total results
+2026-11-29 20:50:27 - collect_arxiv - INFO - ✅ cs.DM: 35 мақала қабылданды
+2026-11-29 20:50:27 - collect_arxiv - INFO - 📚 cs.DS → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:27 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.DS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:28 - arxiv - INFO - Got first page: 100 of 31417 total results
+2026-11-29 20:50:28 - collect_arxiv - INFO - ✅ cs.DS: 35 мақала қабылданды
+2026-11-29 20:50:28 - collect_arxiv - INFO - 📚 cs.ET → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:28 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.ET&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:29 - arxiv - INFO - Got first page: 100 of 8241 total results
+2026-11-29 20:50:30 - collect_arxiv - INFO - ✅ cs.ET: 35 мақала қабылданды
+2026-11-29 20:50:30 - collect_arxiv - INFO - 📚 cs.FL → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:30 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.FL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:31 - arxiv - INFO - Got first page: 100 of 6386 total results
+2026-11-29 20:50:31 - collect_arxiv - INFO - ✅ cs.FL: 35 мақала қабылданды
+2026-11-29 20:50:31 - collect_arxiv - INFO - 📚 cs.GL → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:31 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.GL&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:32 - arxiv - INFO - Got first page: 100 of 248 total results
+2026-11-29 20:50:32 - collect_arxiv - INFO - ✅ cs.GL: 35 мақала қабылданды
+2026-11-29 20:50:32 - collect_arxiv - INFO - 📚 cs.GR → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:32 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.GR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:33 - arxiv - INFO - Got first page: 100 of 10197 total results
+2026-11-29 20:50:33 - collect_arxiv - INFO - ✅ cs.GR: 35 мақала қабылданды
+2026-11-29 20:50:34 - collect_arxiv - INFO - 📚 cs.GT → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:34 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.GT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:34 - arxiv - INFO - Got first page: 100 of 16227 total results
+2026-11-29 20:50:35 - collect_arxiv - INFO - ✅ cs.GT: 35 мақала қабылданды
+2026-11-29 20:50:35 - collect_arxiv - INFO - 📚 cs.HC → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:35 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.HC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:36 - arxiv - INFO - Got first page: 100 of 34408 total results
+2026-11-29 20:50:36 - collect_arxiv - INFO - ✅ cs.HC: 35 мақала қабылданды
+2026-11-29 20:50:36 - collect_arxiv - INFO - 📚 cs.IR → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:36 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.IR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:38 - arxiv - INFO - Got first page: 100 of 28343 total results
+2026-11-29 20:50:38 - collect_arxiv - INFO - ✅ cs.IR: 30 мақала қабылданды
+2026-11-29 20:50:38 - collect_arxiv - INFO - 📚 cs.IT → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:38 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.IT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:39 - arxiv - INFO - Got first page: 100 of 57540 total results
+2026-11-29 20:50:39 - collect_arxiv - INFO - ✅ cs.IT: 35 мақала қабылданды
+2026-11-29 20:50:39 - collect_arxiv - INFO - 📚 cs.LO → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:39 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:40 - arxiv - INFO - Got first page: 100 of 20770 total results
+2026-11-29 20:50:40 - collect_arxiv - INFO - ✅ cs.LO: 27 мақала қабылданды
+2026-11-29 20:50:40 - collect_arxiv - INFO - 📚 cs.MA → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:40 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.MA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:41 - arxiv - INFO - Got first page: 100 of 14677 total results
+2026-11-29 20:50:41 - collect_arxiv - INFO - ✅ cs.MA: 17 мақала қабылданды
+2026-11-29 20:50:41 - collect_arxiv - INFO - 📚 cs.MM → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:41 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.MM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:42 - arxiv - INFO - Got first page: 100 of 10403 total results
+2026-11-29 20:50:43 - collect_arxiv - INFO - ✅ cs.MM: 35 мақала қабылданды
+2026-11-29 20:50:43 - collect_arxiv - INFO - 📚 cs.MS → Computer Science (мақсат 35, fetch 53)
+2026-11-29 20:50:43 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.MS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:44 - arxiv - INFO - Got first page: 100 of 2860 total results
+2026-11-29 20:50:44 - collect_arxiv - INFO - ✅ cs.MS: 35 мақала қабылданды
+2026-11-29 20:50:44 - collect_arxiv - INFO - Computer Science: белгі мақсатына жетті (1257)
+2026-11-29 20:50:44 - collect_arxiv - INFO - 📚 econ.EM → Economics (мақсат 105, fetch 158)
+2026-11-29 20:50:44 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.EM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:45 - arxiv - INFO - Got first page: 100 of 6206 total results
+2026-11-29 20:50:45 - arxiv - INFO - Sleeping: 2.688410 seconds
+2026-11-29 20:50:48 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.EM&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:50:48 - collect_arxiv - INFO - ✅ econ.EM: 105 мақала қабылданды
+2026-11-29 20:50:49 - collect_arxiv - INFO - 📚 econ.GN → Economics (мақсат 105, fetch 158)
+2026-11-29 20:50:49 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:50 - arxiv - INFO - Got first page: 100 of 7847 total results
+2026-11-29 20:50:50 - arxiv - INFO - Sleeping: 2.704314 seconds
+2026-11-29 20:50:53 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:50:53 - collect_arxiv - INFO - ✅ econ.GN: 105 мақала қабылданды
+2026-11-29 20:50:54 - collect_arxiv - INFO - 📚 econ.TH → Economics (мақсат 105, fetch 158)
+2026-11-29 20:50:54 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:55 - arxiv - INFO - Got first page: 100 of 4728 total results
+2026-11-29 20:50:55 - arxiv - INFO - Sleeping: 2.709618 seconds
+2026-11-29 20:50:58 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aecon.TH&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:50:58 - collect_arxiv - INFO - ✅ econ.TH: 105 мақала қабылданды
+2026-11-29 20:50:58 - collect_arxiv - INFO - 📚 q-fin.CP → Economics (мақсат 104, fetch 156)
+2026-11-29 20:50:58 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.CP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:50:59 - arxiv - INFO - Got first page: 100 of 3485 total results
+2026-11-29 20:50:59 - arxiv - INFO - Sleeping: 2.673292 seconds
+2026-11-29 20:51:02 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.CP&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:51:03 - collect_arxiv - INFO - ✅ q-fin.CP: 104 мақала қабылданды
+2026-11-29 20:51:03 - collect_arxiv - INFO - 📚 q-fin.EC → Economics (мақсат 104, fetch 156)
+2026-11-29 20:51:03 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.EC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:51:04 - arxiv - INFO - Got empty first page; stopping generation
+2026-11-29 20:51:04 - collect_arxiv - INFO - ✅ q-fin.EC: 0 мақала қабылданды
+2026-11-29 20:51:04 - collect_arxiv - INFO - 📚 q-fin.GN → Economics (мақсат 104, fetch 156)
+2026-11-29 20:51:04 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:51:05 - arxiv - INFO - Got first page: 100 of 3132 total results
+2026-11-29 20:51:06 - arxiv - INFO - Sleeping: 2.699254 seconds
+2026-11-29 20:51:08 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:51:09 - collect_arxiv - INFO - ✅ q-fin.GN: 104 мақала қабылданды
+2026-11-29 20:51:09 - collect_arxiv - INFO - 📚 q-fin.MF → Economics (мақсат 104, fetch 156)
+2026-11-29 20:51:09 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.MF&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:51:10 - arxiv - INFO - Got first page: 100 of 3580 total results
+2026-11-29 20:51:11 - arxiv - INFO - Sleeping: 2.730256 seconds
+2026-11-29 20:51:13 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.MF&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:51:16 - collect_arxiv - INFO - ✅ q-fin.MF: 104 мақала қабылданды
+2026-11-29 20:51:16 - collect_arxiv - INFO - 📚 q-fin.PM → Economics (мақсат 104, fetch 156)
+2026-11-29 20:51:16 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.PM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:51:18 - arxiv - INFO - Got first page: 100 of 2546 total results
+2026-11-29 20:51:18 - arxiv - INFO - Sleeping: 2.740249 seconds
+2026-11-29 20:51:21 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.PM&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:51:23 - collect_arxiv - INFO - ✅ q-fin.PM: 104 мақала қабылданды
+2026-11-29 20:51:23 - collect_arxiv - INFO - 📚 q-fin.PR → Economics (мақсат 104, fetch 156)
+2026-11-29 20:51:23 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:51:24 - arxiv - INFO - Got first page: 100 of 2306 total results
+2026-11-29 20:51:24 - arxiv - INFO - Sleeping: 2.744951 seconds
+2026-11-29 20:51:27 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:51:28 - collect_arxiv - INFO - ✅ q-fin.PR: 104 мақала қабылданды
+2026-11-29 20:51:28 - collect_arxiv - INFO - 📚 q-fin.RM → Economics (мақсат 104, fetch 156)
+2026-11-29 20:51:28 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.RM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:51:29 - arxiv - INFO - Got first page: 100 of 3187 total results
+2026-11-29 20:51:30 - arxiv - INFO - Sleeping: 2.782294 seconds
+2026-11-29 20:51:32 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.RM&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:51:36 - collect_arxiv - INFO - ✅ q-fin.RM: 104 мақала қабылданды
+2026-11-29 20:51:36 - collect_arxiv - INFO - 📚 q-fin.ST → Economics (мақсат 104, fetch 156)
+2026-11-29 20:51:36 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:51:37 - arxiv - INFO - Got first page: 100 of 4463 total results
+2026-11-29 20:51:37 - arxiv - INFO - Sleeping: 2.761380 seconds
+2026-11-29 20:51:40 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.ST&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:51:42 - collect_arxiv - INFO - ✅ q-fin.ST: 104 мақала қабылданды
+2026-11-29 20:51:42 - collect_arxiv - INFO - 📚 q-fin.TR → Economics (мақсат 104, fetch 156)
+2026-11-29 20:51:42 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.TR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:51:43 - arxiv - INFO - Got first page: 100 of 2484 total results
+2026-11-29 20:51:44 - arxiv - INFO - Sleeping: 2.819015 seconds
+2026-11-29 20:51:46 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aq-fin.TR&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:51:49 - collect_arxiv - INFO - ✅ q-fin.TR: 95 мақала қабылданды
+2026-11-29 20:51:49 - collect_arxiv - INFO - 📚 physics.ed-ph → Education (мақсат 1251, fetch 1877)
+2026-11-29 20:51:49 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:51:50 - arxiv - INFO - Got first page: 100 of 4772 total results
+2026-11-29 20:51:51 - arxiv - INFO - Sleeping: 2.655571 seconds
+2026-11-29 20:51:53 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:51:55 - arxiv - INFO - Sleeping: 2.627111 seconds
+2026-11-29 20:51:58 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:52:00 - arxiv - INFO - Sleeping: 2.336937 seconds
+2026-11-29 20:52:02 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-11-29 20:52:04 - arxiv - INFO - Sleeping: 2.304658 seconds
+2026-11-29 20:52:07 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-11-29 20:52:09 - arxiv - INFO - Sleeping: 2.338928 seconds
+2026-11-29 20:52:11 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-11-29 20:52:14 - arxiv - INFO - Sleeping: 2.442098 seconds
+2026-11-29 20:52:16 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-11-29 20:52:19 - arxiv - INFO - Sleeping: 2.408799 seconds
+2026-11-29 20:52:21 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-11-29 20:52:26 - arxiv - INFO - Sleeping: 2.627145 seconds
+2026-11-29 20:52:28 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-11-29 20:52:30 - arxiv - INFO - Sleeping: 2.702740 seconds
+2026-11-29 20:52:33 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=900&max_results=100
+2026-11-29 20:52:35 - arxiv - INFO - Sleeping: 2.693920 seconds
+2026-11-29 20:52:38 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1000&max_results=100
+2026-11-29 20:52:43 - arxiv - INFO - Sleeping: 2.711502 seconds
+2026-11-29 20:52:45 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1100&max_results=100
+2026-11-29 20:52:49 - arxiv - INFO - Sleeping: 2.707881 seconds
+2026-11-29 20:52:52 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.ed-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1200&max_results=100
+2026-11-29 20:52:56 - collect_arxiv - INFO - ✅ physics.ed-ph: 1251 мақала қабылданды
+2026-11-29 20:52:56 - collect_arxiv - INFO - 📚 cs.RO → Engineering (мақсат 250, fetch 375)
+2026-11-29 20:52:56 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.RO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:52:58 - arxiv - INFO - Got first page: 100 of 63574 total results
+2026-11-29 20:52:58 - arxiv - INFO - Sleeping: 2.736513 seconds
+2026-11-29 20:53:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.RO&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:53:07 - arxiv - INFO - Sleeping: 2.645651 seconds
+2026-11-29 20:53:09 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.RO&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:53:11 - arxiv - INFO - Sleeping: 2.734508 seconds
+2026-11-29 20:53:13 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.RO&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-11-29 20:53:16 - collect_arxiv - INFO - ✅ cs.RO: 250 мақала қабылданды
+2026-11-29 20:53:16 - collect_arxiv - INFO - 📚 eess.AS → Engineering (мақсат 250, fetch 375)
+2026-11-29 20:53:16 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.AS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:53:17 - arxiv - INFO - Got first page: 100 of 23243 total results
+2026-11-29 20:53:18 - arxiv - INFO - Sleeping: 2.679184 seconds
+2026-11-29 20:53:20 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.AS&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:53:23 - arxiv - INFO - Sleeping: 2.667377 seconds
+2026-11-29 20:53:26 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.AS&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:53:27 - collect_arxiv - INFO - ✅ eess.AS: 250 мақала қабылданды
+2026-11-29 20:53:27 - collect_arxiv - INFO - 📚 eess.IV → Engineering (мақсат 250, fetch 375)
+2026-11-29 20:53:27 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:53:28 - arxiv - INFO - Got first page: 100 of 32253 total results
+2026-11-29 20:53:28 - arxiv - INFO - Sleeping: 2.692743 seconds
+2026-11-29 20:53:31 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:53:32 - arxiv - INFO - Sleeping: 2.625546 seconds
+2026-11-29 20:53:35 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.IV&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:53:36 - collect_arxiv - INFO - ✅ eess.IV: 250 мақала қабылданды
+2026-11-29 20:53:36 - collect_arxiv - INFO - 📚 eess.SP → Engineering (мақсат 250, fetch 375)
+2026-11-29 20:53:36 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:53:37 - arxiv - INFO - Got first page: 100 of 43825 total results
+2026-11-29 20:53:37 - arxiv - INFO - Sleeping: 2.699684 seconds
+2026-11-29 20:53:40 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SP&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:53:41 - arxiv - INFO - Sleeping: 2.675930 seconds
+2026-11-29 20:53:44 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SP&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:53:48 - collect_arxiv - INFO - ✅ eess.SP: 250 мақала қабылданды
+2026-11-29 20:53:48 - collect_arxiv - INFO - 📚 eess.SY → Engineering (мақсат 249, fetch 374)
+2026-11-29 20:53:48 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SY&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:53:49 - arxiv - INFO - Got first page: 100 of 50672 total results
+2026-11-29 20:53:49 - arxiv - INFO - Sleeping: 2.764185 seconds
+2026-11-29 20:53:52 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SY&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:53:55 - arxiv - INFO - Sleeping: 2.680714 seconds
+2026-11-29 20:53:58 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aeess.SY&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:53:59 - collect_arxiv - INFO - ✅ eess.SY: 249 мақала қабылданды
+2026-11-29 20:53:59 - collect_arxiv - INFO - 📚 cs.LG → Machine Learning (мақсат 625, fetch 938)
+2026-11-29 20:53:59 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:54:00 - arxiv - INFO - Got first page: 100 of 301394 total results
+2026-11-29 20:54:00 - arxiv - INFO - Sleeping: 2.873273 seconds
+2026-11-29 20:54:03 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:54:04 - arxiv - INFO - Sleeping: 2.837598 seconds
+2026-11-29 20:54:07 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:54:09 - arxiv - INFO - Sleeping: 2.795664 seconds
+2026-11-29 20:54:12 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-11-29 20:54:15 - arxiv - INFO - Sleeping: 2.842320 seconds
+2026-11-29 20:54:17 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-11-29 20:54:18 - arxiv - INFO - Sleeping: 2.820556 seconds
+2026-11-29 20:54:21 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-11-29 20:54:22 - arxiv - INFO - Sleeping: 2.721515 seconds
+2026-11-29 20:54:25 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-11-29 20:54:26 - arxiv - INFO - Sleeping: 2.612508 seconds
+2026-11-29 20:54:29 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-11-29 20:54:30 - arxiv - INFO - Sleeping: 2.661004 seconds
+2026-11-29 20:54:33 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-11-29 20:54:34 - arxiv - INFO - Sleeping: 2.629542 seconds
+2026-11-29 20:54:36 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acs.LG&id_list=&sortBy=submittedDate&sortOrder=descending&start=900&max_results=100
+2026-11-29 20:54:38 - collect_arxiv - INFO - ✅ cs.LG: 506 мақала қабылданды
+2026-11-29 20:54:38 - collect_arxiv - INFO - 📚 stat.ML → Machine Learning (мақсат 624, fetch 936)
+2026-11-29 20:54:38 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:54:39 - arxiv - INFO - Got first page: 100 of 82140 total results
+2026-11-29 20:54:39 - arxiv - INFO - Sleeping: 2.867933 seconds
+2026-11-29 20:54:42 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:54:43 - arxiv - INFO - Sleeping: 2.580109 seconds
+2026-11-29 20:54:46 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:54:47 - arxiv - INFO - Sleeping: 2.466346 seconds
+2026-11-29 20:54:49 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-11-29 20:54:51 - arxiv - INFO - Sleeping: 2.359837 seconds
+2026-11-29 20:54:53 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-11-29 20:54:54 - arxiv - INFO - Sleeping: 2.448576 seconds
+2026-11-29 20:54:57 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-11-29 20:54:59 - arxiv - INFO - Sleeping: 2.269883 seconds
+2026-11-29 20:55:01 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-11-29 20:55:10 - arxiv - INFO - Sleeping: 2.429264 seconds
+2026-11-29 20:55:12 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Astat.ML&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-11-29 20:55:14 - collect_arxiv - INFO - ✅ stat.ML: 624 мақала қабылданды
+2026-11-29 20:55:14 - collect_arxiv - INFO - Machine Learning: белгі мақсатына жетті (1277)
+2026-11-29 20:55:14 - collect_arxiv - INFO - 📚 math.AC → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:14 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.AC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:15 - arxiv - INFO - Got first page: 100 of 15700 total results
+2026-11-29 20:55:15 - collect_arxiv - INFO - ✅ math.AC: 37 мақала қабылданды
+2026-11-29 20:55:15 - collect_arxiv - INFO - 📚 math.AG → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:15 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.AG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:16 - arxiv - INFO - Got first page: 100 of 63018 total results
+2026-11-29 20:55:16 - collect_arxiv - INFO - ✅ math.AG: 37 мақала қабылданды
+2026-11-29 20:55:16 - collect_arxiv - INFO - 📚 math.AP → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:16 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.AP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:18 - arxiv - INFO - Got first page: 100 of 80182 total results
+2026-11-29 20:55:18 - collect_arxiv - INFO - ✅ math.AP: 37 мақала қабылданды
+2026-11-29 20:55:18 - collect_arxiv - INFO - 📚 math.AT → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:18 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.AT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:19 - arxiv - INFO - Got first page: 100 of 18866 total results
+2026-11-29 20:55:19 - collect_arxiv - INFO - ✅ math.AT: 37 мақала қабылданды
+2026-11-29 20:55:19 - collect_arxiv - INFO - 📚 math.CA → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:19 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:20 - arxiv - INFO - Got first page: 100 of 26517 total results
+2026-11-29 20:55:20 - collect_arxiv - INFO - ✅ math.CA: 37 мақала қабылданды
+2026-11-29 20:55:20 - collect_arxiv - INFO - 📚 math.CO → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:20 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:21 - arxiv - INFO - Got first page: 100 of 85752 total results
+2026-11-29 20:55:22 - collect_arxiv - INFO - ✅ math.CO: 37 мақала қабылданды
+2026-11-29 20:55:22 - collect_arxiv - INFO - 📚 math.CT → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:22 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:23 - arxiv - INFO - Got first page: 100 of 10840 total results
+2026-11-29 20:55:23 - collect_arxiv - INFO - ✅ math.CT: 37 мақала қабылданды
+2026-11-29 20:55:23 - collect_arxiv - INFO - 📚 math.CV → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:23 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.CV&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:24 - arxiv - INFO - Got first page: 100 of 20697 total results
+2026-11-29 20:55:24 - collect_arxiv - INFO - ✅ math.CV: 37 мақала қабылданды
+2026-11-29 20:55:24 - collect_arxiv - INFO - 📚 math.DG → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:24 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.DG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:25 - arxiv - INFO - Got first page: 100 of 51035 total results
+2026-11-29 20:55:26 - collect_arxiv - INFO - ✅ math.DG: 37 мақала қабылданды
+2026-11-29 20:55:26 - collect_arxiv - INFO - 📚 math.DS → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:26 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.DS&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:27 - arxiv - INFO - Got first page: 100 of 45754 total results
+2026-11-29 20:55:27 - collect_arxiv - INFO - ✅ math.DS: 37 мақала қабылданды
+2026-11-29 20:55:27 - collect_arxiv - INFO - 📚 math.FA → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:27 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.FA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:28 - arxiv - INFO - Got first page: 100 of 38849 total results
+2026-11-29 20:55:28 - collect_arxiv - INFO - ✅ math.FA: 37 мақала қабылданды
+2026-11-29 20:55:28 - collect_arxiv - INFO - 📚 math.GM → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:28 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.GM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:30 - arxiv - INFO - Got first page: 100 of 5171 total results
+2026-11-29 20:55:30 - collect_arxiv - INFO - ✅ math.GM: 37 мақала қабылданды
+2026-11-29 20:55:30 - collect_arxiv - INFO - 📚 math.GN → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:30 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.GN&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:31 - arxiv - INFO - Got first page: 100 of 6247 total results
+2026-11-29 20:55:31 - collect_arxiv - INFO - ✅ math.GN: 37 мақала қабылданды
+2026-11-29 20:55:31 - collect_arxiv - INFO - 📚 math.GR → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:31 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.GR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:32 - arxiv - INFO - Got first page: 100 of 27193 total results
+2026-11-29 20:55:32 - collect_arxiv - INFO - ✅ math.GR: 37 мақала қабылданды
+2026-11-29 20:55:32 - collect_arxiv - INFO - 📚 math.GT → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:32 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.GT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:55:35 - arxiv - INFO - Got first page: 100 of 27010 total results
+2026-11-29 20:55:36 - collect_arxiv - INFO - ✅ math.GT: 37 мақала қабылданды
+2026-11-29 20:55:36 - collect_arxiv - INFO - 📚 math.HO → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:55:36 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.HO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:00 - arxiv - INFO - Got first page: 100 of 4449 total results
+2026-11-29 20:56:01 - collect_arxiv - INFO - ✅ math.HO: 37 мақала қабылданды
+2026-11-29 20:56:01 - collect_arxiv - INFO - 📚 math.KT → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:56:01 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.KT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:11 - arxiv - INFO - Got first page: 100 of 6847 total results
+2026-11-29 20:56:11 - collect_arxiv - INFO - ✅ math.KT: 37 мақала қабылданды
+2026-11-29 20:56:11 - collect_arxiv - INFO - 📚 math.LO → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:56:11 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.LO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:21 - arxiv - INFO - Got first page: 100 of 16518 total results
+2026-11-29 20:56:21 - collect_arxiv - INFO - ✅ math.LO: 37 мақала қабылданды
+2026-11-29 20:56:21 - collect_arxiv - INFO - 📚 math.MG → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:56:21 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.MG&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:23 - arxiv - INFO - Got first page: 100 of 14141 total results
+2026-11-29 20:56:23 - collect_arxiv - INFO - ✅ math.MG: 37 мақала қабылданды
+2026-11-29 20:56:23 - collect_arxiv - INFO - 📚 math.MP → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:56:23 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.MP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:23 - arxiv - INFO - Got empty first page; stopping generation
+2026-11-29 20:56:23 - collect_arxiv - INFO - ✅ math.MP: 0 мақала қабылданды
+2026-11-29 20:56:24 - collect_arxiv - INFO - 📚 math.NT → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:56:24 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.NT&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:32 - arxiv - INFO - Got first page: 100 of 52787 total results
+2026-11-29 20:56:32 - collect_arxiv - INFO - ✅ math.NT: 37 мақала қабылданды
+2026-11-29 20:56:32 - collect_arxiv - INFO - 📚 math.OA → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:56:32 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.OA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:33 - arxiv - INFO - Got first page: 100 of 15046 total results
+2026-11-29 20:56:33 - collect_arxiv - INFO - ✅ math.OA: 37 мақала қабылданды
+2026-11-29 20:56:33 - collect_arxiv - INFO - 📚 math.OC → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:56:33 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.OC&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:35 - arxiv - INFO - Got first page: 100 of 66964 total results
+2026-11-29 20:56:35 - collect_arxiv - INFO - ✅ math.OC: 31 мақала қабылданды
+2026-11-29 20:56:35 - collect_arxiv - INFO - 📚 math.PR → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:56:35 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.PR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:51 - arxiv - INFO - Got first page: 100 of 70531 total results
+2026-11-29 20:56:51 - collect_arxiv - INFO - ✅ math.PR: 30 мақала қабылданды
+2026-11-29 20:56:51 - collect_arxiv - INFO - 📚 math.QA → Mathematics (мақсат 37, fetch 56)
+2026-11-29 20:56:51 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Amath.QA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:53 - arxiv - INFO - Got first page: 100 of 21671 total results
+2026-11-29 20:56:53 - collect_arxiv - INFO - ✅ math.QA: 37 мақала қабылданды
+2026-11-29 20:56:53 - collect_arxiv - INFO - Mathematics: белгі мақсатына жетті (1262)
+2026-11-29 20:56:53 - collect_arxiv - INFO - 📚 physics.med-ph → Medicine (мақсат 1249, fetch 1874)
+2026-11-29 20:56:53 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:56:55 - arxiv - INFO - Got first page: 100 of 9474 total results
+2026-11-29 20:56:55 - arxiv - INFO - Sleeping: 2.715807 seconds
+2026-11-29 20:56:58 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:57:00 - arxiv - INFO - Sleeping: 2.652652 seconds
+2026-11-29 20:57:03 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:57:04 - arxiv - INFO - Sleeping: 2.649189 seconds
+2026-11-29 20:57:07 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-11-29 20:57:08 - arxiv - INFO - Sleeping: 2.665516 seconds
+2026-11-29 20:57:11 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-11-29 20:57:13 - arxiv - INFO - Sleeping: 2.652609 seconds
+2026-11-29 20:57:15 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-11-29 20:57:17 - arxiv - INFO - Sleeping: 2.660785 seconds
+2026-11-29 20:57:20 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-11-29 20:57:22 - arxiv - INFO - Sleeping: 2.641965 seconds
+2026-11-29 20:57:24 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=700&max_results=100
+2026-11-29 20:57:26 - arxiv - INFO - Sleeping: 2.656552 seconds
+2026-11-29 20:57:29 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=800&max_results=100
+2026-11-29 20:57:32 - arxiv - INFO - Sleeping: 2.657215 seconds
+2026-11-29 20:57:34 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=900&max_results=100
+2026-11-29 20:57:37 - arxiv - INFO - Sleeping: 2.557272 seconds
+2026-11-29 20:57:39 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1000&max_results=100
+2026-11-29 20:57:43 - arxiv - INFO - Sleeping: 2.410295 seconds
+2026-11-29 20:57:46 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1100&max_results=100
+2026-11-29 20:57:49 - arxiv - INFO - Sleeping: 2.643740 seconds
+2026-11-29 20:57:51 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.med-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=1200&max_results=100
+2026-11-29 20:57:55 - collect_arxiv - INFO - ✅ physics.med-ph: 1249 мақала қабылданды
+2026-11-29 20:57:55 - collect_arxiv - INFO - 📚 astro-ph.CO → Physics (мақсат 30, fetch 45)
+2026-11-29 20:57:55 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.CO&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:57:56 - arxiv - INFO - Got first page: 100 of 80037 total results
+2026-11-29 20:57:56 - collect_arxiv - INFO - ✅ astro-ph.CO: 30 мақала қабылданды
+2026-11-29 20:57:57 - collect_arxiv - INFO - 📚 astro-ph.EP → Physics (мақсат 30, fetch 45)
+2026-11-29 20:57:57 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.EP&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:57:58 - arxiv - INFO - Got first page: 100 of 36866 total results
+2026-11-29 20:57:58 - collect_arxiv - INFO - ✅ astro-ph.EP: 30 мақала қабылданды
+2026-11-29 20:57:58 - collect_arxiv - INFO - 📚 astro-ph.GA → Physics (мақсат 29, fetch 44)
+2026-11-29 20:57:58 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.GA&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:57:59 - arxiv - INFO - Got first page: 100 of 81595 total results
+2026-11-29 20:58:00 - collect_arxiv - INFO - ✅ astro-ph.GA: 29 мақала қабылданды
+2026-11-29 20:58:00 - collect_arxiv - INFO - 📚 astro-ph.HE → Physics (мақсат 29, fetch 44)
+2026-11-29 20:58:00 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.HE&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:58:01 - arxiv - INFO - Got first page: 100 of 72587 total results
+2026-11-29 20:58:01 - collect_arxiv - INFO - ✅ astro-ph.HE: 29 мақала қабылданды
+2026-11-29 20:58:01 - collect_arxiv - INFO - 📚 astro-ph.IM → Physics (мақсат 29, fetch 44)
+2026-11-29 20:58:01 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.IM&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:58:02 - arxiv - INFO - Got first page: 100 of 38543 total results
+2026-11-29 20:58:02 - collect_arxiv - INFO - ✅ astro-ph.IM: 22 мақала қабылданды
+2026-11-29 20:58:02 - collect_arxiv - INFO - 📚 astro-ph.SR → Physics (мақсат 29, fetch 44)
+2026-11-29 20:58:02 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aastro-ph.SR&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:58:03 - arxiv - INFO - Got first page: 100 of 72284 total results
+2026-11-29 20:58:03 - collect_arxiv - INFO - ✅ astro-ph.SR: 22 мақала қабылданды
+2026-11-29 20:58:03 - collect_arxiv - INFO - 📚 cond-mat.dis-nn → Physics (мақсат 29, fetch 44)
+2026-11-29 20:58:03 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.dis-nn&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:58:04 - arxiv - INFO - Got first page: 100 of 27548 total results
+2026-11-29 20:58:04 - collect_arxiv - INFO - ✅ cond-mat.dis-nn: 29 мақала қабылданды
+2026-11-29 20:58:04 - collect_arxiv - INFO - 📚 cond-mat.mes-hall → Physics (мақсат 29, fetch 44)
+2026-11-29 20:58:04 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.mes-hall&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:58:05 - arxiv - INFO - Got first page: 100 of 104701 total results
+2026-11-29 20:58:05 - collect_arxiv - INFO - ✅ cond-mat.mes-hall: 29 мақала қабылданды
+2026-11-29 20:58:05 - collect_arxiv - INFO - 📚 cond-mat.mtrl-sci → Physics (мақсат 29, fetch 44)
+2026-11-29 20:58:05 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.mtrl-sci&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:58:06 - arxiv - INFO - Got first page: 100 of 114664 total results
+2026-11-29 20:58:06 - collect_arxiv - INFO - ✅ cond-mat.mtrl-sci: 29 мақала қабылданды
+2026-11-29 20:58:06 - collect_arxiv - INFO - 📚 cond-mat.other → Physics (мақсат 29, fetch 44)
+2026-11-29 20:58:06 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.other&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:58:07 - arxiv - INFO - Got first page: 100 of 17670 total results
+2026-11-29 20:58:07 - collect_arxiv - INFO - ✅ cond-mat.other: 29 мақала қабылданды
+2026-11-29 20:58:07 - collect_arxiv - INFO - 📚 cond-mat.quant-gas → Physics (мақсат 29, fetch 44)
+2026-11-29 20:58:07 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Acond-mat.quant-gas&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:58:08 - arxiv - INFO - Got first page: 100 of 25029 total results
+2026-11-29 20:58:08 - collect_arxiv - INFO - ✅ cond-mat.quant-gas: 29 мақала қабылданды
+2026-11-29 20:58:08 - collect_arxiv - INFO - Physics: белгі мақсатына жетті (1255)
+2026-11-29 20:58:08 - collect_arxiv - INFO - 📚 physics.hist-ph → Social Sciences (мақсат 625, fetch 938)
+2026-11-29 20:58:08 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:58:09 - arxiv - INFO - Got first page: 100 of 5792 total results
+2026-11-29 20:58:10 - arxiv - INFO - Sleeping: 2.719483 seconds
+2026-11-29 20:58:12 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:58:14 - arxiv - INFO - Sleeping: 2.704029 seconds
+2026-11-29 20:58:17 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:58:18 - arxiv - INFO - Sleeping: 2.706628 seconds
+2026-11-29 20:58:21 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-11-29 20:58:21 - arxiv - INFO - Sleeping: 2.699329 seconds
+2026-11-29 20:58:24 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-11-29 20:58:25 - arxiv - INFO - Sleeping: 2.707455 seconds
+2026-11-29 20:58:28 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-11-29 20:58:29 - arxiv - INFO - Sleeping: 2.684020 seconds
+2026-11-29 20:58:32 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.hist-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-11-29 20:58:34 - collect_arxiv - INFO - ✅ physics.hist-ph: 625 мақала қабылданды
+2026-11-29 20:58:34 - collect_arxiv - INFO - 📚 physics.soc-ph → Social Sciences (мақсат 624, fetch 936)
+2026-11-29 20:58:34 - arxiv - INFO - Requesting page (first: True, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=0&max_results=100
+2026-11-29 20:58:51 - arxiv - INFO - Got first page: 100 of 26107 total results
+2026-11-29 20:58:51 - arxiv - INFO - Sleeping: 2.745445 seconds
+2026-11-29 20:58:53 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=100&max_results=100
+2026-11-29 20:58:54 - arxiv - INFO - Sleeping: 2.713534 seconds
+2026-11-29 20:58:57 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=200&max_results=100
+2026-11-29 20:58:58 - arxiv - INFO - Sleeping: 2.694525 seconds
+2026-11-29 20:59:00 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=300&max_results=100
+2026-11-29 20:59:01 - arxiv - INFO - Sleeping: 2.659638 seconds
+2026-11-29 20:59:04 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=400&max_results=100
+2026-11-29 20:59:06 - arxiv - INFO - Sleeping: 2.690586 seconds
+2026-11-29 20:59:09 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=500&max_results=100
+2026-11-29 20:59:10 - arxiv - INFO - Sleeping: 2.702883 seconds
+2026-11-29 20:59:12 - arxiv - INFO - Requesting page (first: False, try: 0): https://export.arxiv.org/api/query?search_query=cat%3Aphysics.soc-ph&id_list=&sortBy=submittedDate&sortOrder=descending&start=600&max_results=100
+2026-11-29 20:59:13 - collect_arxiv - INFO - ✅ physics.soc-ph: 624 мақала қабылданды
+2026-11-29 20:59:14 - collect_arxiv - INFO - Теңестіру: 13036 жол индекстелді
+2026-11-29 20:59:14 - collect_arxiv - WARNING - Artificial Intelligence: 625 мақала жетпейді
+2026-11-29 20:59:14 - collect_arxiv - WARNING - Biology: 416 мақала жетпейді
+2026-11-29 20:59:14 - collect_arxiv - WARNING - Chemistry: 466 мақала жетпейді
+2026-11-29 20:59:14 - collect_arxiv - WARNING - Economics: 409 мақала жетпейді
+2026-11-29 20:59:14 - collect_arxiv - WARNING - Education: 242 мақала жетпейді
+2026-11-29 20:59:14 - collect_arxiv - WARNING - Engineering: 76 мақала жетпейді
+2026-11-29 20:59:14 - collect_arxiv - WARNING - Medicine: 376 мақала жетпейді
+2026-11-29 20:59:14 - collect_arxiv - WARNING - Social Sciences: 330 мақала жетпейді
+2026-11-29 20:59:14 - collect_arxiv - INFO - Бар датасет индекстелді: 12060 жол
+2026-11-29 20:59:14 - collect_arxiv - INFO - CSV қайта жазылды: 12060 жол
+2026-11-29 20:59:14 - collect_arxiv - INFO - ==============================================================================
+2026-11-29 20:59:14 - collect_arxiv - INFO - ҚОРЫТЫНДЫ
+2026-11-29 20:59:14 - collect_arxiv - INFO -   Жолдар: 12060
+2026-11-29 20:59:14 - collect_arxiv - INFO -   Уақыт: 11.7 мин
+2026-11-29 20:59:14 - collect_arxiv - INFO -   Жылдамдық: 17.21 жол/сек
+2026-11-29 20:59:14 - collect_arxiv - INFO -   Белгілер бойынша:
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Computer Science            1251 / мақсат 1251
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Artificial Intelligence      626 / мақсат 1251
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Machine Learning            1249 / мақсат 1249
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Biology                      835 / мақсат 1251
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Medicine                     873 / мақсат 1249
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Physics                     1249 / мақсат 1249
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Chemistry                    785 / мақсат 1251
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Engineering                 1173 / мақсат 1249
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Mathematics                 1249 / мақсат 1249
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Social Sciences              919 / мақсат 1249
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Economics                    842 / мақсат 1251
+2026-11-29 20:59:14 - collect_arxiv - INFO -     Education                   1009 / мақсат 1251
+2026-11-29 20:59:14 - collect_arxiv - INFO -   Сүзгі статистикасы: {'fetched': 14876, 'accepted': 13036, 'dup_id': 1836, 'dup_text': 1, 'too_short': 2, 'dup_title': 1}
+2026-11-29 20:59:14 - collect_arxiv - WARNING -   Жетіспейді: {'Artificial Intelligence': 625, 'Biology': 416, 'Chemistry': 466, 'Economics': 409, 'Education': 242, 'Engineering': 76, 'Medicine': 376, 'Social Sciences': 330}
+2026-11-29 20:59:14 - collect_arxiv - INFO - ==============================================================================
+2026-11-29 20:59:14 - collect_arxiv - INFO - Манифест: C:\Projects\SciMeta\backend\data\arxiv_dataset.manifest.json

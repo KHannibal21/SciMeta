@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="flt_title">Сүзгілер</string>
+    <string name="flt_shown">%2$d ішінен %1$d көрсетілді</string>
+    <string name="flt_selected">%d таңдалды</string>
+    <string name="flt_all">Барлығы</string>
+    <string name="flt_categories">Санаттар</string>
+    <string name="flt_search_hint">Санатты табу</string>
+    <string name="flt_select_all">Барлығын таңдау</string>
+    <string name="flt_clear">Тазалау</string>
+    <string name="flt_favorites">Тек таңдаулылар</string>
+    <string name="flt_favorites_sub">Белгіленген мақалалар</string>
+    <string name="flt_with_file">Құжаты бар</string>
+    <string name="flt_with_file_sub">Файл офлайн қолжетімді</string>
+    <string name="flt_reset_all">Барлығын тастау</string>
+    <string name="flt_done">Дайын · %d</string>
+    <string name="flt_no_match">Ештеңе табылмады</string>
+    <string name="flt_open">Сүзгілер</string>
+</resources>

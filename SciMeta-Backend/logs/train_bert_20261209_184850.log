@@ -1,0 +1,21 @@
+2026-12-09 18:48:54 - train_bert - INFO - ✅ Канондық label тәртібі app/nlp/config.py-дан алынды
+2026-12-09 18:48:54 - train_bert - INFO - 📂 Деректер жүктелуде: C:\Projects\SciMeta\backend\data\train_final.csv
+2026-12-09 18:48:54 - train_bert - INFO -    Жолдар: 21465, бағандар: ['text', 'label', 'title', 'abstract', 'authors', 'source', 'source_id', 'published', 'doi', 'url', 'keywords', 'language', 'primary_category', 'text_hash', 'title_hash']
+2026-12-09 18:48:54 - train_bert - INFO -    Ұзындық фильтрінен кейін: 21464
+2026-12-09 18:48:56 - train_bert - INFO -    Дедупликация: -0 → 21464
+2026-12-09 18:48:58 - train_bert - INFO -    Тіл бағаны 'language' қолданылды
+2026-12-09 18:48:58 - train_bert - INFO - 📊 Класс үлестірімі:
+2026-12-09 18:48:58 - train_bert - INFO -    Computer Science           1775
+2026-12-09 18:48:58 - train_bert - INFO -    Artificial Intelligence    1773
+2026-12-09 18:48:58 - train_bert - INFO -    Machine Learning           1791
+2026-12-09 18:48:58 - train_bert - INFO -    Biology                    1794
+2026-12-09 18:48:58 - train_bert - INFO -    Medicine                   1800
+2026-12-09 18:48:58 - train_bert - INFO -    Physics                    1800
+2026-12-09 18:48:58 - train_bert - INFO -    Chemistry                  1788
+2026-12-09 18:48:58 - train_bert - INFO -    Engineering                1755
+2026-12-09 18:48:58 - train_bert - INFO -    Mathematics                1794
+2026-12-09 18:48:58 - train_bert - INFO -    Social Sciences            1800
+2026-12-09 18:48:58 - train_bert - INFO -    Economics                  1800
+2026-12-09 18:48:58 - train_bert - INFO -    Education                  1794
+2026-12-09 18:48:58 - train_bert - INFO - 🌍 Тіл үлестірімі: {'en': 7155, 'ru': 7155, 'kk': 7154}
+2026-12-09 18:48:58 - train_bert - INFO - 🚂 Оқыту: 18244 | 🧪 Валидация: 3220

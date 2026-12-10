@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/empty_block"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/sp_24"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="@string.detail_no_document"
+            android:textAppearance="@style/TextAppearance.SciMeta.Body" />
+    </LinearLayout>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_attach"
+        style="@style/Widget.SciMeta.Button.Ghost"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sp_16"
+        android:layout_marginEnd="@dimen/sp_16"
+        android:layout_marginTop="@dimen/sp_12"
+        android:text="@string/detail_attach_document"
+        app:icon="@drawable/ic_doc" />
+
+    <LinearLayout
+        android:id="@+id/pdf_block"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/sp_16"
+            android:paddingEnd="@dimen/sp_16"
+            android:paddingTop="@dimen/sp_8">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_prev"
+                style="@style/Widget.SciMeta.IconButton"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:contentDescription="@string/detail_prev_page"
+                android:rotation="180"
+                app:icon="@drawable/ic_chevron" />
+
+            <TextView
+                android:id="@+id/page_indicator"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:textAppearance="@style/TextAppearance.SciMeta.Mono" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_next"
+                style="@style/Widget.SciMeta.IconButton"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:contentDescription="@string/detail_next_page"
+                app:icon="@drawable/ic_chevron" />
+        </LinearLayout>
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:scrollbars="vertical"
+            android:scrollbarSize="@dimen/scrollbar_w"
+            android:scrollbarThumbVertical="@drawable/scrollbar_thumb"
+            android:scrollbarTrackVertical="@drawable/scrollbar_track">
+
+            <ImageView
+                android:id="@+id/page_image"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:adjustViewBounds="true"
+                android:padding="@dimen/sp_12"
+                android:contentDescription="@string/detail_tab_document"
+                android:scaleType="fitCenter" />
+        </ScrollView>
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/text_block"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="vertical"
+        android:scrollbarSize="@dimen/scrollbar_w"
+        android:scrollbarThumbVertical="@drawable/scrollbar_thumb"
+        android:scrollbarTrackVertical="@drawable/scrollbar_track"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/text_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="@dimen/sp_20"
+            android:textIsSelectable="true"
+            android:fontFamily="monospace"
+            android:textSize="@dimen/ts_label"
+            android:textColor="?attr/colorOnSurface" />
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Түстер пәнге байланған: әр ғылым саласына өз реңкі -->
+    <color name="flt_computer_science">#4F46E5</color>
+    <color name="flt_artificial_intelligence">#DB2777</color>
+    <color name="flt_machine_learning">#7C3AED</color>
+    <color name="flt_biology">#16A34A</color>
+    <color name="flt_medicine">#DC2626</color>
+    <color name="flt_physics">#2563EB</color>
+    <color name="flt_chemistry">#D97706</color>
+    <color name="flt_engineering">#0D9488</color>
+    <color name="flt_mathematics">#0891B2</color>
+    <color name="flt_social_sciences">#EA580C</color>
+    <color name="flt_economics">#CA8A04</color>
+    <color name="flt_education">#65A30D</color>
+    <color name="flt_environmental_science">#059669</color>
+    <color name="flt_psychology">#9333EA</color>
+    <color name="flt_unknown">#6366F1</color>
+
+    <color name="flt_accent">#4F46E5</color>
+    <color name="flt_on_accent">#FFFFFF</color>
+    <color name="flt_handle">#33808A9E</color>
+    <color name="flt_badge_bg">#1F4F46E5</color>
+    <color name="flt_scroll_thumb">#664F46E5</color>
+    <color name="flt_scroll_track">#14808A9E</color>
+    <color name="flt_divider">#1F808A9E</color>
+</resources>

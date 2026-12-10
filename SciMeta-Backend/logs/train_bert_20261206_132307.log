@@ -1,0 +1,37 @@
+2026-12-06 13:23:16 - train_bert - INFO - ✅ Канондық label тәртібі app/nlp/config.py-дан алынды
+2026-12-06 13:23:16 - train_bert - INFO - ========================================================================
+2026-12-06 13:23:16 - train_bert - INFO - 🖥️  Жүйе
+2026-12-06 13:23:16 - train_bert - INFO -    Python: 3.11.9
+2026-12-06 13:23:16 - train_bert - INFO -    RAM: 15.2 GB (қолжетімді 5.1 GB)
+2026-12-06 13:23:16 - train_bert - INFO -    PyTorch: 2.14.1+cu126
+2026-12-06 13:23:17 - train_bert - INFO -    GPU: NVIDIA GeForce RTX 3050 6GB Laptop GPU (6.0 GB VRAM, sm_86)
+2026-12-06 13:23:17 - train_bert - INFO -    CUDA: 12.6
+2026-12-06 13:23:17 - train_bert - INFO -    transformers: 5.24.0
+2026-12-06 13:23:17 - train_bert - INFO - ========================================================================
+2026-12-06 13:23:17 - train_bert - INFO - 🎲 Seed: 42
+2026-12-06 13:23:17 - train_bert - INFO - ⚙️  Авто-тюнинг:
+2026-12-06 13:23:17 - train_bert - INFO -    batch=4 × accum=8 (effective 32)
+2026-12-06 13:23:17 - train_bert - INFO -    max_length=256, precision=bf16, grad_checkpointing=True
+2026-12-06 13:23:17 - train_bert - INFO -    dataloader_workers=0
+2026-12-06 13:23:17 - train_bert - INFO - 📁 Шығыс директориясы: C:\Projects\SciMeta\backend\models\bert_classifier
+2026-12-06 13:23:17 - train_bert - INFO - 📂 Деректер жүктелуде: data\train_final.csv
+2026-12-06 13:23:17 - train_bert - INFO -    Жолдар: 21465, бағандар: ['text', 'label', 'title', 'abstract', 'authors', 'source', 'source_id', 'published', 'doi', 'url', 'keywords', 'language', 'primary_category', 'text_hash', 'title_hash']
+2026-12-06 13:23:18 - train_bert - INFO -    Ұзындық фильтрінен кейін: 21464
+2026-12-06 13:23:19 - train_bert - INFO -    Дедупликация: -0 → 21464
+2026-12-06 13:23:20 - train_bert - INFO -    Тіл бағаны 'language' қолданылды
+2026-12-06 13:23:20 - train_bert - INFO - 📊 Класс үлестірімі:
+2026-12-06 13:23:20 - train_bert - INFO -    Computer Science           1775
+2026-12-06 13:23:20 - train_bert - INFO -    Artificial Intelligence    1773
+2026-12-06 13:23:20 - train_bert - INFO -    Machine Learning           1791
+2026-12-06 13:23:20 - train_bert - INFO -    Biology                    1794
+2026-12-06 13:23:20 - train_bert - INFO -    Medicine                   1800
+2026-12-06 13:23:20 - train_bert - INFO -    Physics                    1800
+2026-12-06 13:23:20 - train_bert - INFO -    Chemistry                  1788
+2026-12-06 13:23:20 - train_bert - INFO -    Engineering                1755
+2026-12-06 13:23:20 - train_bert - INFO -    Mathematics                1794
+2026-12-06 13:23:20 - train_bert - INFO -    Social Sciences            1800
+2026-12-06 13:23:20 - train_bert - INFO -    Economics                  1800
+2026-12-06 13:23:20 - train_bert - INFO -    Education                  1794
+2026-12-06 13:23:20 - train_bert - INFO - 🌍 Тіл үлестірімі: {'en': 7155, 'ru': 7155, 'kk': 7154}
+2026-12-06 13:23:20 - train_bert - INFO - 🚂 Оқыту: 18244 | 🧪 Валидация: 3220
+2026-12-06 13:23:20 - train_bert - INFO - 🔍 --dry-run: деректер жарамды, оқыту өткізілді

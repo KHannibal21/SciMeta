@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Статьи{% endblock %}
+{% block content %}
+<h1>Статьи <small>{{ total }}</small></h1>
+<form class="filters" method="get">
+  <input name="q" value="{{ q }}" placeholder="заголовок или файл">
+  <select name="scope">
+    <option value="all" {{ 'selected' if scope=='all' }}>активные</option>
+    <option value="public" {{ 'selected' if scope=='public' }}>публичные</option>
+    <option value="private" {{ 'selected' if scope=='private' }}>приватные</option>
+    <option value="deleted" {{ 'selected' if scope=='deleted' }}>удалённые</option>
+  </select>
+  <input name="owner" value="{{ owner or '' }}" placeholder="owner id" size="6">
+  <button class="btn sm">Найти</button>
+</form>
+
+<div class="card">
+<table class="rows hover">
+  <thead><tr><th>ID</th><th>Заголовок</th><th>Категория</th><th>Владелец</th><th>Создана</th><th></th></tr></thead>
+  {% for r in rows %}
+  <tr>
+    <td class="mono dim">{{ r.p.id }}</td>
+    <td><a href="/admin/publications/{{ r.p.id }}">{{ (r.p.title or r.p.filename)[:56] }}</a></td>
+    <td class="sm">{{ (r.md.get('classification') or {}).get('label', '—') }}</td>
+    <td class="sm">{{ 'public' if r.p.owner_id is none else owner_map.get(r.p.owner_id, r.p.owner_id) }}</td>
+    <td class="sm dim">{{ r.p.created_at.strftime('%d.%m.%Y') }}</td>
+    <td>{% if r.p.deleted_at %}<span class="pill err">del</span>{% endif %}</td>
+  </tr>
+  {% else %}<tr><td colspan="6" class="dim">Ничего не найдено</td></tr>{% endfor %}
+</table>
+</div>
+
+{% if pages > 1 %}
+<div class="pager">
+  {% if page > 1 %}<a href="?q={{ q }}&scope={{ scope }}&page={{ page-1 }}">← назад</a>{% endif %}
+  <span>{{ page }} / {{ pages }}</span>
+  {% if page < pages %}<a href="?q={{ q }}&scope={{ scope }}&page={{ page+1 }}">вперёд →</a>{% endif %}
+</div>
+{% endif %}
+{% endblock %}

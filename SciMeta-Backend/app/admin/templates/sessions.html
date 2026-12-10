@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Сессии{% endblock %}
+{% block content %}
+<h1>Активные admin-сессии</h1>
+<div class="card">
+<table class="rows hover">
+  <thead><tr><th>ID</th><th>Админ</th><th>IP</th><th>Создана</th><th>Истекает</th><th></th></tr></thead>
+  {% for s in rows %}
+  <tr>
+    <td class="mono dim">{{ s.id }}</td>
+    <td>{{ users.get(s.user_id, s.user_id) }}</td>
+    <td class="mono sm">{{ s.ip or '—' }}</td>
+    <td class="sm dim">{{ s.created_at.strftime('%d.%m %H:%M') }}</td>
+    <td class="sm dim">{{ s.expires_at.strftime('%d.%m %H:%M') }}</td>
+    <td>
+      <form method="post" action="/admin/sessions/{{ s.id }}/revoke" data-confirm="Закрыть сессию?">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <button class="btn warn xs">Закрыть</button>
+      </form>
+    </td>
+  </tr>
+  {% else %}<tr><td colspan="6" class="dim">Пусто</td></tr>{% endfor %}
+</table>
+</div>
+{% endblock %}

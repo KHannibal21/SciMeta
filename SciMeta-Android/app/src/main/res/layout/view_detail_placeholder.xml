@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/placeholder_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/sp_32">
+
+    <ImageView
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_empty_atlas" />
+
+    <TextView
+        android:id="@+id/placeholder_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_16"
+        android:text="@string/detail_pane_placeholder_title"
+        android:textAppearance="@style/TextAppearance.SciMeta.Headline" />
+
+    <TextView
+        android:id="@+id/placeholder_body"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/sp_8"
+        android:gravity="center"
+        android:text="@string/detail_pane_placeholder_body"
+        android:textAppearance="@style/TextAppearance.SciMeta.Body" />
+</LinearLayout>

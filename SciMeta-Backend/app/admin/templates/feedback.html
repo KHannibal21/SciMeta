@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Отзывы{% endblock %}
+{% block content %}
+<h1>Исправления категорий <small>{{ total }}</small></h1>
+<div class="card">
+<table class="rows hover">
+  <thead><tr><th>ID</th><th>Статья</th><th>Было</th><th>Стало</th><th>Автор</th><th>Дата</th><th></th></tr></thead>
+  {% for f in rows %}
+  <tr>
+    <td class="mono dim">{{ f.id }}</td>
+    <td><a href="/admin/publications/{{ f.publication_id }}">#{{ f.publication_id }}</a></td>
+    <td class="sm dim">{{ f.original_label or '—' }}</td>
+    <td class="sm"><b>{{ f.corrected_label }}</b></td>
+    <td class="sm dim">{{ f.owner_id or '—' }}</td>
+    <td class="sm dim">{{ f.created_at.strftime('%d.%m %H:%M') }}</td>
+    <td>
+      <form method="post" action="/admin/feedback/{{ f.id }}/delete" data-confirm="Удалить исправление?">
+        <input type="hidden" name="csrf" value="{{ csrf }}">
+        <button class="btn danger xs">×</button>
+      </form>
+    </td>
+  </tr>
+  {% else %}<tr><td colspan="7" class="dim">Пусто</td></tr>{% endfor %}
+</table>
+</div>
+{% if pages > 1 %}
+<div class="pager">
+  {% if page > 1 %}<a href="?page={{ page-1 }}">← назад</a>{% endif %}
+  <span>{{ page }} / {{ pages }}</span>
+  {% if page < pages %}<a href="?page={{ page+1 }}">вперёд →</a>{% endif %}
+</div>
+{% endif %}
+{% endblock %}

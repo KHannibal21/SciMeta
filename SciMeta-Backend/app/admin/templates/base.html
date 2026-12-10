@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Admin{% endblock %} · SciMeta</title>
+<link rel="stylesheet" href="/admin/static/admin.css">
+</head>
+<body>
+{% if admin %}
+<div class="layout">
+  <aside class="side">
+    <div class="brand">Sci<span>Meta</span><small>admin</small></div>
+    <nav>
+      <a href="/admin/dashboard">Обзор</a>
+      <a href="/admin/users">Пользователи</a>
+      <a href="/admin/publications">Статьи</a>
+      <a href="/admin/feedback">Отзывы</a>
+      <a href="/admin/sessions">Сессии</a>
+      <a href="/admin/audit">Журнал</a>
+      <a href="/admin/system">Система</a>
+    </nav>
+    <form method="post" action="/admin/logout" class="logout">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <div class="who">{{ admin.email }}</div>
+      <button class="btn ghost sm">Выйти</button>
+    </form>
+  </aside>
+  <main>
+    {% if msg %}<div class="flash {{ kind }}">{{ msg }}</div>{% endif %}
+    {% block content %}{% endblock %}
+  </main>
+</div>
+{% else %}
+  {% if msg %}<div class="flash {{ kind }} center">{{ msg }}</div>{% endif %}
+  {% block anon %}{% endblock %}
+{% endif %}
+<script>
+document.querySelectorAll('form[data-confirm]').forEach(function(f){
+  f.addEventListener('submit', function(e){
+    if(!confirm(f.dataset.confirm)) e.preventDefault();
+  });
+});
+document.querySelectorAll('[data-toggle]').forEach(function(b){
+  b.addEventListener('click', function(){
+    var t = document.getElementById(b.dataset.toggle);
+    if(t) t.classList.toggle('open');
+  });
+});
+</script>
+</body>
+</html>

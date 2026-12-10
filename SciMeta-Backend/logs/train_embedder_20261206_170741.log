@@ -1,0 +1,399 @@
+2026-12-06 17:07:55 - train_embedder - INFO - 🎮 NVIDIA GeForce RTX 3050 6GB Laptop GPU (6.0 GB)
+2026-12-06 17:07:55 - train_embedder - INFO - 📂 train_final_wide.csv: 12060 жол, 24 баған
+2026-12-06 17:07:55 - train_embedder - INFO -    Бағандар: {'en': 'text', 'ru': 'text_ru', 'kk': 'text_kk'}
+2026-12-06 17:07:55 - train_embedder - INFO - ✅ Толық параллель: 7140 мақала
+2026-12-06 17:07:55 - train_embedder - INFO - 🚂 Train: 6426 мақала | 🧪 Val: 714
+2026-12-06 17:07:56 - train_embedder - INFO - 🔗 Жұптар: 38556 (6 бағыт × мақала)
+2026-12-06 17:07:56 - train_embedder - INFO - 📥 Модель: intfloat/multilingual-e5-small
+2026-12-06 17:07:56 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/intfloat/multilingual-e5-small "HTTP/1.1 200 OK"
+2026-12-06 17:07:57 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/config_sentence_transformers.json "HTTP/1.1 404 Not Found"
+2026-12-06 17:07:57 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-06 17:07:57 - sentence_transformers.base.model - INFO - Loading SentenceTransformer model from intfloat/multilingual-e5-small.
+2026-12-06 17:07:57 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/config_sentence_transformers.json "HTTP/1.1 404 Not Found"
+2026-12-06 17:07:58 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/intfloat/multilingual-e5-small/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-06 17:07:59 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/intfloat/multilingual-e5-small/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-06 17:08:01 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/intfloat/multilingual-e5-small "HTTP/1.1 200 OK"
+2026-12-06 17:08:02 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-06 17:08:04 - train_embedder - INFO - 📐 Бастапқы кросс-лингва сапасы (дообучениеге дейін)
+2026-12-06 17:08:04 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset:
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 99.86%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 99.86%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.29%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.83%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.93%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 49.93%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.44%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.58%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.65%
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 0.9991
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9955
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9933
+2026-12-06 17:08:14 - train_embedder - WARNING -    en2rukk baseline сәтсіз: float() argument must be a string or a real number, not 'dict'
+2026-12-06 17:08:14 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the kk2enru dataset:
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 99.30%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 99.58%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 99.58%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 99.72%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 99.30%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 65.73%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.64%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.90%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 49.65%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 98.60%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.09%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.51%
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 0.9946
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9903
+2026-12-06 17:08:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9859
+2026-12-06 17:08:24 - train_embedder - WARNING -    kk2enru baseline сәтсіз: float() argument must be a string or a real number, not 'dict'
+2026-12-06 17:08:24 - sentence_transformers.base.training_args - WARNING - The `warmup_ratio` argument is deprecated in Transformers v5+, and will also be removed from Sentence Transformers once support for Transformers v4 is dropped. Since you're using Transformers v5+, please use `warmup_steps` (as a float) to specify the warmup ratio instead.
+2026-12-06 17:08:25 - train_embedder - INFO - 🎯 Дообучение басталды (1204 қадам/эпоха)
+2026-12-06 17:10:42 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 0.16597510373443983 after 200 steps:
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.53%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.92%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.96%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.79%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.79%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.79%
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9984
+2026-12-06 17:10:47 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9979
+2026-12-06 17:10:47 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-200
+2026-12-06 17:10:47 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-200
+2026-12-06 17:13:04 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 0.33195020746887965 after 400 steps:
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.53%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.94%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.97%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.79%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.86%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.86%
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9987
+2026-12-06 17:13:10 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9983
+2026-12-06 17:13:10 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-400
+2026-12-06 17:13:10 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-400
+2026-12-06 17:15:28 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 0.4979253112033195 after 600 steps:
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.48%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.89%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.94%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.72%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.72%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.72%
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9978
+2026-12-06 17:15:33 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9975
+2026-12-06 17:15:33 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-600
+2026-12-06 17:15:33 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-600
+2026-12-06 17:17:52 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 0.6639004149377593 after 800 steps:
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.57%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.94%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.97%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.86%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.86%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.86%
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9989
+2026-12-06 17:17:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9987
+2026-12-06 17:17:57 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-800
+2026-12-06 17:17:57 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-800
+2026-12-06 17:20:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 0.8298755186721992 after 1000 steps:
+2026-12-06 17:20:23 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:20:23 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.53%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.94%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.97%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.79%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.86%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.86%
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9987
+2026-12-06 17:20:24 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9983
+2026-12-06 17:20:24 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-1000
+2026-12-06 17:20:24 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-1000
+2026-12-06 17:22:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 0.995850622406639 after 1200 steps:
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.48%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.89%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.94%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.72%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.72%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.72%
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9978
+2026-12-06 17:22:55 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9973
+2026-12-06 17:22:55 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-1200
+2026-12-06 17:22:55 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-1200
+2026-12-06 17:25:19 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 1.161825726141079 after 1400 steps:
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.53%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.92%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.96%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.79%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.79%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.79%
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9984
+2026-12-06 17:25:26 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9980
+2026-12-06 17:25:26 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-1400
+2026-12-06 17:25:26 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-1400
+2026-12-06 17:27:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 1.3278008298755186 after 1600 steps:
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.48%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.89%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.96%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.72%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.72%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.79%
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9981
+2026-12-06 17:27:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9974
+2026-12-06 17:27:54 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-1600
+2026-12-06 17:27:54 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-1600
+2026-12-06 17:30:11 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 1.4937759336099585 after 1800 steps:
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.53%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.92%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.96%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.79%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.79%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.79%
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9984
+2026-12-06 17:30:17 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9980
+2026-12-06 17:30:17 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-1800
+2026-12-06 17:30:17 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-1800
+2026-12-06 17:32:34 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 1.6597510373443982 after 2000 steps:
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.43%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.89%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.96%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.65%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.72%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.79%
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9979
+2026-12-06 17:32:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9970
+2026-12-06 17:32:40 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-2000
+2026-12-06 17:32:40 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-2000
+2026-12-06 17:34:57 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 1.8257261410788381 after 2200 steps:
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.48%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.92%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.96%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.72%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.79%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.79%
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9982
+2026-12-06 17:35:03 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9976
+2026-12-06 17:35:03 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-2200
+2026-12-06 17:35:03 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-2200
+2026-12-06 17:37:20 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 1.991701244813278 after 2400 steps:
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.48%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.89%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.96%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.72%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.72%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.79%
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9980
+2026-12-06 17:37:25 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9973
+2026-12-06 17:37:25 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-2400
+2026-12-06 17:37:25 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-2400
+2026-12-06 17:37:34 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset in epoch 2.0 after 2410 steps:
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.48%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.89%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.96%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.72%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.72%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.79%
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9980
+2026-12-06 17:37:40 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9973
+2026-12-06 17:37:40 - sentence_transformers.base.trainer - INFO - Saving model checkpoint to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-2410
+2026-12-06 17:37:40 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder\checkpoints\checkpoint-2410
+2026-12-06 17:37:42 - train_embedder - INFO - 📊 Қорытынды кросс-лингва сапасы
+2026-12-06 17:37:42 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the en2rukk dataset:
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 100.00%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 100.00%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 100.00%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 100.00%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 100.00%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.48%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.89%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.96%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 50.00%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.72%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.72%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.79%
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 1.0000
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9980
+2026-12-06 17:37:48 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9973
+2026-12-06 17:37:49 - train_embedder - WARNING -    en2rukk сәтсіз: float() argument must be a string or a real number, not 'dict'
+2026-12-06 17:37:49 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Information Retrieval Evaluation of the model on the kk2enru dataset:
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Queries: 714
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Corpus: 1428
+
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Score-Function: cosine
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@1: 99.58%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@3: 99.58%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@5: 99.58%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Accuracy@10: 99.58%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@1: 99.58%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@3: 66.34%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@5: 39.80%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Precision@10: 19.90%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@1: 49.79%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@3: 99.51%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@5: 99.51%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - Recall@10: 99.51%
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MRR@10: 0.9958
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - NDCG@10: 0.9953
+2026-12-06 17:37:54 - sentence_transformers.sentence_transformer.evaluation.information_retrieval - INFO - MAP@100: 0.9952
+2026-12-06 17:37:54 - train_embedder - WARNING -    kk2enru сәтсіз: float() argument must be a string or a real number, not 'dict'
+2026-12-06 17:37:54 - sentence_transformers.base.model - INFO - Saving model to C:\Projects\SciMeta\backend\models\embedder
+2026-12-06 17:37:55 - train_embedder - INFO - 💾 Модель сақталды: C:\Projects\SciMeta\backend\models\embedder
+2026-12-06 17:37:55 - train_embedder - INFO - ========================================================================
+2026-12-06 17:37:55 - train_embedder - INFO - ✅ Аяқталды: 30.0 мин
+2026-12-06 17:37:55 - train_embedder - INFO -    en→ru/kk: 0.0000 → 0.0000
+2026-12-06 17:37:55 - train_embedder - INFO -    kk→en/ru: 0.0000 → 0.0000
+2026-12-06 17:37:55 - train_embedder - INFO - ⚠️  Backend осы модельді жүктеуі керек: C:\Projects\SciMeta\backend\models\embedder
+2026-12-06 17:37:55 - train_embedder - INFO - ⚠️  Префикстер: anchor='query: ', positive='passage: '
+2026-12-06 17:37:55 - train_embedder - INFO - ========================================================================

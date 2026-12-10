@@ -1,0 +1,52 @@
+2026-11-29 21:31:29 - translate_local - INFO - 📥 Модель жүктелуде: facebook/nllb-200-distilled-600M (cuda)
+2026-11-29 21:31:30 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M "HTTP/1.1 200 OK"
+2026-11-29 21:31:30 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 21:31:30 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-29 21:31:30 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/nllb-200-distilled-600M/f8d333a098d19b4fd9a8b18f94170487ad3f821d/config.json?%2Ffacebook%2Fnllb-200-distilled-600M%2Fresolve%2Ff8d333a098d19b4fd9a8b18f94170487ad3f821d%2Fconfig.json=&etag=%2291ba54326eccfdb17a06a7d110df3d71f39b84b8%22 "HTTP/1.1 200 OK"
+2026-11-29 21:31:30 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/facebook/nllb-200-distilled-600M/f8d333a098d19b4fd9a8b18f94170487ad3f821d/config.json?%2Ffacebook%2Fnllb-200-distilled-600M%2Fresolve%2Ff8d333a098d19b4fd9a8b18f94170487ad3f821d%2Fconfig.json=&etag=%2291ba54326eccfdb17a06a7d110df3d71f39b84b8%22 "HTTP/1.1 200 OK"
+2026-11-29 21:31:31 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 21:31:31 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/nllb-200-distilled-600M/f8d333a098d19b4fd9a8b18f94170487ad3f821d/tokenizer_config.json?%2Ffacebook%2Fnllb-200-distilled-600M%2Fresolve%2Ff8d333a098d19b4fd9a8b18f94170487ad3f821d%2Ftokenizer_config.json=&etag=%22742aa330eae62f661fe28ff3fdd1d216d1481294%22 "HTTP/1.1 200 OK"
+2026-11-29 21:31:31 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/facebook/nllb-200-distilled-600M/f8d333a098d19b4fd9a8b18f94170487ad3f821d/tokenizer_config.json?%2Ffacebook%2Fnllb-200-distilled-600M%2Fresolve%2Ff8d333a098d19b4fd9a8b18f94170487ad3f821d%2Ftokenizer_config.json=&etag=%22742aa330eae62f661fe28ff3fdd1d216d1481294%22 "HTTP/1.1 200 OK"
+2026-11-29 21:31:31 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-29 21:31:31 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-29 21:31:31 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/sentencepiece.bpe.model "HTTP/1.1 302 Found"
+2026-11-29 21:31:32 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M/xet-read-token/f8d333a098d19b4fd9a8b18f94170487ad3f821d "HTTP/1.1 200 OK"
+2026-11-29 21:31:40 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/tokenizer.json "HTTP/1.1 302 Found"
+2026-11-29 21:31:48 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-11-29 21:31:48 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 21:31:49 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/nllb-200-distilled-600M/f8d333a098d19b4fd9a8b18f94170487ad3f821d/special_tokens_map.json?%2Ffacebook%2Fnllb-200-distilled-600M%2Fresolve%2Ff8d333a098d19b4fd9a8b18f94170487ad3f821d%2Fspecial_tokens_map.json=&etag=%2202fba84e401dd2017999a39cac2c1278591c3a03%22 "HTTP/1.1 200 OK"
+2026-11-29 21:31:49 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/facebook/nllb-200-distilled-600M/f8d333a098d19b4fd9a8b18f94170487ad3f821d/special_tokens_map.json?%2Ffacebook%2Fnllb-200-distilled-600M%2Fresolve%2Ff8d333a098d19b4fd9a8b18f94170487ad3f821d%2Fspecial_tokens_map.json=&etag=%2202fba84e401dd2017999a39cac2c1278591c3a03%22 "HTTP/1.1 200 OK"
+2026-11-29 21:31:49 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-11-29 21:31:51 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M "HTTP/1.1 200 OK"
+2026-11-29 21:31:52 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M "HTTP/1.1 200 OK"
+2026-11-29 21:31:56 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/model.safetensors "HTTP/1.1 404 Not Found"
+2026-11-29 21:31:57 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-11-29 21:31:57 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/pytorch_model.bin "HTTP/1.1 302 Found"
+2026-11-29 21:36:22 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-11-29 21:36:23 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M "HTTP/1.1 200 OK"
+2026-11-29 21:36:23 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M/commits/main "HTTP/1.1 200 OK"
+2026-11-29 21:36:23 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M/discussions?p=0 "HTTP/1.1 200 OK"
+2026-11-29 21:36:23 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M/commits/refs%2Fpr%2F45 "HTTP/1.1 200 OK"
+2026-11-29 21:36:24 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/refs%2Fpr%2F45/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-11-29 21:36:24 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/refs%2Fpr%2F45/model.safetensors "HTTP/1.1 302 Found"
+2026-11-29 21:36:24 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/facebook/nllb-200-distilled-600M/xet-read-token/a3e77be725cf30383f1faeb8d2f0b0ea98ac554e "HTTP/1.1 200 OK"
+2026-11-29 21:36:25 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/facebook/nllb-200-distilled-600M/resolve/f8d333a098d19b4fd9a8b18f94170487ad3f821d/generation_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-29 21:36:25 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/facebook/nllb-200-distilled-600M/f8d333a098d19b4fd9a8b18f94170487ad3f821d/generation_config.json?%2Ffacebook%2Fnllb-200-distilled-600M%2Fresolve%2Ff8d333a098d19b4fd9a8b18f94170487ad3f821d%2Fgeneration_config.json=&etag=%224c6d168201607a22255bee55a6ed092b0e3ed7a1%22 "HTTP/1.1 200 OK"
+2026-11-29 21:36:25 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/facebook/nllb-200-distilled-600M/f8d333a098d19b4fd9a8b18f94170487ad3f821d/generation_config.json?%2Ffacebook%2Fnllb-200-distilled-600M%2Fresolve%2Ff8d333a098d19b4fd9a8b18f94170487ad3f821d%2Fgeneration_config.json=&etag=%224c6d168201607a22255bee55a6ed092b0e3ed7a1%22 "HTTP/1.1 200 OK"
+2026-11-29 21:36:30 - translate_local - INFO - ✅ Модель дайын (300.9 с)
+2026-11-29 21:36:30 - translate_local - INFO - 🎮 NVIDIA GeForce RTX 3050 6GB Laptop GPU (6.0 GB)
+2026-11-29 21:36:30 - translate_local - INFO - ============================================================================
+2026-11-29 21:36:30 - translate_local - INFO - 🌍 RU (rus_Cyrl)
+2026-11-29 21:36:30 - translate_local - INFO - ============================================================================
+2026-11-29 21:36:30 - translate_local - INFO - 📂 Бар шығыс: ok=0
+2026-11-29 21:36:30 - translate_local - INFO - 📋 [ru] Жоспар: 100 жол
+2026-11-29 21:38:06 - translate_local - INFO - ⏱️ 0.96 с/жол → қалғаны ~0 мин
+2026-11-29 21:38:06 - translate_local - INFO - ✅ [ru] 100 жол, 1.6 мин, статус: {'ok': 100, 'partial': 0, 'fallback': 0}
+2026-11-29 21:38:06 - translate_local - INFO - ============================================================================
+2026-11-29 21:38:06 - translate_local - INFO - 🌍 KK (kaz_Cyrl)
+2026-11-29 21:38:06 - translate_local - INFO - ============================================================================
+2026-11-29 21:38:06 - translate_local - INFO - 📂 Бар шығыс: ok=0
+2026-11-29 21:38:06 - translate_local - INFO - 📋 [kk] Жоспар: 100 жол
+2026-11-29 21:39:37 - translate_local - INFO - ⏱️ 0.91 с/жол → қалғаны ~0 мин
+2026-11-29 21:39:37 - translate_local - INFO - ✅ [kk] 100 жол, 1.5 мин, статус: {'ok': 100, 'partial': 0, 'fallback': 0}
+2026-11-29 21:39:37 - translate_local - INFO - 📋 Манифест: C:\Projects\SciMeta\backend\data\translated\arxiv_dataset_local.manifest.json

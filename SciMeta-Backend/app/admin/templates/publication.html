@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block title %}#{{ p.id }}{% endblock %}
+{% block content %}
+<h1>{{ (p.title or p.filename)[:70] }} <small>#{{ p.id }}</small></h1>
+<p class="sub">{{ p.filename }} · {{ p.created_at.strftime('%d.%m.%Y %H:%M') }}
+  {% if p.deleted_at %}· <span class="pill err">удалена {{ p.deleted_at.strftime('%d.%m.%Y') }}</span>{% endif %}</p>
+
+<div class="grid two">
+  <div class="card">
+    <h2>Правка</h2>
+    <form method="post" action="/admin/publications/{{ p.id }}/update">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <label>Заголовок<input name="title" value="{{ p.title or '' }}"></label>
+      <label>Категория<input name="category" value="{{ (md.get('classification') or {}).get('label','') }}"></label>
+      <label>Владелец
+        <select name="owner_id">
+          <option value="">— публичная —</option>
+          {% for uid, email in users %}
+          <option value="{{ uid }}" {{ 'selected' if p.owner_id == uid }}>{{ email }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <button class="btn">Сохранить</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2>Метаданные</h2>
+    <table class="kv">
+      <tr><td>Год</td><td>{{ md.get('year') or '—' }}</td></tr>
+      <tr><td>Язык</td><td>{{ md.get('language') or '—' }}</td></tr>
+      <tr><td>DOI</td><td class="mono sm">{{ md.get('doi') or '—' }}</td></tr>
+      <tr><td>Авторы</td><td class="sm">{{ (md.get('authors') or [])|join(', ') or '—' }}</td></tr>
+      <tr><td>Ссылок</td><td>{{ md.get('num_references', 0) }}</td></tr>
+      <tr><td>Embedding</td><td>{{ (p.embedding_json|length) if p.embedding_json else 0 }} байт</td></tr>
+      <tr><td>ML</td><td class="mono sm">{{ md.get('ml_version','—') }}</td></tr>
+    </table>
+    <h2>Действия</h2>
+    {% if p.deleted_at %}
+    <form method="post" action="/admin/publications/{{ p.id }}/restore">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <button class="btn">Восстановить</button>
+    </form>
+    {% else %}
+    <form method="post" action="/admin/publications/{{ p.id }}/delete"
+          data-confirm="Пометить статью удалённой?">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <button class="btn warn">Мягкое удаление</button>
+    </form>
+    {% endif %}
+    <form method="post" action="/admin/publications/{{ p.id }}/delete"
+          data-confirm="УДАЛИТЬ БЕЗВОЗВРАТНО вместе с отзывами?">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      <input type="hidden" name="hard" value="on">
+      <button class="btn danger">Удалить навсегда</button>
+    </form>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Аннотация</h2>
+  <p class="body">{{ md.get('abstract') or '—' }}</p>
+  <h2>Текст (первые 4000 символов)</h2>
+  <pre class="preview">{{ text_preview }}</pre>
+  <h2>JSON</h2>
+  <pre class="preview tall">{{ md_pretty }}</pre>
+</div>
+{% endblock %}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/publicationsFragment" android:icon="@drawable/ic_publications" android:title="@string/nav_publications" />
+    <item android:id="@+id/uploadFragment" android:icon="@drawable/ic_upload" android:title="@string/nav_upload" />
+    <item android:id="@+id/statsFragment" android:icon="@drawable/ic_stats" android:title="@string/nav_stats" />
+    <item android:id="@+id/settingsFragment" android:icon="@drawable/ic_settings" android:title="@string/nav_settings" />
+</menu>

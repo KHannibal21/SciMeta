@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Обзор{% endblock %}
+{% block content %}
+<h1>Обзор</h1>
+<div class="grid kpi">
+  <div class="card k"><b>{{ stats.users }}</b><span>пользователей</span><i>{{ stats.admins }} админ · {{ stats.blocked }} заблок.</i></div>
+  <div class="card k"><b>{{ stats.pubs }}</b><span>статей</span><i>{{ stats.private }} приватных · {{ stats.deleted }} удалено</i></div>
+  <div class="card k"><b>{{ stats.feedback }}</b><span>исправлений</span></div>
+  <div class="card k"><b>{{ stats.sessions }}</b><span>admin-сессий</span></div>
+</div>
+
+<div class="grid two">
+  <div class="card">
+    <h2>База данных</h2>
+    <table class="kv">
+      <tr><td>Файл</td><td class="mono">{{ health.db_file }}</td></tr>
+      <tr><td>Размер</td><td>{{ health.size_mb }} MB</td></tr>
+      <tr><td>Journal</td><td>{{ health.journal_mode }}</td></tr>
+      <tr><td>Integrity</td><td><span class="pill {{ 'ok' if health.ok else 'err' }}">{{ health.integrity }}</span></td></tr>
+      <tr><td>FTS5 / JSON1</td><td>{{ health.fts5 }} / {{ health.json1 }}</td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h2>Последние действия</h2>
+    <table class="rows">
+      {% for a in recent_audit %}
+      <tr><td class="mono sm">{{ a.action }}</td><td class="sm">{{ a.actor_email or '—' }}</td>
+          <td class="sm dim">{{ a.created_at.strftime('%d.%m %H:%M') }}</td></tr>
+      {% else %}<tr><td class="dim">Пусто</td></tr>{% endfor %}
+    </table>
+    <a class="more" href="/admin/audit">Весь журнал →</a>
+  </div>
+</div>
+
+<div class="grid two">
+  <div class="card">
+    <h2>Новые пользователи</h2>
+    <table class="rows">
+      {% for u in recent_users %}
+      <tr><td><a href="/admin/users/{{ u.id }}">{{ u.email }}</a></td>
+          <td>{% if u.is_admin %}<span class="pill violet">admin</span>{% endif %}
+              {% if not u.is_active %}<span class="pill err">blocked</span>{% endif %}</td></tr>
+      {% else %}<tr><td class="dim">Пусто</td></tr>{% endfor %}
+    </table>
+  </div>
+  <div class="card">
+    <h2>Новые статьи</h2>
+    <table class="rows">
+      {% for p in recent_pubs %}
+      <tr><td><a href="/admin/publications/{{ p.id }}">{{ (p.title or p.filename)[:48] }}</a></td>
+          <td class="sm dim">{{ 'public' if p.owner_id is none else 'user ' ~ p.owner_id }}</td></tr>
+      {% else %}<tr><td class="dim">Пусто</td></tr>{% endfor %}
+    </table>
+  </div>
+</div>
+{% endblock %}

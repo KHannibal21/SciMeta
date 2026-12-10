@@ -1,0 +1,70 @@
+2026-12-06 13:07:17 - train_tfidf - INFO - ✅ Канондық label тәртібі app/nlp/config.py-дан алынды
+2026-12-06 13:07:17 - train_tfidf - INFO - 📁 Шығыс директориясы: C:\Projects\SciMeta\backend\models
+2026-12-06 13:07:17 - train_tfidf - INFO - 📂 Деректер жүктелуде: data\train_final.csv
+2026-12-06 13:07:18 - train_tfidf - INFO -    Жолдар: 21465, бағандар: ['text', 'label', 'title', 'abstract', 'authors', 'source', 'source_id', 'published', 'doi', 'url', 'keywords', 'language', 'primary_category', 'text_hash', 'title_hash']
+2026-12-06 13:07:18 - train_tfidf - INFO -    Ұзындық фильтрінен кейін: 21465
+2026-12-06 13:07:19 - train_tfidf - INFO -    Дедупликация: -0 → 21465
+2026-12-06 13:07:19 - train_tfidf - INFO -    Тіл авто-анықталды (скрипт негізінде)
+2026-12-06 13:07:20 - train_tfidf - INFO - 📊 Класс үлестірімі:
+2026-12-06 13:07:20 - train_tfidf - INFO -    Computer Science           1776
+2026-12-06 13:07:20 - train_tfidf - INFO -    Artificial Intelligence    1773
+2026-12-06 13:07:20 - train_tfidf - INFO -    Machine Learning           1791
+2026-12-06 13:07:20 - train_tfidf - INFO -    Biology                    1794
+2026-12-06 13:07:20 - train_tfidf - INFO -    Medicine                   1800
+2026-12-06 13:07:20 - train_tfidf - INFO -    Physics                    1800
+2026-12-06 13:07:20 - train_tfidf - INFO -    Chemistry                  1788
+2026-12-06 13:07:20 - train_tfidf - INFO -    Engineering                1755
+2026-12-06 13:07:20 - train_tfidf - INFO -    Mathematics                1794
+2026-12-06 13:07:20 - train_tfidf - INFO -    Social Sciences            1800
+2026-12-06 13:07:20 - train_tfidf - INFO -    Economics                  1800
+2026-12-06 13:07:20 - train_tfidf - INFO -    Education                  1794
+2026-12-06 13:07:20 - train_tfidf - INFO - 🌍 Тіл үлестірімі: {'ru': 7155, 'en': 7155, 'kk': 7155}
+2026-12-06 13:07:20 - train_tfidf - INFO - 🧹 Препроцессинг (mode=plain)...
+2026-12-06 13:07:22 - train_tfidf - INFO -    Жарамды үлгілер: 21465
+2026-12-06 13:07:22 - train_tfidf - INFO -    Lemma қолданылды: —
+2026-12-06 13:07:22 - train_tfidf - INFO -    Plain қолданылды: ['ru', 'en', 'kk']
+2026-12-06 13:07:22 - train_tfidf - INFO - 🚂 Train: 18245 | 🧪 Test: 3220
+2026-12-06 13:07:22 - train_tfidf - INFO - 🧮 LogisticRegression: solver=lbfgs, C=4.0, max_iter=2000 (sklearn 1.9.1)
+2026-12-06 13:07:22 - train_tfidf - INFO - 🔄 5-fold кросс-валидация (бір өту, 3 метрика)
+2026-12-06 13:08:30 - train_tfidf - INFO -    accuracy       0.6593 ± 0.0046
+2026-12-06 13:08:30 - train_tfidf - INFO -    f1_macro       0.6546 ± 0.0043
+2026-12-06 13:08:30 - train_tfidf - INFO -    f1_weighted    0.6550 ± 0.0043
+2026-12-06 13:08:30 - train_tfidf - INFO - 🚀 Модель үйретілуде...
+2026-12-06 13:08:45 - train_tfidf - INFO -    Сөздік көлемі: 30000
+2026-12-06 13:08:46 - train_tfidf - INFO - 📊 Тест нәтижелері:
+2026-12-06 13:08:46 - train_tfidf - INFO -    accuracy    0.6665
+2026-12-06 13:08:46 - train_tfidf - INFO -    f1_macro    0.6626
+2026-12-06 13:08:46 - train_tfidf - INFO -    f1_weighted 0.6630
+2026-12-06 13:08:46 - train_tfidf - INFO -    en: f1_macro=0.6756 (n=1097)
+2026-12-06 13:08:46 - train_tfidf - INFO -    ru: f1_macro=0.6526 (n=1084)
+2026-12-06 13:08:46 - train_tfidf - INFO -    kk: f1_macro=0.6577 (n=1039)
+2026-12-06 13:08:46 - train_tfidf - INFO - 
+                         precision    recall  f1-score   support
+
+       Computer Science       0.43      0.36      0.39       267
+Artificial Intelligence       0.52      0.53      0.52       266
+       Machine Learning       0.58      0.62      0.60       269
+                Biology       0.67      0.62      0.65       269
+               Medicine       0.74      0.83      0.78       270
+                Physics       0.59      0.53      0.56       270
+              Chemistry       0.80      0.79      0.80       268
+            Engineering       0.63      0.59      0.61       263
+            Mathematics       0.70      0.74      0.72       269
+        Social Sciences       0.63      0.68      0.65       270
+              Economics       0.78      0.80      0.79       270
+              Education       0.87      0.90      0.88       269
+
+               accuracy                           0.67      3220
+              macro avg       0.66      0.67      0.66      3220
+           weighted avg       0.66      0.67      0.66      3220
+
+2026-12-06 13:08:46 - train_tfidf - INFO - 📊 Топ-сөздер сақталды (12 класс)
+2026-12-06 13:08:46 - train_tfidf - INFO - ========================================================================
+2026-12-06 13:08:46 - train_tfidf - INFO - ✅ Оқыту аяқталды: 88.5 сек
+2026-12-06 13:08:46 - train_tfidf - INFO -    Модель: C:\Projects\SciMeta\backend\models\classifier.joblib
+2026-12-06 13:08:46 - train_tfidf - INFO -    reload_ok=True registry_compatible=True
+2026-12-06 13:08:46 - train_tfidf - INFO - 
+2026-12-06 13:08:46 - train_tfidf - INFO - ⚠️  МАҢЫЗДЫ: backend .env файлына қосыңыз:
+2026-12-06 13:08:46 - train_tfidf - INFO -    NLP_TFIDF_PREPROCESS=plain
+2026-12-06 13:08:46 - train_tfidf - INFO -    NLP_TFIDF_LANGUAGES=en,kk,ru
+2026-12-06 13:08:46 - train_tfidf - INFO - ========================================================================

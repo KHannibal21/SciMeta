@@ -1,0 +1,86 @@
+2026-12-06 13:24:34 - train_bert - INFO - ✅ Канондық label тәртібі app/nlp/config.py-дан алынды
+2026-12-06 13:24:34 - train_bert - INFO - ========================================================================
+2026-12-06 13:24:34 - train_bert - INFO - 🖥️  Жүйе
+2026-12-06 13:24:34 - train_bert - INFO -    Python: 3.11.9
+2026-12-06 13:24:34 - train_bert - INFO -    RAM: 15.2 GB (қолжетімді 5.1 GB)
+2026-12-06 13:24:34 - train_bert - INFO -    PyTorch: 2.14.1+cu126
+2026-12-06 13:24:36 - train_bert - INFO -    GPU: NVIDIA GeForce RTX 3050 6GB Laptop GPU (6.0 GB VRAM, sm_86)
+2026-12-06 13:24:36 - train_bert - INFO -    CUDA: 12.6
+2026-12-06 13:24:36 - train_bert - INFO -    transformers: 5.24.0
+2026-12-06 13:24:36 - train_bert - INFO - ========================================================================
+2026-12-06 13:24:36 - train_bert - INFO - 🎲 Seed: 42
+2026-12-06 13:24:36 - train_bert - INFO - ⚙️  Авто-тюнинг:
+2026-12-06 13:24:36 - train_bert - INFO -    batch=2 × accum=16 (effective 32)
+2026-12-06 13:24:36 - train_bert - INFO -    max_length=256, precision=bf16, grad_checkpointing=True
+2026-12-06 13:24:36 - train_bert - INFO -    dataloader_workers=0
+2026-12-06 13:24:36 - train_bert - INFO - 📁 Шығыс директориясы: C:\Projects\SciMeta\backend\models\bert_classifier
+2026-12-06 13:24:36 - train_bert - INFO - 📂 Деректер жүктелуде: data\train_final.csv
+2026-12-06 13:24:36 - train_bert - INFO -    Жолдар: 21465, бағандар: ['text', 'label', 'title', 'abstract', 'authors', 'source', 'source_id', 'published', 'doi', 'url', 'keywords', 'language', 'primary_category', 'text_hash', 'title_hash']
+2026-12-06 13:24:36 - train_bert - INFO -    Ұзындық фильтрінен кейін: 21464
+2026-12-06 13:24:37 - train_bert - INFO -    Дедупликация: -0 → 21464
+2026-12-06 13:24:38 - train_bert - INFO -    Тіл бағаны 'language' қолданылды
+2026-12-06 13:24:38 - train_bert - INFO - 📊 Класс үлестірімі:
+2026-12-06 13:24:38 - train_bert - INFO -    Computer Science           1775
+2026-12-06 13:24:38 - train_bert - INFO -    Artificial Intelligence    1773
+2026-12-06 13:24:38 - train_bert - INFO -    Machine Learning           1791
+2026-12-06 13:24:38 - train_bert - INFO -    Biology                    1794
+2026-12-06 13:24:38 - train_bert - INFO -    Medicine                   1800
+2026-12-06 13:24:38 - train_bert - INFO -    Physics                    1800
+2026-12-06 13:24:38 - train_bert - INFO -    Chemistry                  1788
+2026-12-06 13:24:38 - train_bert - INFO -    Engineering                1755
+2026-12-06 13:24:38 - train_bert - INFO -    Mathematics                1794
+2026-12-06 13:24:38 - train_bert - INFO -    Social Sciences            1800
+2026-12-06 13:24:38 - train_bert - INFO -    Economics                  1800
+2026-12-06 13:24:38 - train_bert - INFO -    Education                  1794
+2026-12-06 13:24:38 - train_bert - INFO - 🌍 Тіл үлестірімі: {'en': 7155, 'ru': 7155, 'kk': 7154}
+2026-12-06 13:24:38 - train_bert - INFO - 🚂 Оқыту: 18244 | 🧪 Валидация: 3220
+2026-12-06 13:24:38 - train_bert - INFO - 🆕 Жаңа модель: xlm-roberta-base
+2026-12-06 13:24:39 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 13:24:39 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base "HTTP/1.1 200 OK"
+2026-12-06 13:24:39 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/config.json "HTTP/1.1 200 OK"
+2026-12-06 13:24:39 - huggingface_hub.utils._http - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-06 13:24:39 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/config.json "HTTP/1.1 200 OK"
+2026-12-06 13:24:40 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-06 13:24:40 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-06 13:24:40 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 13:24:40 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-06 13:24:40 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 13:24:41 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-06 13:24:41 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/sentencepiece.bpe.model "HTTP/1.1 200 OK"
+2026-12-06 13:24:41 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/sentencepiece.bpe.model "HTTP/1.1 200 OK"
+2026-12-06 13:24:43 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/tokenizer.json "HTTP/1.1 200 OK"
+2026-12-06 13:24:43 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/tokenizer.json "HTTP/1.1 200 OK"
+2026-12-06 13:24:45 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-12-06 13:24:45 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-12-06 13:24:45 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-12-06 13:24:47 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 13:24:47 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base "HTTP/1.1 200 OK"
+2026-12-06 13:24:48 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/xlm-roberta-base "HTTP/1.1 307 Temporary Redirect"
+2026-12-06 13:24:48 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base "HTTP/1.1 200 OK"
+2026-12-06 13:24:48 - httpx2 - INFO - HTTP Request: HEAD https://huggingface.co/xlm-roberta-base/resolve/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089/model.safetensors "HTTP/1.1 302 Found"
+2026-12-06 13:24:48 - httpx2 - INFO - HTTP Request: GET https://huggingface.co/api/models/FacebookAI/xlm-roberta-base/xet-read-token/e73636d4f797dec63c3081bb6ed5c7b0bb3f2089 "HTTP/1.1 200 OK"
+2026-12-06 13:26:19 - train_bert - INFO - ✅ gradient_checkpointing қосылды (VRAM үнемдеу)
+2026-12-06 13:26:47 - train_bert - INFO - ℹ️ transformers қолдамайтын параметрлер өткізілді: ['group_by_length', 'save_safetensors', 'warmup_ratio']
+2026-12-06 13:26:47 - train_bert - ERROR - ❌ Қате: Using the `Trainer` with `PyTorch` requires `accelerate>=1.1.0`: Please run `pip install transformers[torch]` or `pip install 'accelerate>=1.1.0'`
+Traceback (most recent call last):
+  File "C:\Projects\SciMeta\backend\scripts\train_bert_classifier.py", line 1016, in main
+    result = train_model(
+             ^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\backend\scripts\train_bert_classifier.py", line 872, in train_model
+    args = build_training_args(config, steps_per_epoch)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\backend\scripts\train_bert_classifier.py", line 588, in build_training_args
+    return TrainingArguments(**supported)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 117, in __init__
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\transformers\training_args.py", line 1661, in __post_init__
+    self.device
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\transformers\training_args.py", line 1960, in device
+    return self._setup_devices
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\functools.py", line 1001, in __get__
+    val = self.func(instance)
+          ^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\transformers\training_args.py", line 1848, in _setup_devices
+    raise ImportError(
+ImportError: Using the `Trainer` with `PyTorch` requires `accelerate>=1.1.0`: Please run `pip install transformers[torch]` or `pip install 'accelerate>=1.1.0'`

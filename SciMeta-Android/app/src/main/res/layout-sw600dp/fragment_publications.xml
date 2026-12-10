@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/pane_split"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.42" />
+
+    <include
+        android:id="@+id/header"
+        layout="@layout/view_header"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toStartOf="@id/pane_split"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/search_row"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sp_12"
+        android:layout_marginEnd="@dimen/sp_12"
+        android:background="@drawable/bg_search"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/sp_12"
+        android:paddingEnd="@dimen/sp_4"
+        app:layout_constraintEnd_toStartOf="@id/pane_split"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/header">
+
+        <ImageView
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_search" />
+
+        <EditText
+            android:id="@+id/query"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="@dimen/sp_8"
+            android:layout_weight="1"
+            android:autofillHints="none"
+            android:background="@null"
+            android:hint="@string/lib_search_hint"
+            android:imeOptions="actionSearch"
+            android:inputType="text"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.SciMeta.Body"
+            android:textColor="?attr/colorOnSurface" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_clear_query"
+            style="@style/Widget.SciMeta.IconButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:contentDescription="@string/action_clear"
+            android:visibility="gone"
+            app:icon="@drawable/ic_close"
+            app:iconSize="18dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_semantic"
+            style="@style/Widget.SciMeta.IconButton"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:contentDescription="@string/lib_semantic"
+            android:enabled="false"
+            app:icon="@drawable/ic_globe"
+            app:iconSize="20dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/actions_row"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/sp_16"
+        android:paddingTop="@dimen/sp_4"
+        android:paddingEnd="@dimen/sp_4"
+        app:layout_constraintEnd_toStartOf="@id/pane_split"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/search_row">
+
+        <TextView
+            android:id="@+id/count_badge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:minWidth="0dp"
+            android:textAppearance="@style/TextAppearance.SciMeta.Label" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_favorites"
+            style="@style/Widget.SciMeta.IconButton"
+            android:layout_width="36dp"
+            android:layout_height="42dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:contentDescription="@string/lib_favorites_on"
+            app:cornerRadius="11dp"
+            app:icon="@drawable/ic_star"
+            app:iconSize="19dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_view_mode"
+            style="@style/Widget.SciMeta.IconButton"
+            android:layout_width="36dp"
+            android:layout_height="42dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:contentDescription="@string/lib_view_grid"
+            app:icon="@drawable/ic_grid"
+            app:iconSize="19dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_sort"
+            style="@style/Widget.SciMeta.IconButton"
+            android:layout_width="36dp"
+            android:layout_height="42dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:contentDescription="@string/action_sort"
+            app:icon="@drawable/ic_sort"
+            app:iconSize="19dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_filter"
+            style="@style/Widget.SciMeta.IconButton"
+            android:layout_width="36dp"
+            android:layout_height="42dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:contentDescription="@string/action_filter"
+            app:icon="@drawable/ic_filter"
+            app:iconSize="19dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_sync"
+            style="@style/Widget.SciMeta.IconButton"
+            android:layout_width="36dp"
+            android:layout_height="42dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:contentDescription="@string/se_sync_now"
+            app:icon="@drawable/ic_replay"
+            app:iconSize="19dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_delete_sel"
+            style="@style/Widget.SciMeta.IconButton"
+            android:layout_width="36dp"
+            android:layout_height="42dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:contentDescription="@string/action_delete"
+            android:visibility="gone"
+            app:icon="@drawable/ic_delete"
+            app:iconSize="19dp"
+            app:iconTint="@color/sm_danger" />
+    </LinearLayout>
+
+    <com.google.android.material.progressindicator.LinearProgressIndicator
+        android:id="@+id/sync_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sp_12"
+        android:layout_marginEnd="@dimen/sp_12"
+        android:indeterminate="true"
+        android:visibility="gone"
+        app:indicatorColor="@color/sm_lime_500"
+        app:layout_constraintEnd_toStartOf="@id/pane_split"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/actions_row"
+        app:trackColor="?attr/colorSurfaceVariant"
+        app:trackCornerRadius="4dp"
+        app:trackThickness="4dp" />
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/semantic_card"
+        style="@style/Widget.SciMeta.Card"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sp_12"
+        android:layout_marginTop="@dimen/sp_8"
+        android:layout_marginEnd="@dimen/sp_12"
+        android:visibility="gone"
+        app:layout_constraintEnd_toStartOf="@id/pane_split"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/sync_bar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/sp_12">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/lib_semantic_results"
+                android:textAppearance="@style/TextAppearance.SciMeta.Label" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/semantic_chips"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/sp_8"
+                app:chipSpacingVertical="4dp" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:id="@+id/drag_hint"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:paddingStart="@dimen/sp_16"
+        android:paddingTop="@dimen/sp_6"
+        android:paddingEnd="@dimen/sp_16"
+        android:text="@string/lib_drag_hint"
+        android:textAppearance="@style/TextAppearance.SciMeta.Micro"
+        android:textColor="@color/sm_lime_500"
+        android:visibility="gone"
+        app:layout_constraintEnd_toStartOf="@id/pane_split"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/semantic_card" />
+
+    <FrameLayout
+        android:id="@+id/list_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/sp_4"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/pane_split"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/drag_hint">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/list"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingStart="@dimen/sp_8"
+            android:paddingEnd="@dimen/sp_8"
+            android:paddingBottom="@dimen/sp_24"
+            android:scrollbarSize="@dimen/scrollbar_w"
+            android:scrollbarStyle="outsideOverlay"
+            android:scrollbarThumbVertical="@drawable/scrollbar_thumb"
+            android:scrollbarTrackVertical="@drawable/scrollbar_track"
+            android:scrollbars="vertical" />
+
+        <include
+            android:id="@+id/empty"
+            layout="@layout/view_empty" />
+    </FrameLayout>
+
+    <View
+        android:id="@+id/pane_divider"
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:background="?attr/colorOutlineVariant"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="@id/pane_split"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <FrameLayout
+        android:id="@+id/detail_pane"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/pane_divider"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <include
+            android:id="@+id/placeholder"
+            layout="@layout/view_detail_placeholder" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

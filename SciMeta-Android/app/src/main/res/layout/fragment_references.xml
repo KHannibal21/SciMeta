@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_close_refs"
+        style="@style/Widget.SciMeta.IconButton"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="@dimen/sp_8"
+        android:layout_marginTop="@dimen/sp_8"
+        android:contentDescription="@string/detail_back"
+        app:icon="@drawable/ic_arrow_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/refs_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sp_8"
+        android:layout_marginEnd="@dimen/sp_20"
+        android:text="@string/detail_references"
+        android:textAppearance="@style/TextAppearance.SciMeta.Headline"
+        app:layout_constraintBottom_toBottomOf="@id/btn_close_refs"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btn_close_refs"
+        app:layout_constraintTop_toTopOf="@id/btn_close_refs" />
+
+    <TextView
+        android:id="@+id/ref_count"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sp_20"
+        android:layout_marginTop="@dimen/sp_12"
+        android:layout_marginEnd="@dimen/sp_20"
+        android:textAppearance="@style/TextAppearance.SciMeta.Label"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btn_close_refs" />
+
+    <EditText
+        android:id="@+id/ref_query"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="@dimen/sp_20"
+        android:layout_marginTop="@dimen/sp_8"
+        android:layout_marginEnd="@dimen/sp_20"
+        android:autofillHints="none"
+        android:background="@drawable/bg_search"
+        android:hint="@string/detail_references_search"
+        android:inputType="text"
+        android:maxLines="1"
+        android:paddingStart="@dimen/sp_12"
+        android:paddingEnd="@dimen/sp_12"
+        android:textAppearance="@style/TextAppearance.SciMeta.Body"
+        android:textColor="?attr/colorOnSurface"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ref_count" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/ref_list"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/sp_8"
+        android:clipToPadding="false"
+        android:paddingBottom="@dimen/sp_24"
+        android:scrollbarSize="@dimen/scrollbar_w"
+        android:scrollbarStyle="outsideOverlay"
+        android:scrollbarThumbVertical="@drawable/scrollbar_thumb"
+        android:scrollbarTrackVertical="@drawable/scrollbar_track"
+        android:scrollbars="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ref_query" />
+
+    <TextView
+        android:id="@+id/ref_empty"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/sp_32"
+        android:gravity="center"
+        android:text="@string/detail_references_empty"
+        android:textAppearance="@style/TextAppearance.SciMeta.Body"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/ref_list"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/ref_list" />
+</androidx.constraintlayout.widget.ConstraintLayout>

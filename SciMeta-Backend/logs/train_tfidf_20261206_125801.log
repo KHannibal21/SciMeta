@@ -1,0 +1,92 @@
+2026-12-06 12:58:03 - train_tfidf - INFO - ✅ Канондық label тәртібі app/nlp/config.py-дан алынды
+2026-12-06 12:58:03 - train_tfidf - INFO - 📁 Шығыс директориясы: C:\Projects\SciMeta\backend\models
+2026-12-06 12:58:03 - train_tfidf - INFO - 📂 Деректер жүктелуде: data\train_final.csv
+2026-12-06 12:58:03 - train_tfidf - INFO -    Жолдар: 21465, бағандар: ['text', 'label', 'title', 'abstract', 'authors', 'source', 'source_id', 'published', 'doi', 'url', 'keywords', 'language', 'primary_category', 'text_hash', 'title_hash']
+2026-12-06 12:58:03 - train_tfidf - INFO -    Ұзындық фильтрінен кейін: 21465
+2026-12-06 12:58:05 - train_tfidf - INFO -    Дедупликация: -0 → 21465
+2026-12-06 12:58:05 - train_tfidf - INFO -    Тіл авто-анықталды (скрипт негізінде)
+2026-12-06 12:58:05 - train_tfidf - INFO - 📊 Класс үлестірімі:
+2026-12-06 12:58:05 - train_tfidf - INFO -    Computer Science           1776
+2026-12-06 12:58:05 - train_tfidf - INFO -    Artificial Intelligence    1773
+2026-12-06 12:58:05 - train_tfidf - INFO -    Machine Learning           1791
+2026-12-06 12:58:05 - train_tfidf - INFO -    Biology                    1794
+2026-12-06 12:58:05 - train_tfidf - INFO -    Medicine                   1800
+2026-12-06 12:58:05 - train_tfidf - INFO -    Physics                    1800
+2026-12-06 12:58:05 - train_tfidf - INFO -    Chemistry                  1788
+2026-12-06 12:58:05 - train_tfidf - INFO -    Engineering                1755
+2026-12-06 12:58:05 - train_tfidf - INFO -    Mathematics                1794
+2026-12-06 12:58:05 - train_tfidf - INFO -    Social Sciences            1800
+2026-12-06 12:58:05 - train_tfidf - INFO -    Economics                  1800
+2026-12-06 12:58:05 - train_tfidf - INFO -    Education                  1794
+2026-12-06 12:58:05 - train_tfidf - INFO - 🌍 Тіл үлестірімі: {'ru': 7155, 'en': 7155, 'kk': 7155}
+2026-12-06 12:58:05 - train_tfidf - INFO - 🧹 Препроцессинг (mode=plain)...
+2026-12-06 12:58:08 - train_tfidf - INFO -    Жарамды үлгілер: 21465
+2026-12-06 12:58:08 - train_tfidf - INFO -    Lemma қолданылды: —
+2026-12-06 12:58:08 - train_tfidf - INFO -    Plain қолданылды: ['ru', 'en', 'kk']
+2026-12-06 12:58:08 - train_tfidf - INFO - 🚂 Train: 18245 | 🧪 Test: 3220
+2026-12-06 12:58:08 - train_tfidf - INFO - 🔄 5-fold кросс-валидация
+2026-12-06 12:58:52 - train_tfidf - ERROR - ❌ Қате: 
+All the 5 fits failed.
+It is very likely that your model is misconfigured.
+You can try to debug the error by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+5 fits failed with the following error:
+Traceback (most recent call last):
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\model_selection\_validation.py", line 860, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\pipeline.py", line 645, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py", line 1466, in fit
+    raise ValueError(
+ValueError: The 'liblinear' solver does not support multiclass classification (n_classes >= 3). Either use another solver or wrap the estimator in a OneVsRestClassifier to keep applying a one-versus-rest scheme.
+Traceback (most recent call last):
+  File "C:\Projects\SciMeta\backend\scripts\train_classifier.py", line 1001, in main
+    result = train_model(csv_path=args.data, config=config)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\backend\scripts\train_classifier.py", line 804, in train_model
+    scores = cross_val_score(
+             ^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\utils\_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\model_selection\_validation.py", line 654, in cross_val_score
+    cv_results = cross_validate(
+                 ^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\utils\_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\model_selection\_validation.py", line 396, in cross_validate
+    _warn_or_raise_about_fit_failures(results, error_score)
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\model_selection\_validation.py", line 482, in _warn_or_raise_about_fit_failures
+    raise ValueError(all_fits_failed_message)
+ValueError: 
+All the 5 fits failed.
+It is very likely that your model is misconfigured.
+You can try to debug the error by setting error_score='raise'.
+
+Below are more details about the failures:
+--------------------------------------------------------------------------------
+5 fits failed with the following error:
+Traceback (most recent call last):
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\model_selection\_validation.py", line 860, in _fit_and_score
+    estimator.fit(X_train, y_train, **fit_params)
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\pipeline.py", line 645, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Projects\SciMeta\.venv\Lib\site-packages\sklearn\linear_model\_logistic.py", line 1466, in fit
+    raise ValueError(
+ValueError: The 'liblinear' solver does not support multiclass classification (n_classes >= 3). Either use another solver or wrap the estimator in a OneVsRestClassifier to keep applying a one-versus-rest scheme.
+

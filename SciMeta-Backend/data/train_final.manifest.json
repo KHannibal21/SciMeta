@@ -1,0 +1,139 @@
+{
+  "generated_at": "2026-12-06T07:49:59+00:00",
+  "schema_version": 51,
+  "inputs": {
+    "en": "C:\\Projects\\SciMeta\\backend\\data\\arxiv_dataset.csv",
+    "ru": "C:\\Projects\\SciMeta\\backend\\data\\translated\\arxiv_dataset_ru.csv",
+    "kk": "C:\\Projects\\SciMeta\\backend\\data\\translated\\arxiv_dataset_kk.csv"
+  },
+  "rows_loaded": {
+    "en": 12060,
+    "ru": 7241,
+    "kk": 7200
+  },
+  "rows_after_length": {
+    "en": 12060,
+    "ru": 7202,
+    "kk": 7157
+  },
+  "rows_unknown_label": {
+    "en": 0,
+    "ru": 0,
+    "kk": 0
+  },
+  "rows_untranslated_dropped": {
+    "en": 0,
+    "ru": 0,
+    "kk": 0
+  },
+  "rows_merged": 26419,
+  "duplicates_removed": 0,
+  "rows_after_dedup": 26419,
+  "rows_after_balance": 21465,
+  "final_long_rows": 21465,
+  "final_wide_rows": 12060,
+  "wide_complete_rows": 7140,
+  "wide_parallel_pairs": {
+    "en-ru": 7202,
+    "en-kk": 7157
+  },
+  "per_language": {
+    "en": 7155,
+    "kk": 7155,
+    "ru": 7155
+  },
+  "per_label": {
+    "Social Sciences": 1800,
+    "Economics": 1800,
+    "Medicine": 1800,
+    "Physics": 1800,
+    "Education": 1794,
+    "Biology": 1794,
+    "Mathematics": 1794,
+    "Machine Learning": 1791,
+    "Chemistry": 1788,
+    "Computer Science": 1776,
+    "Artificial Intelligence": 1773,
+    "Engineering": 1755
+  },
+  "label_language_matrix": {
+    "Engineering": {
+      "en": 585,
+      "ru": 585,
+      "kk": 585
+    },
+    "Social Sciences": {
+      "en": 600,
+      "ru": 600,
+      "kk": 600
+    },
+    "Education": {
+      "kk": 598,
+      "en": 598,
+      "ru": 598
+    },
+    "Biology": {
+      "en": 598,
+      "kk": 598,
+      "ru": 598
+    },
+    "Economics": {
+      "en": 600,
+      "ru": 600,
+      "kk": 600
+    },
+    "Medicine": {
+      "kk": 600,
+      "en": 600,
+      "ru": 600
+    },
+    "Mathematics": {
+      "ru": 598,
+      "en": 598,
+      "kk": 598
+    },
+    "Chemistry": {
+      "en": 596,
+      "kk": 596,
+      "ru": 596
+    },
+    "Artificial Intelligence": {
+      "en": 591,
+      "kk": 591,
+      "ru": 591
+    },
+    "Physics": {
+      "ru": 600,
+      "kk": 600,
+      "en": 600
+    },
+    "Machine Learning": {
+      "ru": 597,
+      "en": 597,
+      "kk": 597
+    },
+    "Computer Science": {
+      "kk": 592,
+      "ru": 592,
+      "en": 592
+    }
+  },
+  "warnings": [
+    "translation_status_filtered:ru:39",
+    "translation_status_filtered:kk:43",
+    "languages_equalized",
+    "missing_labels:Environmental Science,Psychology"
+  ],
+  "outputs": {
+    "long": {
+      "path": "C:\\Projects\\SciMeta\\backend\\data\\train_final.csv",
+      "size_bytes": 104567397,
+      "sha256": "cc4a6071a9671802b73a640b69b9ff26ba63ed6159ba9dfd5222c247aac9678b"
+    },
+    "wide": {
+      "path": "C:\\Projects\\SciMeta\\backend\\data\\train_final_wide.csv",
+      "size_bytes": 116268896,
+      "sha256": "45b1796cf934fa8a744e6564e2faa54ff78243238849411495679432936e1244"
+    }
+  }
+}
